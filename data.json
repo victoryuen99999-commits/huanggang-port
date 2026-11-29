@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T15:55:16+08:00",
+ "generated_at": "2026-11-29T16:01:53+08:00",
  "date": "2026-11-29",
  "weekday": "星期日",
- "clock": "15:55",
+ "clock": "16:01",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -41,16 +41,7 @@
    "dep": 99
   }
  },
- "weather": {
-  "temp": 22,
-  "humidity": 45,
-  "wind": 15.0,
-  "code": 0,
-  "desc": "天晴",
-  "tmax": 24,
-  "tmin": 14,
-  "pop": 0
- },
+ "weather": null,
  "warnings": [
   {
    "title": "紅色火災危險警告",
