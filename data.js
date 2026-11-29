@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-11-29T08:52:01+08:00",
+ "generated_at": "2026-11-29T09:00:39+08:00",
  "date": "2026-11-29",
  "weekday": "星期日",
- "clock": "08:52",
+ "clock": "09:00",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 18,
-  "humidity": 51,
-  "wind": 8.1,
+  "temp": 19,
+  "humidity": 49,
+  "wind": 7.9,
   "code": 1,
   "desc": "大致晴朗",
   "tmax": 24,
@@ -72,11 +72,6 @@ window.HGP_DATA = {
    "tag": "防火",
    "text": "火災危險警告生效：吸煙、明火、戶外焊接及燃燒作業須停止或按程序審批；留意雜草及垃圾堆積起火風險。",
    "level": "warn"
-  },
-  {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
-   "level": "info"
   },
   {
    "tag": "週日",
