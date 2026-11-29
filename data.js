@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-11-30T01:23:32+08:00",
+ "generated_at": "2026-11-30T06:54:59+08:00",
  "date": "2026-11-30",
  "weekday": "星期一",
- "clock": "01:23",
+ "clock": "06:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -22,20 +22,20 @@ window.HGP_DATA = {
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
    "arr": 99,
    "dep": 99
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,17 +43,24 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 18,
-  "humidity": 77,
-  "wind": 10.7,
-  "code": 1,
-  "desc": "大致晴朗",
+  "temp": 17,
+  "humidity": 79,
+  "wind": 12.1,
+  "code": 0,
+  "desc": "天晴",
   "tmax": 25,
   "tmin": 17,
   "pop": 0
  },
  "warnings": [],
  "news": [
+  {
+   "title": "商用航空中心盼成「空中皇崗」 每年航班升降冀增30%",
+   "source": "香港文匯報",
+   "date": "11-29 20:38",
+   "iso": "2026-11-29T20:38:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04dms5ZldybEtPU200R215WkNoRXlCN0R5bmFXUmVtZVoxWGpEbFdibzNPclA5aWFlN1pMNGVvSF84bmYzaG42Y0dSUWVYWkRmTHZPM2FxYkRFWHVBeVdDeGp1bkJ5dDllSHduZ1ZCdWI4MWlsYjB3?oc=5"
+  },
   {
    "title": "提前超去年總量！深圳邊檢總站客流再創峰值皇崗口岸同步破紀錄- 灣區生活",
    "source": "香港文匯報",
@@ -78,13 +85,8 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
-  },
-  {
    "tag": "通告",
-   "text": "口岸相關新聞 2 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 3 條，見「口岸新聞」。",
    "level": "info"
   },
   {
