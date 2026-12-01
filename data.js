@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-01T14:30:13+08:00",
+ "generated_at": "2026-12-01T14:36:27+08:00",
  "date": "2026-12-01",
  "weekday": "星期二",
- "clock": "14:30",
+ "clock": "14:36",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -83,6 +83,13 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxOeUxucjVYNmtVc2RNb2tmUS02eHRKVkNyVmdrR2NGM21WaHItTU5TdElmMklSd0ZNQU9wSWUtZVNqck5HZmpwdWZuQWVIdVZ0WXF1LVVGQXppTzJaSzlSZ2hWbnZSR1RUdS05NjhhUS0wd0xTVzZzWU1sSmRDN0R3WFoyekduZzR6T3V4S3pjUE5Xa09EcDhPWV96VDBxa0RGcXo5T1dab0VOR2t2eEZKWkEzQ0psZ19XVGgzeTRTSE1KNjJnaU1mYUFhakkzWEhsQU5Ibjc0TnJxbG1uYl9qTWRMam5sS1JMSGZPajc4UEJUOWJGdkl4ZjA5ZGN2VWVyUVo4TGs1SHAyRWFDNVUxTTRiMTh5aGlOM28ybWhqcjhIVVhIUnFsemlWYzhfZFVvQkhTdmpDVGtsWWFEZUVMOXJ1eGJ5S2RsTzNnWnVYa0NGOE5IU1ZDSG9wTG9ybWdEOEN4eUtEOENSeGNXVDg5RnRRaVl2aGZVdlI0YWNGMjdtYUxwNjAwdnJfeUhEbEYyUGlLRm9ENUU2TnNrVVUxVkxxVGl1QzA1UUZCLVVzUzluazZQckNjNnBDTEVIUzdsbFc2VzFLREVDb2JlYlJvcXJ3TktSQ2xFUmRnaXREd3hxemQtNTYteTN3MHd3QXJQREFZSWUtaHJZTVV2YTZUVkJrR0hZM29FeUZJMXBXYlBaaEVmZ3BOVmJzVjF4cVEtVEdmUHhSREcxYkdfWlpsNnpUWXJrdXJFc3JRcWxuT3k0MG51c1lBY1otT0tNQXVlMnVHSm9ILTR3bDZGcHE5dXB6TWhMV2Y0NWRr?oc=5"
   },
   {
+   "title": "商用航空中心盼成「空中皇崗」 每年航班升降冀增30%",
+   "source": "香港文匯報",
+   "date": "11-29 20:38",
+   "iso": "2026-11-29T20:38:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04dms5ZldybEtPU200R215WkNoRXlCN0R5bmFXUmVtZVoxWGpEbFdibzNPclA5aWFlN1pMNGVvSF84bmYzaG42Y0dSUWVYWkRmTHZPM2FxYkRFWHVBeVdDeGp1bkJ5dDllSHduZ1ZCdWI4MWlsYjB3?oc=5"
+  },
+  {
    "title": "提前超去年總量！深圳邊檢總站客流再創峰值皇崗口岸同步破紀錄- 灣區生活",
    "source": "香港文匯報",
    "date": "11-29 14:35",
@@ -114,7 +121,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 7 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
   },
   {
