@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-02T11:26:22+08:00",
+ "generated_at": "2026-12-02T11:32:35+08:00",
  "date": "2026-12-02",
  "weekday": "星期三",
- "clock": "11:26",
+ "clock": "11:32",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 26,
+  "temp": 27,
   "humidity": 54,
-  "wind": 6.9,
+  "wind": 6.7,
   "code": 1,
   "desc": "大致晴朗",
   "tmax": 28,
@@ -67,13 +67,6 @@ window.HGP_DATA = {
    "date": "12-02 02:14",
    "iso": "2026-12-02T02:14:10+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00aDhTSm1WSTdiTlFISlNTNVoyOEhtTjJmZk85Y1hDOWs3Tk5ocmpxX21rZXZZZTZSMlFmZ0RmZWVYTUVvNXRmNGVmVVYxRGkxWExPRC0xZzh2Wjl5OXpoLWJvM1p1S25DWjBRNTNyRUxLZDJpVi1xWmtn?oc=5"
-  },
-  {
-   "title": "民建聯考察深圳灣口岸 倡內地「人車共檢」",
-   "source": "香港文匯報",
-   "date": "12-01 20:29",
-   "iso": "2026-12-01T20:29:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZLUNNWGFFQlhuLW1QelpIM0swdXhSTUtlbjI4c3k1TFdwbWI0cUlLVWlrYUR4bGxhZjJfbG9BZFY2aXByeTRHa0JSMkk4clJHQzd3b0dsOEVEYUxyZTlHRFJmeEhnM3FJNUhsUnBzaVF3UHM3UDRJ?oc=5"
   },
   {
    "title": "粵運交通(03399)交回皇崗口岸貨檢區土地獲搬遷補償逾1.4億人幣",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "11-29 14:35",
    "iso": "2026-11-29T14:35:05+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uaU5KTlI5UTBOYmVJQUV2TzlKS3cyWXFERUNjZnlqd3ZZbXh5OGJKcm5JSXJxdlM4UzJMaE1qdTNIMjIxb3ByLWlfMVJYbWFJd2w5R3Z4M0dkZHQ5ZE9hSTNTcEloUHdqcHA1OWJpS3QxRlpuY2lV?oc=5"
+  },
+  {
+   "title": "新皇崗口岸開通後前線人手受關注 兩工會日前與入境處長會面反映",
+   "source": "香港01",
+   "date": "11-29 10:09",
+   "iso": "2026-11-29T10:09:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNG1KVHRfZkRMdnNvVlJCZUhTSEFCajM0aXFWS21QeUVoSGhZMnZzWnpkQ09zR2xlYllTcEVmYldyZ1RKYld0OXFfbGdSU2UzSUtEVUxtMkZyNVdoc1lpcWNCUEdCLWFrT0JXUlh0dlFZejNUV1k1bThPNEdYMG5rZm5sV1lIX29DU2dqYW41dURVajZDNnZXSVNZLUVtRHVwZzItWjVKWTJPaFRGWlI2LUVWalBzTkxNeVFXbGVNZkdicHFWbVRWMmRpclZfa1RMSGQ4UXVnbHhleDJETmNEbEc1WHQ1VnZ6T2s3dGpXbl9sVnYwZ2FaNndKZU5qSkxYLVN3T2hGakVBWXQtTUR1a2wzVEJ5bk1jY2VyUm03Y1Rmb3FFR0RubUNxcTVGTG84LUwtLXhwWlB5TlRkdUFxSE9NY3pmRXBFQ00yNVE1eVAxcndsc1ZhWkVTZ3VvLUE5anZ6OHFWaWpSTEY3VjZoYTV4dGR2YUtlMDBRb2ZQN2lwSWpRb01xOGFfZGlDYmdFdXd6bDNCQjFpOUcyTVFPMjlpQThialk4SlBhcW9RdlNMT2l5eXdCVnQ2b1ZLdF9BX05lZjY4Rm5ZWEtTbTczYUF2RQ?oc=5"
   }
  ],
  "ok": true,
