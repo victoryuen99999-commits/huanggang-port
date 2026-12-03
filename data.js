@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-03T09:57:02+08:00",
+ "generated_at": "2026-12-03T10:04:50+08:00",
  "date": "2026-12-03",
  "weekday": "星期四",
- "clock": "09:57",
+ "clock": "10:04",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,7 +42,16 @@ window.HGP_DATA = {
    "dep": 99
   }
  },
- "weather": null,
+ "weather": {
+  "temp": 26,
+  "humidity": 60,
+  "wind": 8.5,
+  "code": 0,
+  "desc": "天晴",
+  "tmax": 30,
+  "tmin": 20,
+  "pop": 0
+ },
  "warnings": [],
  "news": [
   {
@@ -51,6 +60,27 @@ window.HGP_DATA = {
    "date": "12-02 08:31",
    "iso": "2026-12-02T08:31:38+00:00",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX1h2M1NaRXpaZGJQWHVlZ1JRb3pGMnZBSHJTWlAyX0t3MzhyUmdDa05SdGswQU5tblZGVHZIRDU5d3p5Yk9tOTlWLXQ4OFdGdlpkQ0RpNGJqemlPVkNBb2VxLWxpTHlMdFp1OVdWX0w3RGdrODlpdGRXYUNObks3YWJYUG1aVWhKUVhaM0prdmg?oc=5"
+  },
+  {
+   "title": "深圳口岸客流提早破去年紀錄 累計2.74億人次同比增12%",
+   "source": "巴士的報",
+   "date": "12-02 03:00",
+   "iso": "2026-12-02T03:00:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPdUx1YmMzWktMdjl0R09UcTVfSlltc01tNXo5V0xIRUMtR0FfM2Izd0h6bXRmb2ktNkIwd3ZJcVhTY3I4aUxXNG0xMVF5LXdldnhqTlNqWHlqQUxRLXVTTnhvSGhCaGx1ampNak5GV3VpUnF4MW5nT2hISnBBQmdqbXVSU0FyQ2FpTUlMUmRfOWRFNDNFSVc4NkNoLS1Tdk40d3ZsUU9KcmppODhScU44Y0RxQk16OEdrdTEzdWIyUFlyWWQ0bEZOTUU0Y3dSMFJWQk1QbEw3NHV6YTFhQXJ5Tng3QW14NFRYdWNrUHVjcDZEQkEzREc0MkZDVXNTbkJDVHRzQi1JS3pDQ0JpSmQxRHhyTTZhNzl6MVRlcHFLWnhQUXdGeXoyNlc5RlZUYnU0eHNWQ2FHazRQQVhMS1lOdm1tMjVVYUZFV1hPVS10SmNXWk02QzFfQzBiTmh3VEhJcFJBYXg2bVlyT2M?oc=5"
+  },
+  {
+   "title": "民建聯考察深圳灣口岸智慧建設 倡「一站式」服務推廣至更多口岸",
+   "source": "堅料網",
+   "date": "12-02 02:34",
+   "iso": "2026-12-02T02:34:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQczJuZ01lTkl6YVg3NVJMSlJ3UmNBaGdoYkZQcVpSZWRpVHNxdlFMeEE4SEYzNThJOEUzNndGb1pjZzRCcUo2TEpUdmsxYlYyZHp4VHhRNTZOSFAtLUJIQTRxUFRObzFKTkJmLXJjVG5vVGpjOGczWFc2NDFwdXFCUUFtdXRVUHVZUFhPMzJYX0M1MUd0REZCX0QtRWZIWUNRbURzcEhNQVUwZTNUeFdjb0ZDOXBhMHE3eUM3WjJiZWFmdjRPbWQ2OTUwNkpjNE9vYjVVVDUtcnRGeWRBVmlFcUlaQXFmR09SZkZTbl9ZX2tPR1p3REVsVnZGTW5FNWtHUlRaX3BJcU5RNGlWamtvekd3bXp5YW1pQXgzZlM5NEhfeFhxcENpQnUxZ242S3FZUEhvdUp3aTU5b1kyamN5Qk9vU2wzSUJPZTJhX3hjRlRZTEJzOFRNUXQ2SVVXbzd3cm54NGlpNWJwQWFGNlkwQ3lPZEpsSm1hZVJlQnVDZHNOMkFkM0pTSkZDNkhLT19Rdkhsd3RIX2M?oc=5"
+  },
+  {
+   "title": "2.74億人次！深圳口岸出入境人員已超去年全年總量- 港聞",
+   "source": "點新聞",
+   "date": "12-02 02:14",
+   "iso": "2026-12-02T02:14:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00aDhTSm1WSTdiTlFISlNTNVoyOEhtTjJmZk85Y1hDOWs3Tk5ocmpxX21rZXZZZTZSMlFmZ0RmZWVYTUVvNXRmNGVmVVYxRGkxWExPRC0xZzh2Wjl5OXpoLWJvM1p1S25DWjBRNTNyRUxLZDJpVi1xWmtn?oc=5"
   },
   {
    "title": "年內五破紀錄！深圳口岸單日客量再創新高- 灣區生活",
@@ -65,6 +95,13 @@ window.HGP_DATA = {
    "date": "11-30 08:04",
    "iso": "2026-11-30T08:04:13+00:00",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdUNmUnFJNWh6b3NlM1ktVHFSU0lmZjRyY0R5MU9tcTIzVVFMQlM0NDludnVoWEhhREFwcnN3ZFNUeWowM2VXVEZpOF92enFEZXc0WXRlZmtpZkkyeWxzVVE1WFc5VXk1SXUyOTNlLVp4WGJQRDlpVk5TWUlNRWlRblZycTZOa3A4ZG13?oc=5"
+  },
+  {
+   "title": "五年規劃｜鄧炳強：香港經濟數據證明安全及發展互相依靠新皇崗口岸日均吸引多3萬人次出入境| 國安消息| 國安專頁",
+   "source": "巴士的報",
+   "date": "11-30 02:44",
+   "iso": "2026-11-30T02:44:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxOeUxucjVYNmtVc2RNb2tmUS02eHRKVkNyVmdrR2NGM21WaHItTU5TdElmMklSd0ZNQU9wSWUtZVNqck5HZmpwdWZuQWVIdVZ0WXF1LVVGQXppTzJaSzlSZ2hWbnZSR1RUdS05NjhhUS0wd0xTVzZzWU1sSmRDN0R3WFoyekduZzR6T3V4S3pjUE5Xa09EcDhPWV96VDBxa0RGcXo5T1dab0VOR2t2eEZKWkEzQ0psZ19XVGgzeTRTSE1KNjJnaU1mYUFhakkzWEhsQU5Ibjc0TnJxbG1uYl9qTWRMam5sS1JMSGZPajc4UEJUOWJGdkl4ZjA5ZGN2VWVyUVo4TGs1SHAyRWFDNVUxTTRiMTh5aGlOM28ybWhqcjhIVVhIUnFsemlWYzhfZFVvQkhTdmpDVGtsWWFEZUVMOXJ1eGJ5S2RsTzNnWnVYa0NGOE5IU1ZDSG9wTG9ybWdEOEN4eUtEOENSeGNXVDg5RnRRaVl2aGZVdlI0YWNGMjdtYUxwNjAwdnJfeUhEbEYyUGlLRm9ENUU2TnNrVVUxVkxxVGl1QzA1UUZCLVVzUzluazZQckNjNnBDTEVIUzdsbFc2VzFLREVDb2JlYlJvcXJ3TktSQ2xFUmRnaXREd3hxemQtNTYteTN3MHd3QXJQREFZSWUtaHJZTVV2YTZUVkJrR0hZM29FeUZJMXBXYlBaaEVmZ3BOVmJzVjF4cVEtVEdmUHhSREcxYkdfWlpsNnpUWXJrdXJFc3JRcWxuT3k0MG51c1lBY1otT0tNQXVlMnVHSm9ILTR3bDZGcHE5dXB6TWhMV2Y0NWRr?oc=5"
   },
   {
    "title": "新皇崗口岸開通後前線人手受關注 兩工會日前與入境處長會面反映",
@@ -84,7 +121,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 4 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
   },
   {
