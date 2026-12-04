@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-04T22:40:18+08:00",
- "date": "2026-12-04",
- "weekday": "星期五",
- "clock": "22:40",
+ "generated_at": "2026-12-05T05:55:02+08:00",
+ "date": "2026-12-05",
+ "weekday": "星期六",
+ "clock": "05:55",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -26,16 +26,16 @@ window.HGP_DATA = {
    "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
    "arr": 99,
    "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -44,22 +44,22 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 23,
-  "humidity": 87,
-  "wind": 15.2,
-  "code": 3,
-  "desc": "多雲",
-  "tmax": 27,
-  "tmin": 22,
-  "pop": 12
+  "humidity": 94,
+  "wind": 9.8,
+  "code": 51,
+  "desc": "毛毛雨",
+  "tmax": 29,
+  "tmin": 23,
+  "pop": 41
  },
  "warnings": [],
  "news": [
   {
-   "title": "外交部駐港公署組織多國駐港領事 參觀新皇崗口岸",
-   "source": "橙新聞",
-   "date": "12-04 13:58",
-   "iso": "2026-12-04T13:58:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb2pTYzJKMFU3UmpjYmRpTVZxWTJZNmpoajhCQ0J1TGFhTzF2VjlsOEQzbDJ4MVNtNTZsdHk5aUc2ZDdZOWFLNVg5ekVjTXYtY1RlM0RpalVpeWRXaEJZVEdqMDUwcGx6ZEw0ZEU5SGJxRVZrV19Zd19kTlhrTXE5V284ZTdDOFhFYXhvQ18zZTVxOWZKWV9BWHUwb2V3RW5MUk10MXhmWW9iZXJ5aUNCMnJ0SWxobmM1Y05uLXk1cW9MbTdsSGc4TkIyX29lM1Y2YnhHb1FGaUpfUWNNNmZWSTNtX28zUEowUUhLTTBUMmZGd3JFYWhLQnRqc0E5ZEdSSFJKZXhGaTNYWjNRRVpMR244bXdfU2xvQ01zbEJrVGRLVUxhSGJMUjBKb045YXhzNjExVXhnT1NyMTROaVZnYnhyOTJ2U0dMTGhKVGp6VTJTUUVacWF2enFwSkt1U3hUVmlhcWVqREw?oc=5"
+   "title": "華僑報",
+   "source": "華僑報",
+   "date": "12-04 19:28",
+   "iso": "2026-12-04T19:28:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pSXhHUmxUemxOSUUweTVwaGFIUVJ1dFJlR0RaSEZhOVhyYVltTktWR2pLaC1ZV21VSkRRZFlOUURvY1VPWW5LSlV1ZzFtVl93aS0wWmwydzM?oc=5"
   },
   {
    "title": "新皇崗口岸｜外交公署率多國駐港領事考察 卓孝業：上周末單日過關16萬人次創新高 - i-CABLE",
@@ -69,18 +69,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPYU1XZkNUQU9CbjY2SFE2dnVyYzRjc2wweEQ0cHBybUs4VEtyLVM2S3VsU25CUWgzSnM0a0FfbEJxbVpoNDNYbWRWUWxzUGEtTlRnY1Z3T2RGNlpDUTc4ZGdDLWt0YzhxVGwtZkdZREdTc2E3TXpnMlREZHladUVDM0tWMjRVTERseEdnb3NBZ0lXSDkweEg2NndFQkRLRUdILTRNUnRSTTJqWW5oaGlmZVVzS1NuYnRDSnlIUGYyRS1PZzhMOXZZZE9VNWtmYzAtM1U3eDBUaE5ha2pyWjEyZHZDUDhJQjNZSDJwcXk3YmhhT25MUUJ0cnJtV09tdFpwa2pKVmVxNnE2M0tRUjdnaDhGVk5yaUJJNVhoRk5iUmZ5NEl2N3R6QVRMQVAzNVFhazJNYWl4Qldid3FEMXpWWk4zNTQ2NWdGRVc0RDVyX1dQS1Nrc0xMYnFlYy1SRU1XNzBTd3RCWkx1c2x0RTFxSmRhU2g?oc=5"
   },
   {
-   "title": "新皇崗口岸｜外交公署率多國駐港領事 考察口岸通關運作 - i-CABLE",
-   "source": "i-CABLE",
-   "date": "12-04 09:16",
-   "iso": "2026-12-04T09:16:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOd0ZmMTZlWXZOVkY1aEVKemFvSzNyOU5fYzFaRlA0dnFwRE02TkNLQXhZYk9tUG4wRW1HMVM2TjllUUhEMHhURW5ydHo4MWw3Rkk3ZWw1ZEJWSHlSa0dMMnRfM3dLc0EtSTF5c2JjczM0VE9Fdy1aNFVYZVZlaEJiQ3prYmo3NGVXd2hfa2VGeXA0cjI4SXhFWmk2blpvVGE2RzVzMlhfQVN3eFlJdkUza1JhUEItSHd1SnVmdGZYTFB5V3hmVGRMbF9CclFJTVlxWUV1VWc4aGFpcGFtQy1OelpVb00zNDhsQ2htUlhVYnI0OE9yTm9wd0tuRGVxX1EtMXdzcUFqNjhRVWdDQ1NZT3Q5YkxBWmtsU3lXUDhFZmhtbXp0WEtXRjRHMm55OXBDdzNQTE1OeGRGcmVFSFk1bGVaMldqU1B2MHZrbFZ2bVdSeDVUbk1ZTGNIUlE2Nm5FRkI5WEpNSW5uQQ?oc=5"
-  },
-  {
-   "title": "外交部駐港公署組織外國駐港領事參觀新皇崗口岸",
-   "source": "Yahoo",
-   "date": "12-04 09:11",
-   "iso": "2026-12-04T09:11:39+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPX0R5V0s3b0VkV3lfQ2xac0cxbUtyX3FvYkxTRXRhdHEzTzV3cWV3am1OY3hsOG9nYmVaNkQxcmFfTGQtUEFyT3FXa2twNlExSTJLM3E2SDdzUlA4S0Y3WHp5V05aRHpyRThINDItSUlwVWdQZ2gxWXZOdFN6WnlVczVkWkNySHQ5OWNQUVRBeVB4Vk1ZaGV5eDFwV2ViU2c3Vm4xSHY5TV9JMlhUak9pWXdpSzlNRFVuNGc1cm45VkFZRWJOWU4zMVgySjE2QXVCeXAzbzNIWS1CS2s4NUtKd3VwcjN4RVg5SkZRRGduaG1vUWpfMGxrTFBnbjJnUU1FTHNtS2xWT183TGtWNEh4dVYtNExrSXJHamE1UWZmbnJHM21Ma0Jiam9sSmVvMHpMMm9jUlV1dGhxbmVVeEdSWUxqVTBVWHdwNjJvaV9CUmlMQmNaVlpMQW5XRQ?oc=5"
+   "title": "外國駐港領團體驗皇崗口岸現代化設施- 香港",
+   "source": "大公文匯網",
+   "date": "12-04 09:21",
+   "iso": "2026-12-04T09:21:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XV19CU3pLRnZNNDVBcTJnY0JKR0F0LURLSEtBT2l2VktOQ3RYTk1qNmpzX0hrdXZpMWRjTk9XN1lraW1HVUdTdmpfbVNlTWZ2blFDQ21wdGM5WkJrek1wZVdMOGlfaFBvSzVIYTl2UFk?oc=5"
   },
   {
    "title": "外國駐港領團參觀皇崗口岸：讚高效便利促進灣區經貿",
@@ -90,25 +83,32 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tQjZvME9ld3lubVAxdjRIcGJlS3VwRDRXRTlDU1RUQ3NLaTlkOHZYaWNMY1BrbmZYTzVLV2VOVl8xdTA2cE5fdjZ5eFFuMnU3bTFIc1RvYUx6aURZdDBKaVpqOHd1NnRlQVZXb0s1QQ?oc=5"
   },
   {
-   "title": "外國駐港領團體驗皇崗口岸現代化設施",
+   "title": "男旅客輪椅藏14隻蜥蜴 皇崗口岸過關斷正",
+   "source": "on.cc東網",
+   "date": "12-04 06:10",
+   "iso": "2026-12-04T06:10:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1E5QURkNzlXbldDMUdjcDA3aWRuS2RzYVozNENMV25lS1FUTk5OQzV0VDNXNFF4SE5qOXptdkFDanpwQUhfRHNMcFJjcEY0ZDdTVG83Z0VEeVhnbmtHWFhSSDdMRURKRXpHXzF4Tk5BVEw3LU02N1NLUV9vRVNYanJtU3dNdDlEMHNn?oc=5"
+  },
+  {
+   "title": "40多名駐港領事參觀皇崗口岸 卓孝業：大樓象徵兩地互聯互通",
+   "source": "香港電台新聞網",
+   "date": "12-04 05:57",
+   "iso": "2026-12-04T05:57:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNnphaVpfTkxHNS10T1A5c0hsSml4QmZ0VHppZXdpc25mRWdiZ1pCdzBIY2YwZmtOaFM4aVl4Qlcya1FEQnVTZWlRSThaWDVxUXJHckgxSWhNTUpNREpSMUZTdm9HbDlZRGM5NktxMA?oc=5"
+  },
+  {
+   "title": "配合啟德主場館12月多場個唱 城巴開辦6條散場路線",
    "source": "香港文匯報",
-   "date": "12-04 08:20",
-   "iso": "2026-12-04T08:20:36+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xaEhiMS0ybWRYUkJGcnB1c1Vwd2thQVp5eUdkNEcwSmNLYlJHUjZTNlV0WWhYMnE2ZGQxdnIzbWZXaUNVWFF2UHhaYlNGa21WWkFTaUc1Nmdqa0hXcUgtb0Q2a3A3cThDUEJBSVJYd2l0d3ZVT1Fr?oc=5"
+   "date": "12-03 08:54",
+   "iso": "2026-12-03T08:54:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80QllmLWprLVhNbmZXV0gwaWpLUmltZHl2SkxTT1JNbWxBX3AtRXVPRVN2aXpMZHpVS25naFlvMGtvOUFkblpsVzI5czNoakcteUI5aUFOaUUxNG4yYVVOakZZSllJd2E5a3NqejVJalZpb2hyelhv?oc=5"
   },
   {
-   "title": "新皇崗口岸丨駐港公署率多國領事考察通關運作",
-   "source": "信報網站",
-   "date": "12-04 07:13",
-   "iso": "2026-12-04T07:13:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOWW5Kb0JRSDUwZnJ6cm9IZjdZcGdvaUNXOXRWNmtFQnlwbndfc0t1SU55STlveGNVUndCVG4xeERuWnYzRkVVZDRpWGRoY2VhY1ljVW80eTloak1jdzlCbFN4S0hTaWV5ZzEtR3VSWWJ0YVpHcFJnNFZSQ1R0WEg4N3JaYzdaVzJHY3Utdk56VHhzWkNtU3lvOTRtREJER2FldWU3bFI1NEw3aU1uNTluMUJUeFNTNGRDRlc4WXVRdU9CRVVXbEc1eFpNMzdPT2NnaThLLW5BT2VOZTZQX0hjRjdsS25yWDBIS0YtbHN4aF9VZUJ3dGZFa0o0MmdTRnh6dmxMd3NDRjQwSVRseFdjSWFOekpfVDdjTHpJNXZtYUcwZ1VrU1M1bUhpcTZwdktyUE9vRHR4bnlvWjJwYXdpQzV6T1RJMW4xNkpnbUltbWVMcGRNVk5RM3QtUnF6cFhZaHNqdg?oc=5"
-  },
-  {
-   "title": "外交公署組織多國駐港領事參觀新皇崗口岸 大讚「一地兩檢」 通關效率高",
-   "source": "巴士的報",
-   "date": "12-04 07:09",
-   "iso": "2026-12-04T07:09:31+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQOERnclphcDZyM19tWlFhMGxzWVlhWF9vY3hlay1xLUNncjJDQmN3TG1hQWdCYjFlNEMyYnhGclhQM2I0S1lnWTktajY4dlZQdm1PVFF5UUEteGtMS3dyOHpXT0o0WjBURVZsU0k5NHAyQ2hEMGNfbnA1eW9IdV9OMlFFRGVURDl1S3VrS28zQlFfQ2lRTEJLRGU4ay12WldmWGJnNXpxUUc1dVBEdnNOalRHcUdGclVXQXJJaV94RW12QW82U0RubGRMS2JDelJNSlFQZ2dhX19abzdheldmWXluQnd6dFFjTzhQNnVSeVV2Z1MwYlBiVmlqWHF0UDhIZFVXb3VudmhFWEZ1UGRMTk5uVEs2X0FCMjRCUklHRUlZeVZhSjdDUmM5Zm9GTVlMWjJ1b0t2Rk9TMTRXZzdwbjJKenNIWEpMVEJSeXlrMGNFcTNYbXBPalJTLWtkNTVydHlucDlNZTFjLWxQMXBr?oc=5"
+   "title": "皇崗口岸日均逾9萬人次出入境",
+   "source": "東方日報",
+   "date": "11-30 19:48",
+   "iso": "2026-11-30T19:48:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcVBPQ0tmaHA2U1l3OUtORTVobjVqZE5RRkpJZThuOWI2ZjJDamtfeTVQeGpnZFlRYjM5azlVd0VXWVFoMlVxY2pnRWdiX2d5RDlBRzBxMW44LXdJeDh2RFdqRGRFR2VUVmZnOEFuM2lGTFFtcWctdkFYREVhaktKYWZCOVZlb0p3T0dUR0xPc2NjemJxOGxEV09jbm1ObVpKYmNnWUljZXlOT01Qak9XcWZaNWFoWTVmRWZuZ2JDcy03bVo5VjhSbEdwODE2Ry1mcXBjaWgtYVloQXEtTmEyLWs1UDVLMEd5S0lhX1ZEWFEzdU5rdjdNRHlrWUp6M3pjQmVKZE9DZk5Uem9JY3QxYldycWtIWS1iMldhV1RIOVNYVldqLWpmdDJuZUNTYVZiOXA4Z1g3dGFONmVCa3NpTQ?oc=5"
   }
  ],
  "ok": true,
@@ -120,9 +120,14 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "週五",
-   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
    "level": "warn"
+  },
+  {
+   "tag": "週六",
+   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
+   "level": "info"
   },
   {
    "tag": "通告",
