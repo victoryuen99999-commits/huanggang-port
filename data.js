@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-04T21:47:32+08:00",
+ "generated_at": "2026-12-04T21:54:06+08:00",
  "date": "2026-12-04",
  "weekday": "星期五",
- "clock": "21:47",
+ "clock": "21:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -104,11 +104,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQOERnclphcDZyM19tWlFhMGxzWVlhWF9vY3hlay1xLUNncjJDQmN3TG1hQWdCYjFlNEMyYnhGclhQM2I0S1lnWTktajY4dlZQdm1PVFF5UUEteGtMS3dyOHpXT0o0WjBURVZsU0k5NHAyQ2hEMGNfbnA1eW9IdV9OMlFFRGVURDl1S3VrS28zQlFfQ2lRTEJLRGU4ay12WldmWGJnNXpxUUc1dVBEdnNOalRHcUdGclVXQXJJaV94RW12QW82U0RubGRMS2JDelJNSlFQZ2dhX19abzdheldmWXluQnd6dFFjTzhQNnVSeVV2Z1MwYlBiVmlqWHF0UDhIZFVXb3VudmhFWEZ1UGRMTk5uVEs2X0FCMjRCUklHRUlZeVZhSjdDUmM5Zm9GTVlMWjJ1b0t2Rk9TMTRXZzdwbjJKenNIWEpMVEJSeXlrMGNFcTNYbXBPalJTLWtkNTVydHlucDlNZTFjLWxQMXBr?oc=5"
   },
   {
-   "title": "皇崗口岸｜多國領事今參訪 越南領事稱印象深刻 助大灣區強經濟",
-   "source": "香港01",
-   "date": "12-04 06:52",
-   "iso": "2026-12-04T06:52:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQZEtnRGF4aXFkaXJpNVAycEd1bHFEVlVxRC1KcG42cW1FejdPSlRkbXhJd1JtVG8yOFdRaXZCQnl5eEFKNEJtVklzWDc0SW1nY1VsOEstUHZ3SnRRTU42N2VMQzRoQVg2cU9EeUdmVWdQQUx3NjBleEM4VWdCQWN4X3VGRFJqSzNlX0EwcEFkbVZiRTh2aHphNXZTVU41NGN2UEVNSUZuU1ZHTU5oRkFXOGRVTVNRRHJTSjR0ZzdCek8xMm5KNzcwYnQybUsxQWZZbFdpQjdrY05SWm1JTVRIYWxyWHB3bjVmcnM4X1liNkpkZlZNYk5ES3o5Wld0OUtIYjJSVG9XSDN3T2JmbDlhNkEtcWRRYmZ6T1V3b21qclVRUUp0Vk9INWNKSjZEZkFtN3hIWk05T2tSal8ySW5pQTJWcEhIZ09xNWNMOGJKVllFc2c3OHdfQ2FJbk5VcjhteEpvOXBTcHRjSjJJTll0SzJlQ0hPYnhDcHBRMXMyQ2RndWNpV2EyZlhiTjR1MTkxQUF6UUE1TXRqOHFMUzJSajJadnNDSFpsaDJuVzA4UmpXSmlacW15Z0lzYndYUQ?oc=5"
+   "title": "40多位駐港領事視察皇崗口岸 卓孝業指客流量創新高象徵兩地互通 - www.5news.com.hk",
+   "source": "www.5news.com.hk",
+   "date": "12-04 07:08",
+   "iso": "2026-12-04T07:08:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1janBDeVY1MFJpd20xR1pOTjgwUjNWdUxzTVJTSW9SMFVQSWgycVAtNUN5bWZGdTNvNHNQaGxRMllfREwzeUxubG01TkRBYnlVaDNoNTdJeDZoSHdRbEI2b2tubXVZVEpObHhTalBYamhjSDJJMVE?oc=5"
   }
  ],
  "ok": true,
