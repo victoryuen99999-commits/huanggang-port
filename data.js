@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-04T22:00:22+08:00",
+ "generated_at": "2026-12-04T22:06:53+08:00",
  "date": "2026-12-04",
  "weekday": "星期五",
- "clock": "22:00",
+ "clock": "22:06",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,8 +14,8 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
@@ -30,8 +30,8 @@ window.HGP_DATA = {
    "dep": 0
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
    "arr": 0,
@@ -54,6 +54,13 @@ window.HGP_DATA = {
  },
  "warnings": [],
  "news": [
+  {
+   "title": "外交部駐港公署組織多國駐港領事 參觀新皇崗口岸",
+   "source": "橙新聞",
+   "date": "12-04 13:58",
+   "iso": "2026-12-04T13:58:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPb2pTYzJKMFU3UmpjYmRpTVZxWTJZNmpoajhCQ0J1TGFhTzF2VjlsOEQzbDJ4MVNtNTZsdHk5aUc2ZDdZOWFLNVg5ekVjTXYtY1RlM0RpalVpeWRXaEJZVEdqMDUwcGx6ZEw0ZEU5SGJxRVZrV19Zd19kTlhrTXE5V284ZTdDOFhFYXhvQ18zZTVxOWZKWV9BWHUwb2V3RW5MUk10MXhmWW9iZXJ5aUNCMnJ0SWxobmM1Y05uLXk1cW9MbTdsSGc4TkIyX29lM1Y2YnhHb1FGaUpfUWNNNmZWSTNtX28zUEowUUhLTTBUMmZGd3JFYWhLQnRqc0E5ZEdSSFJKZXhGaTNYWjNRRVpMR244bXdfU2xvQ01zbEJrVGRLVUxhSGJMUjBKb045YXhzNjExVXhnT1NyMTROaVZnYnhyOTJ2U0dMTGhKVGp6VTJTUUVacWF2enFwSkt1U3hUVmlhcWVqREw?oc=5"
+  },
   {
    "title": "新皇崗口岸｜外交公署率多國駐港領事考察 卓孝業：上周末單日過關16萬人次創新高 - i-CABLE",
    "source": "i-CABLE",
@@ -102,13 +109,6 @@ window.HGP_DATA = {
    "date": "12-04 07:09",
    "iso": "2026-12-04T07:09:31+00:00",
    "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQOERnclphcDZyM19tWlFhMGxzWVlhWF9vY3hlay1xLUNncjJDQmN3TG1hQWdCYjFlNEMyYnhGclhQM2I0S1lnWTktajY4dlZQdm1PVFF5UUEteGtMS3dyOHpXT0o0WjBURVZsU0k5NHAyQ2hEMGNfbnA1eW9IdV9OMlFFRGVURDl1S3VrS28zQlFfQ2lRTEJLRGU4ay12WldmWGJnNXpxUUc1dVBEdnNOalRHcUdGclVXQXJJaV94RW12QW82U0RubGRMS2JDelJNSlFQZ2dhX19abzdheldmWXluQnd6dFFjTzhQNnVSeVV2Z1MwYlBiVmlqWHF0UDhIZFVXb3VudmhFWEZ1UGRMTk5uVEs2X0FCMjRCUklHRUlZeVZhSjdDUmM5Zm9GTVlMWjJ1b0t2Rk9TMTRXZzdwbjJKenNIWEpMVEJSeXlrMGNFcTNYbXBPalJTLWtkNTVydHlucDlNZTFjLWxQMXBr?oc=5"
-  },
-  {
-   "title": "40多位駐港領事視察皇崗口岸 卓孝業指客流量創新高象徵兩地互通 - www.5news.com.hk",
-   "source": "www.5news.com.hk",
-   "date": "12-04 07:08",
-   "iso": "2026-12-04T07:08:21+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1janBDeVY1MFJpd20xR1pOTjgwUjNWdUxzTVJTSW9SMFVQSWgycVAtNUN5bWZGdTNvNHNQaGxRMllfREwzeUxubG01TkRBYnlVaDNoNTdJeDZoSHdRbEI2b2tubXVZVEpObHhTalBYamhjSDJJMVE?oc=5"
   }
  ],
  "ok": true,
