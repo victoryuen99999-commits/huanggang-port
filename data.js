@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-05T20:59:15+08:00",
+ "generated_at": "2026-12-05T21:05:33+08:00",
  "date": "2026-12-05",
  "weekday": "星期六",
- "clock": "20:59",
+ "clock": "21:05",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,7 +45,7 @@ window.HGP_DATA = {
  "weather": {
   "temp": 24,
   "humidity": 93,
-  "wind": 8.4,
+  "wind": 8.1,
   "code": 3,
   "desc": "多雲",
   "tmax": 28,
@@ -62,13 +62,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12WV93SVhEWHhVS2JZZ3BLbVNOcVoyajZrQ1ZPUVhnQVpCMVBDWmZWbWxpOEdQenJKZnR1MlNualV1RFlCUGgyaktNeVE4bm5vZUpacS04eUlrVWExMUU5VVdQcGh4amFhbWRMdGw4RWdXc3JYSGxSNHFvd3cxUEU?oc=5"
   },
   {
-   "title": "謹言慎行｜推動灣區軟聯通從「通得過」邁向「用得好」",
-   "source": "dotdotnews",
-   "date": "12-05 03:40",
-   "iso": "2026-12-05T03:40:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WYkdLMzYzUFNrbC0xY29PUWhvNUtvUnZMazl0RWxLMkQ0SUhTaDl5bVM5clBla2JnMnFsZnhGRFlOU19BLVFqWjdrMldkOGI1X2Z6cWxTRGEtVXg5RHg2a3ItTFBKU3lyU0pnZGRxNWpOVG1hejJaM2xB?oc=5"
-  },
-  {
    "title": "華僑報",
    "source": "華僑報",
    "date": "12-04 19:28",
@@ -76,18 +69,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pSXhHUmxUemxOSUUweTVwaGFIUVJ1dFJlR0RaSEZhOVhyYVltTktWR2pLaC1ZV21VSkRRZFlOUURvY1VPWW5LSlV1ZzFtVl93aS0wWmwydzM?oc=5"
   },
   {
-   "title": "新皇崗口岸｜外交公署率多國駐港領事考察 卓孝業：上周末單日過關16萬人次創新高 - i-CABLE",
-   "source": "i-CABLE",
-   "date": "12-04 13:03",
-   "iso": "2026-12-04T13:03:02+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPYU1XZkNUQU9CbjY2SFE2dnVyYzRjc2wweEQ0cHBybUs4VEtyLVM2S3VsU25CUWgzSnM0a0FfbEJxbVpoNDNYbWRWUWxzUGEtTlRnY1Z3T2RGNlpDUTc4ZGdDLWt0YzhxVGwtZkdZREdTc2E3TXpnMlREZHladUVDM0tWMjRVTERseEdnb3NBZ0lXSDkweEg2NndFQkRLRUdILTRNUnRSTTJqWW5oaGlmZVVzS1NuYnRDSnlIUGYyRS1PZzhMOXZZZE9VNWtmYzAtM1U3eDBUaE5ha2pyWjEyZHZDUDhJQjNZSDJwcXk3YmhhT25MUUJ0cnJtV09tdFpwa2pKVmVxNnE2M0tRUjdnaDhGVk5yaUJJNVhoRk5iUmZ5NEl2N3R6QVRMQVAzNVFhazJNYWl4Qldid3FEMXpWWk4zNTQ2NWdGRVc0RDVyX1dQS1Nrc0xMYnFlYy1SRU1XNzBTd3RCWkx1c2x0RTFxSmRhU2g?oc=5"
-  },
-  {
    "title": "外國駐港領團體驗皇崗口岸現代化設施- 香港",
    "source": "大公文匯網",
    "date": "12-04 09:21",
    "iso": "2026-12-04T09:21:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XV19CU3pLRnZNNDVBcTJnY0JKR0F0LURLSEtBT2l2VktOQ3RYTk1qNmpzX0hrdXZpMWRjTk9XN1lraW1HVUdTdmpfbVNlTWZ2blFDQ21wdGM5WkJrek1wZVdMOGlfaFBvSzVIYTl2UFk?oc=5"
+  },
+  {
+   "title": "新皇崗口岸｜外交公署率多國駐港領事 考察口岸通關運作 - i-CABLE",
+   "source": "i-CABLE",
+   "date": "12-04 09:16",
+   "iso": "2026-12-04T09:16:20+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOd0ZmMTZlWXZOVkY1aEVKemFvSzNyOU5fYzFaRlA0dnFwRE02TkNLQXhZYk9tUG4wRW1HMVM2TjllUUhEMHhURW5ydHo4MWw3Rkk3ZWw1ZEJWSHlSa0dMMnRfM3dLc0EtSTF5c2JjczM0VE9Fdy1aNFVYZVZlaEJiQ3prYmo3NGVXd2hfa2VGeXA0cjI4SXhFWmk2blpvVGE2RzVzMlhfQVN3eFlJdkUza1JhUEItSHd1SnVmdGZYTFB5V3hmVGRMbF9CclFJTVlxWUV1VWc4aGFpcGFtQy1OelpVb00zNDhsQ2htUlhVYnI0OE9yTm9wd0tuRGVxX1EtMXdzcUFqNjhRVWdDQ1NZT3Q5YkxBWmtsU3lXUDhFZmhtbXp0WEtXRjRHMm55OXBDdzNQTE1OeGRGcmVFSFk1bGVaMldqU1B2MHZrbFZ2bVdSeDVUbk1ZTGNIUlE2Nm5FRkI5WEpNSW5uQQ?oc=5"
   },
   {
    "title": "外交部駐港公署組織外國駐港領事參觀新皇崗口岸",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "12-04 05:57",
    "iso": "2026-12-04T05:57:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNnphaVpfTkxHNS10T1A5c0hsSml4QmZ0VHppZXdpc25mRWdiZ1pCdzBIY2YwZmtOaFM4aVl4Qlcya1FEQnVTZWlRSThaWDVxUXJHckgxSWhNTUpNREpSMUZTdm9HbDlZRGM5NktxMA?oc=5"
+  },
+  {
+   "title": "皇崗口岸日均逾9萬人次出入境",
+   "source": "東方日報",
+   "date": "11-30 19:48",
+   "iso": "2026-11-30T19:48:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOcVBPQ0tmaHA2U1l3OUtORTVobjVqZE5RRkpJZThuOWI2ZjJDamtfeTVQeGpnZFlRYjM5azlVd0VXWVFoMlVxY2pnRWdiX2d5RDlBRzBxMW44LXdJeDh2RFdqRGRFR2VUVmZnOEFuM2lGTFFtcWctdkFYREVhaktKYWZCOVZlb0p3T0dUR0xPc2NjemJxOGxEV09jbm1ObVpKYmNnWUljZXlOT01Qak9XcWZaNWFoWTVmRWZuZ2JDcy03bVo5VjhSbEdwODE2Ry1mcXBjaWgtYVloQXEtTmEyLWs1UDVLMEd5S0lhX1ZEWFEzdU5rdjdNRHlrWUp6M3pjQmVKZE9DZk5Uem9JY3QxYldycWtIWS1iMldhV1RIOVNYVldqLWpmdDJuZUNTYVZiOXA4Z1g3dGFONmVCa3NpTQ?oc=5"
   }
  ],
  "ok": true,
