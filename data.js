@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-07T03:21:23+08:00",
+ "generated_at": "2026-12-07T03:28:13+08:00",
  "date": "2026-12-07",
  "weekday": "星期一",
- "clock": "03:21",
+ "clock": "03:28",
  "queue": {
   "arr": 0,
   "dep": 0
