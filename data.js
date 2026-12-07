@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-07T09:58:25+08:00",
+ "generated_at": "2026-12-07T17:53:42+08:00",
  "date": "2026-12-07",
  "weekday": "星期一",
- "clock": "09:58",
+ "clock": "17:53",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,17 +43,24 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 28,
-  "humidity": 67,
-  "wind": 10.4,
-  "code": 3,
-  "desc": "多雲",
-  "tmax": 30,
+  "temp": 26,
+  "humidity": 85,
+  "wind": 11.2,
+  "code": 2,
+  "desc": "局部多雲",
+  "tmax": 29,
   "tmin": 24,
-  "pop": 69
+  "pop": 37
  },
  "warnings": [],
  "news": [
+  {
+   "title": "新皇崗口岸帶動附近租盤交投 港人月租五千住五百呎｜財經透視‧延伸閱讀",
+   "source": "TVB",
+   "date": "12-07 00:15",
+   "iso": "2026-12-07T00:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQd00xTTZjUU96TUd4dXZfRlNuWDMtNFpMRTBuTmVQREFWd3Z3TC1FZ3g2WWJCNlVDR2tGOV9Oc0MtMXE4NU9OMW02N1phSVR1bEczYzdzMDNsOVgxLTVBUm5LQjhTY0JINTlxUDg3WDJTT0Vlc1VNUkRtbnRNZWVwM2tHUVhCRU1tanlVUmp0UnJGNmdPRXltNVpxTlVDVWRRUnhpcmNzS3lBaVhqYXRTb29QR3VkbWQtZmdnRFNyRkdIcTlOUFM1SzdJTzBSd2RBNEt1SXp2ellSUUxHLVAxX3Zud2ZWR0V0RG5CMlNHR3hyZTBfUTBKYlQ3OGF0TEJxR2VoMFhqUzhOMUg0aXFweWR0ZThhdFdESUdwTU5PQy0yNk5lVzVHVUt2TWhLYW94UElFaG13NEtMd2Y0WC1DakxFQ09FY2hQMF9mQnN0Wl9UTURnRUFHZ1dHY0ZvU1BhVWphZHN1WFR3aXhKeGF5elZONVVyT2xQN2J2UnV2ZEhJVGJJeHRpaGxiMTZGbkdLS19YU2ROUk9nOEVIX1ZQSTk3OVpMMlV2by1jVHVLMjFWdURfR2FhaC1pMA?oc=5"
+  },
   {
    "title": "哈利波特聖誕樹來深圳了！港人可從口岸過關打卡消費- 灣區生活",
    "source": "香港文匯報",
@@ -102,13 +109,6 @@ window.HGP_DATA = {
    "date": "12-04 09:21",
    "iso": "2026-12-04T09:21:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XV19CU3pLRnZNNDVBcTJnY0JKR0F0LURLSEtBT2l2VktOQ3RYTk1qNmpzX0hrdXZpMWRjTk9XN1lraW1HVUdTdmpfbVNlTWZ2blFDQ21wdGM5WkJrek1wZVdMOGlfaFBvSzVIYTl2UFk?oc=5"
-  },
-  {
-   "title": "新皇崗口岸｜外交公署率多國駐港領事 考察口岸通關運作 - i-CABLE",
-   "source": "i-CABLE",
-   "date": "12-04 09:16",
-   "iso": "2026-12-04T09:16:20+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOd0ZmMTZlWXZOVkY1aEVKemFvSzNyOU5fYzFaRlA0dnFwRE02TkNLQXhZYk9tUG4wRW1HMVM2TjllUUhEMHhURW5ydHo4MWw3Rkk3ZWw1ZEJWSHlSa0dMMnRfM3dLc0EtSTF5c2JjczM0VE9Fdy1aNFVYZVZlaEJiQ3prYmo3NGVXd2hfa2VGeXA0cjI4SXhFWmk2blpvVGE2RzVzMlhfQVN3eFlJdkUza1JhUEItSHd1SnVmdGZYTFB5V3hmVGRMbF9CclFJTVlxWUV1VWc4aGFpcGFtQy1OelpVb00zNDhsQ2htUlhVYnI0OE9yTm9wd0tuRGVxX1EtMXdzcUFqNjhRVWdDQ1NZT3Q5YkxBWmtsU3lXUDhFZmhtbXp0WEtXRjRHMm55OXBDdzNQTE1OeGRGcmVFSFk1bGVaMldqU1B2MHZrbFZ2bVdSeDVUbk1ZTGNIUlE2Nm5FRkI5WEpNSW5uQQ?oc=5"
   }
  ],
  "ok": true,
@@ -120,9 +120,9 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "有雨",
-   "text": "預測降雨機率 69%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
-   "level": "warn"
+   "tag": "傍晚",
+   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
+   "level": "info"
   },
   {
    "tag": "通告",
