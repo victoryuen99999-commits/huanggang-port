@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-08T08:35:16+08:00",
+ "generated_at": "2026-12-08T16:39:48+08:00",
  "date": "2026-12-08",
  "weekday": "星期二",
- "clock": "08:35",
+ "clock": "16:39",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 25,
-  "humidity": 85,
-  "wind": 9.7,
-  "code": 2,
-  "desc": "局部多雲",
+  "temp": 27,
+  "humidity": 78,
+  "wind": 12.1,
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 28,
-  "tmin": 24,
-  "pop": 81
+  "tmin": 23,
+  "pop": 96
  },
  "warnings": [],
  "news": [
@@ -120,13 +120,8 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
-   "level": "info"
-  },
-  {
    "tag": "有雨",
-   "text": "預測降雨機率 81%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 96%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
