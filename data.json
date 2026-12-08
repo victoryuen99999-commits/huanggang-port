@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-09T05:27:24+08:00",
+ "generated_at": "2026-12-09T05:34:09+08:00",
  "date": "2026-12-09",
  "weekday": "星期三",
- "clock": "05:27",
+ "clock": "05:34",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,7 +44,7 @@
  "weather": {
   "temp": 24,
   "humidity": 99,
-  "wind": 8.7,
+  "wind": 9.0,
   "code": 51,
   "desc": "毛毛雨",
   "tmax": 25,
