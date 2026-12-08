@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T08:28:31+08:00",
+ "generated_at": "2026-12-08T08:35:16+08:00",
  "date": "2026-12-08",
  "weekday": "星期二",
- "clock": "08:28",
+ "clock": "08:35",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,8 +43,8 @@
  },
  "weather": {
   "temp": 25,
-  "humidity": 88,
-  "wind": 9.2,
+  "humidity": 85,
+  "wind": 9.7,
   "code": 2,
   "desc": "局部多雲",
   "tmax": 28,
