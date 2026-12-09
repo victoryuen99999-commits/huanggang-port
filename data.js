@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-09T05:47:08+08:00",
+ "generated_at": "2026-12-09T13:27:04+08:00",
  "date": "2026-12-09",
  "weekday": "星期三",
- "clock": "05:47",
+ "clock": "13:27",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,12 +43,12 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 24,
-  "humidity": 99,
-  "wind": 9.1,
-  "code": 51,
-  "desc": "毛毛雨",
-  "tmax": 25,
+  "temp": 21,
+  "humidity": 98,
+  "wind": 13.5,
+  "code": 95,
+  "desc": "雷暴",
+  "tmax": 26,
   "tmin": 16,
   "pop": 100
  },
@@ -68,13 +68,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mV0hFNWxNRGc2dXR0TDRYT0ZUYW0zSUhVaUlSUWotb0ZkMm5fOW85TlNweVViQWx5N0xyOHEzT1R6by01blVEWk56YzBQRFZEMDh6cnQtbzhMNUc2R0MzcDZFbjFrZENFdmVMS2FWTmU?oc=5"
   },
   {
-   "title": "新皇崗口岸帶動附近租盤交投 港人月租五千住五百呎｜財經透視‧延伸閱讀",
-   "source": "TVB",
-   "date": "12-07 00:15",
-   "iso": "2026-12-07T00:15:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQd00xTTZjUU96TUd4dXZfRlNuWDMtNFpMRTBuTmVQREFWd3Z3TC1FZ3g2WWJCNlVDR2tGOV9Oc0MtMXE4NU9OMW02N1phSVR1bEczYzdzMDNsOVgxLTVBUm5LQjhTY0JINTlxUDg3WDJTT0Vlc1VNUkRtbnRNZWVwM2tHUVhCRU1tanlVUmp0UnJGNmdPRXltNVpxTlVDVWRRUnhpcmNzS3lBaVhqYXRTb29QR3VkbWQtZmdnRFNyRkdIcTlOUFM1SzdJTzBSd2RBNEt1SXp2ellSUUxHLVAxX3Zud2ZWR0V0RG5CMlNHR3hyZTBfUTBKYlQ3OGF0TEJxR2VoMFhqUzhOMUg0aXFweWR0ZThhdFdESUdwTU5PQy0yNk5lVzVHVUt2TWhLYW94UElFaG13NEtMd2Y0WC1DakxFQ09FY2hQMF9mQnN0Wl9UTURnRUFHZ1dHY0ZvU1BhVWphZHN1WFR3aXhKeGF5elZONVVyT2xQN2J2UnV2ZEhJVGJJeHRpaGxiMTZGbkdLS19YU2ROUk9nOEVIX1ZQSTk3OVpMMlV2by1jVHVLMjFWdURfR2FhaC1pMA?oc=5"
-  },
-  {
    "title": "40多名駐港領事參觀皇崗口岸 卓孝業：大樓象徵兩地互聯互通",
    "source": "香港電台新聞網",
    "date": "12-04 05:57",
@@ -91,18 +84,18 @@ window.HGP_DATA = {
    "level": "warn"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
-  },
-  {
    "tag": "有雨",
    "text": "預測降雨機率 100%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
+   "tag": "雷暴",
+   "text": "雷暴可能影響露天崗位及戶外上落客區，按程序避雷。",
+   "level": "warn"
+  },
+  {
    "tag": "通告",
-   "text": "口岸相關新聞 3 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 2 條，見「口岸新聞」。",
    "level": "info"
   },
   {
