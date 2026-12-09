@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-09T13:27:04+08:00",
+ "generated_at": "2026-12-09T13:33:39+08:00",
  "date": "2026-12-09",
  "weekday": "星期三",
- "clock": "13:27",
+ "clock": "13:33",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,8 +44,8 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 21,
-  "humidity": 98,
-  "wind": 13.5,
+  "humidity": 97,
+  "wind": 12.7,
   "code": 95,
   "desc": "雷暴",
   "tmax": 26,
@@ -66,13 +66,6 @@ window.HGP_DATA = {
    "date": "12-08 13:36",
    "iso": "2026-12-08T13:36:36+00:00",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mV0hFNWxNRGc2dXR0TDRYT0ZUYW0zSUhVaUlSUWotb0ZkMm5fOW85TlNweVViQWx5N0xyOHEzT1R6by01blVEWk56YzBQRFZEMDh6cnQtbzhMNUc2R0MzcDZFbjFrZENFdmVMS2FWTmU?oc=5"
-  },
-  {
-   "title": "40多名駐港領事參觀皇崗口岸 卓孝業：大樓象徵兩地互聯互通",
-   "source": "香港電台新聞網",
-   "date": "12-04 05:57",
-   "iso": "2026-12-04T05:57:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TNnphaVpfTkxHNS10T1A5c0hsSml4QmZ0VHppZXdpc25mRWdiZ1pCdzBIY2YwZmtOaFM4aVl4Qlcya1FEQnVTZWlRSThaWDVxUXJHckgxSWhNTUpNREpSMUZTdm9HbDlZRGM5NktxMA?oc=5"
   }
  ],
  "ok": true,
@@ -95,7 +88,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 2 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 1 條，見「口岸新聞」。",
    "level": "info"
   },
   {
