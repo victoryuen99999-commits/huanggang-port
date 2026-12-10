@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-10T17:18:38+08:00",
+ "generated_at": "2026-12-10T17:24:54+08:00",
  "date": "2026-12-10",
  "weekday": "星期四",
- "clock": "17:18",
+ "clock": "17:24",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -55,6 +55,13 @@ window.HGP_DATA = {
  "warnings": [],
  "news": [
   {
+   "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
+   "source": "香港01",
+   "date": "12-10 09:17",
+   "iso": "2026-12-10T09:17:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUk5aVjRQbDBhOU13UDdMdURTQmdGcTNzeC15VnVIb3BZWVl2QzNaRTJZekNTM3ZueWNkd2Ric2ZLa2tFak5zSFc2MjJ6UE1TU21GYTcxR3VuLWJIUm00M1NoOGhMbDZmZjFTNjNlSmNTX3EtM294S1BiLUZDSWw1TFJmNTZjdlVUM2FUa3pETTVfaXZ1QWhFVDhXZ25GZW5JT3VnOTJSa0pmUHQ3dk9TaHE5UzJwMW10dkJibmtiMjFkTGhydzBlOVhSOTV1NVBURDhNMnNOZXFJNW4wWlN6WUdBVnptenpoeGdTWTBOR1V5NUhFMy03YkJ1ckdDQk9IMGRHQzZZWW5nZE0tZFJjTkNDbDFyeDlUVTFRQ1pBLUxsQy1INkN5ODZNalNCbzc5SnNjU09tSVVaRTdWNktaeW9sUUNZVHFMVUxGQ25ZcEVLOHpjNFhpQ3Y5RGIxQkVLdU1NbFBQZUk5cEtUQy1ZRzNTR244QzRHZ3J2TGwwU2NfTkViNmc?oc=5"
+  },
+  {
    "title": "深圳8大口岸攻略｜皇崗24小時、1關口最少人！附福田蓮塘好去處",
    "source": "香港01",
    "date": "12-10 07:37",
@@ -86,6 +93,11 @@ window.HGP_DATA = {
  "ok": true,
  "vehicle_events": [
   {
+   "t": 1796894242000,
+   "s": "香港01",
+   "ti": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費"
+  },
+  {
    "t": 1796814098000,
    "s": "香港經濟日報HKET",
    "ti": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%"
@@ -109,7 +121,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 4 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
    "level": "info"
   },
   {
