@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-12T02:52:42+08:00",
+ "generated_at": "2026-12-12T02:58:57+08:00",
  "date": "2026-12-12",
  "weekday": "星期六",
- "clock": "02:52",
+ "clock": "02:58",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,16 +44,23 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 14,
-  "humidity": 89,
-  "wind": 9.8,
+  "humidity": 91,
+  "wind": 10.6,
   "code": 0,
   "desc": "天晴",
   "tmax": 22,
-  "tmin": 13,
+  "tmin": 14,
   "pop": 16
  },
  "warnings": [],
  "news": [
+  {
+   "title": "新皇崗口岸對出 3的士串燒相撞 4人受傷",
+   "source": "香港01",
+   "date": "12-11 17:47",
+   "iso": "2026-12-11T17:47:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNFRZdmI3dnlFTk82dkh5QXVneGdwaEZ6N2lnS0pvUnVEQ0RTbnJwb2lHZDNkLW00Qm5EajFIRTd4WnVlaHJPbWZBOGg3Mm5zV0VhR2VpVmQwd1dzSVIwUkJHeEw0MVNDYWtjYVNzemoyRFdCVnZ2bDNGQjkzVWotSy13VVpob0Y4andpbUdmYTlld2ttbXN3Z18xaWJYTkw0YkdvOHVaQlVzRWN5N2psVnktWkUzVVVQektSTGQ1Z3VsVzNCUFdaQ2RHcnNVMFFtRHJGeGJiVmltazBWRVFKOVl3dC1aT0xtMGFiZ2NTb1BxMW8yMHQzUlVoRHdMcmxlTmtzSWR6Q3NEN0o0YlltemlrNHhoUWE2MVJUNWpMTzlrSjQ?oc=5"
+  },
   {
    "title": "李慧琼總結上任近一年工作 7月曾加開會議通過皇崗口岸港方口岸區條例草案",
    "source": "TVB",
@@ -121,7 +128,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
    "level": "info"
   },
   {
