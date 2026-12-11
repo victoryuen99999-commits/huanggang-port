@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-11T10:48:28+08:00",
+ "generated_at": "2026-12-11T10:54:39+08:00",
  "date": "2026-12-11",
  "weekday": "星期五",
- "clock": "10:48",
+ "clock": "10:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -83,6 +83,13 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObkowR1RTLTZsSDhZSDk2QmhLS1p0VUtxYm9nOWI0M2VtZG9xUjNWeGtUV1B0ekhnTUU0WFJpX0J2anY0cDlJVFhYeE5EWGRVWWxaTTN3X2J4RXBIb0RScVphY21DUHh0OU5XZTV3Ul9TckIwTVZBeDdIQTExdm1ieUtZQjM5RWhLRGVqZllKb1Q1Q05ibl9LRW1nZUN0MW4ySXZUWDI0ZWp5TmVGVUE4MUdIZzFGRGVMNUlDNm9LenJMd0wwTHgtdnk4MVloaDcxd0N6UW5CQXVka19oUkxLZlBtZEhBZGpSaEVvUGl4X0ZJUUlJSExUMEtSRHdabTZPWjlWX2V4anFISzZRQmt1c1hXM2otN1h6dDJrUGp4dTktM3EwRnNpMnFta3FJUThFSUZCYjlNMGlzaWNFYTdRRE85TDVndU04cjBoTnhxRmE5TTU5OGIzRHE1M3VEZko0UXZBdFJ1Tk9UQldYTXljVktiNm1GOE8zc2VNb0JrOGFwd1pESENKNV9Zek5PaEFqU3JCdWVtN3JxYldidkRNa1NpZmp6dWktYmFPUG5HaWo5RDFLWjN2Z0lRMHhGNUVzNXZzdVlYbDBDeFQyNUVzakpuWXlXZExsb3FmQWNiSG1WcnZkTUtJYzRsczVFQkJWYl9DaHJnT0h1TjZ4WXlKSXZoU0s2dEowUi1XRGFnNzA5Z21RZmd3eEdFcEdVOU9qNFNlWUZfZw?oc=5"
   },
   {
+   "title": "時事全方位｜巴士加價(一)",
+   "source": "Now 新聞",
+   "date": "12-09 05:41",
+   "iso": "2026-12-09T05:41:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidUltZnNkS0JCQm1EOEUtM3FWbHRob0RPdXlrYlBNSTB0UGdZZXVrUGtpLWlFc3UyRFNvaHktYXFWOC1IRzJ1dFNhOUh1RmpuUXNuQXYzT3BfZ0hZZE54bGdR?oc=5"
+  },
+  {
    "title": "新皇崗口岸帶動附近租盤交投 港人月租五千住五百呎｜財經透視‧延伸閱讀",
    "source": "TVB",
    "date": "12-07 00:15",
@@ -101,6 +108,11 @@ window.HGP_DATA = {
    "t": 1796814098000,
    "s": "香港經濟日報HKET",
    "ti": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%"
+  },
+  {
+   "t": 1796794860000,
+   "s": "Now 新聞",
+   "ti": "時事全方位｜巴士加價(一)"
   }
  ],
  "tips": [
@@ -121,7 +133,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
    "level": "info"
   },
   {
