@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T17:24:54+08:00",
- "date": "2026-12-10",
- "weekday": "星期四",
- "clock": "17:24",
+ "generated_at": "2026-12-11T10:02:28+08:00",
+ "date": "2026-12-11",
+ "weekday": "星期五",
+ "clock": "10:02",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,22 +42,29 @@
   }
  },
  "weather": {
-  "temp": 21,
-  "humidity": 67,
-  "wind": 8.6,
-  "code": 0,
-  "desc": "天晴",
-  "tmax": 23,
-  "tmin": 15,
-  "pop": 69
+  "temp": 14,
+  "humidity": 96,
+  "wind": 10.0,
+  "code": 82,
+  "desc": "強驟雨",
+  "tmax": 16,
+  "tmin": 14,
+  "pop": 100
  },
  "warnings": [],
  "news": [
   {
+   "title": "立法會內會總結今年工作 至今合共通過18項政府法案",
+   "source": "TVB",
+   "date": "12-10 15:18",
+   "iso": "2026-12-10T15:18:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOY1lWSGNxM0ZaYlRjMmJtQUdwV2VNSVdreUl0ek9oY1ZMbUx6OGlBc0doQTQwTk9fNkZ0ME1XRlctNHNDQ0k5QU9DNlV4X1I5ejlROHFETkozLTF0eUprYkFtb294VGZzN1AzcEhOejNvelBxSnhCQ3hKV2FQYVJuYWtnell0RWswWkh2MjN3YkJiR1lvXzN2a05Pd0g0Y2oyeUVPRHpVRGdudElDVE16dEdVUVp2a3FiTUtMRFhVdzVkdXV4UUFJZy1ESWJsU2h5S2gtY2tEWmF0aXBxNTBYUXB4VXhqeWp2UHlqLWdLakFpcXRDNFhnV3dralU5b1RwOEtTVkVBYVA3VHR1dEFlRzlLM1d0Y1R2ZjFSLTdZd2E5VVUwd1VjbXRiS01BZWJzUFJYek56TnZ0VTltQWgxNUFaWWZMTmMyWFlUZUtUNUxPdw?oc=5"
+  },
+  {
    "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
    "source": "香港01",
-   "date": "12-10 09:17",
-   "iso": "2026-12-10T09:17:22+00:00",
+   "date": "12-10 09:26",
+   "iso": "2026-12-10T09:26:19+00:00",
    "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUk5aVjRQbDBhOU13UDdMdURTQmdGcTNzeC15VnVIb3BZWVl2QzNaRTJZekNTM3ZueWNkd2Ric2ZLa2tFak5zSFc2MjJ6UE1TU21GYTcxR3VuLWJIUm00M1NoOGhMbDZmZjFTNjNlSmNTX3EtM294S1BiLUZDSWw1TFJmNTZjdlVUM2FUa3pETTVfaXZ1QWhFVDhXZ25GZW5JT3VnOTJSa0pmUHQ3dk9TaHE5UzJwMW10dkJibmtiMjFkTGhydzBlOVhSOTV1NVBURDhNMnNOZXFJNW4wWlN6WUdBVnptenpoeGdTWTBOR1V5NUhFMy03YkJ1ckdDQk9IMGRHQzZZWW5nZE0tZFJjTkNDbDFyeDlUVTFRQ1pBLUxsQy1INkN5ODZNalNCbzc5SnNjU09tSVVaRTdWNktaeW9sUUNZVHFMVUxGQ25ZcEVLOHpjNFhpQ3Y5RGIxQkVLdU1NbFBQZUk5cEtUQy1ZRzNTR244QzRHZ3J2TGwwU2NfTkViNmc?oc=5"
   },
   {
@@ -82,6 +89,13 @@
    "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObkowR1RTLTZsSDhZSDk2QmhLS1p0VUtxYm9nOWI0M2VtZG9xUjNWeGtUV1B0ekhnTUU0WFJpX0J2anY0cDlJVFhYeE5EWGRVWWxaTTN3X2J4RXBIb0RScVphY21DUHh0OU5XZTV3Ul9TckIwTVZBeDdIQTExdm1ieUtZQjM5RWhLRGVqZllKb1Q1Q05ibl9LRW1nZUN0MW4ySXZUWDI0ZWp5TmVGVUE4MUdIZzFGRGVMNUlDNm9LenJMd0wwTHgtdnk4MVloaDcxd0N6UW5CQXVka19oUkxLZlBtZEhBZGpSaEVvUGl4X0ZJUUlJSExUMEtSRHdabTZPWjlWX2V4anFISzZRQmt1c1hXM2otN1h6dDJrUGp4dTktM3EwRnNpMnFta3FJUThFSUZCYjlNMGlzaWNFYTdRRE85TDVndU04cjBoTnhxRmE5TTU5OGIzRHE1M3VEZko0UXZBdFJ1Tk9UQldYTXljVktiNm1GOE8zc2VNb0JrOGFwd1pESENKNV9Zek5PaEFqU3JCdWVtN3JxYldidkRNa1NpZmp6dWktYmFPUG5HaWo5RDFLWjN2Z0lRMHhGNUVzNXZzdVlYbDBDeFQyNUVzakpuWXlXZExsb3FmQWNiSG1WcnZkTUtJYzRsczVFQkJWYl9DaHJnT0h1TjZ4WXlKSXZoU0s2dEowUi1XRGFnNzA5Z21RZmd3eEdFcEdVOU9qNFNlWUZfZw?oc=5"
   },
   {
+   "title": "時事全方位｜巴士加價(一)",
+   "source": "Now 新聞",
+   "date": "12-09 05:41",
+   "iso": "2026-12-09T05:41:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidUltZnNkS0JCQm1EOEUtM3FWbHRob0RPdXlrYlBNSTB0UGdZZXVrUGtpLWlFc3UyRFNvaHktYXFWOC1IRzJ1dFNhOUh1RmpuUXNuQXYzT3BfZ0hZZE54bGdR?oc=5"
+  },
+  {
    "title": "新皇崗口岸帶動附近租盤交投 港人月租五千住五百呎｜財經透視‧延伸閱讀",
    "source": "TVB",
    "date": "12-07 00:15",
@@ -92,7 +106,7 @@
  "ok": true,
  "vehicle_events": [
   {
-   "t": 1796894242000,
+   "t": 1796894779000,
    "s": "香港01",
    "ti": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費"
   },
@@ -100,6 +114,11 @@
    "t": 1796814098000,
    "s": "香港經濟日報HKET",
    "ti": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%"
+  },
+  {
+   "t": 1796794860000,
+   "s": "Now 新聞",
+   "ti": "時事全方位｜巴士加價(一)"
   }
  ],
  "tips": [
@@ -109,18 +128,18 @@
    "level": "ok"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
+   "tag": "週五",
+   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
+   "level": "warn"
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 69%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 100%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 7 條，見「口岸新聞」。",
    "level": "info"
   },
   {
