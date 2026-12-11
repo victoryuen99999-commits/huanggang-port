@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T10:54:39+08:00",
- "date": "2026-12-11",
- "weekday": "星期五",
- "clock": "10:54",
+ "generated_at": "2026-12-12T02:16:57+08:00",
+ "date": "2026-12-12",
+ "weekday": "星期六",
+ "clock": "02:16",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -13,28 +13,28 @@
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,16 +43,23 @@
  },
  "weather": {
   "temp": 14,
-  "humidity": 97,
-  "wind": 10.5,
-  "code": 63,
-  "desc": "中雨",
-  "tmax": 16,
-  "tmin": 14,
-  "pop": 100
+  "humidity": 89,
+  "wind": 8.9,
+  "code": 0,
+  "desc": "天晴",
+  "tmax": 22,
+  "tmin": 13,
+  "pop": 16
  },
  "warnings": [],
  "news": [
+  {
+   "title": "李慧琼總結上任近一年工作 7月曾加開會議通過皇崗口岸港方口岸區條例草案",
+   "source": "TVB",
+   "date": "12-11 04:49",
+   "iso": "2026-12-11T04:49:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOTHg5S19zemc1UGFFa094amN3cXBXVGJUNmpvUHhZTkQwX0g3R1ZpR3VfZW5BNUp5blVrSXE0ZnVydUlScVRoS3pndDY3cF8xTXczeFVUZlhxMXBEcEJUWkpHMmZpVDRldjk5MUV0blAxeVUwRkpBdktETXJkQzgydzZrS1RXcTdvdnY2MjNiUEVhYTF5Z3RTMVhldXVmT0tNQkxRTGxsSUZ1Ums1QnZBV2Zka3dFS1dQOEtmM1BzWGJsSFFZd3A1TmxLeXhucUJGM0h4bXROU2p0ZklCaHQwaFJDa3hTX2FvbGZyUFYxUkNTc25SSlBaSy1jNVpzalZ4WDlXcXMwZ3dSbEVFcDZzaHVQb2JMOE9RTF81TzRSR01CZzhQTmxoMGNmM0RJU0lVdng4MExfSW5kQVE5V0dFcmZtR29XdG9uVjNhSDRraVlLNUtOc1NEU1Y1UERYdlpsdE1QVlFLSFlCZDZIRmJoNmhfRzliNTRwQlZQbFJoT1pLTFRJaVFKMW1HTXBPeE9BaG4zOWYzN2JKcFoxQUZBdm9FNkNtLWVpYTd0d1c0MWcxdXk5cU11S2I4NnFDLUp0bGdjYU5kVWlxTXFiZmRZNTF4R3g?oc=5"
+  },
   {
    "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
    "source": "香港01",
@@ -63,8 +70,8 @@
   {
    "title": "深圳8大口岸攻略｜皇崗24小時、1關口最少人！附福田蓮塘好去處",
    "source": "香港01",
-   "date": "12-10 07:37",
-   "iso": "2026-12-10T07:37:32+00:00",
+   "date": "12-10 08:55",
+   "iso": "2026-12-10T08:55:47+00:00",
    "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOWXRGU1BqQ2RsWGhiSVB1X2ZaYVY0QVFUbWxXUDFwQkZFQmRSVmkybnFJNnh4NHRUbDZ1TXl2WURZbU85RURJTG5rN2lkMzRsQ0xaeU1WQ2M0emUwWWNJSkhNVXAtNDQ4SklBYXlQNk5wbUM3ZTJSVlZCVFpseTRqU0YxelBSbzdkUEEya1NGQ2d2cDF5TDh4RktJZHR2UFJyUW11X3FxMEthaEhkQXZjTXNmREgyZDlKbHZOZUpqay1mdkZObWRJNzlXenN2eHFyMko5VW9WZkN4eDNXc1NuMllLTFZkaW1zT29QY2FkVXhnSGpwekdwa1Z4elVlT2dfMllWUVRoZHBSeGlEMHJia1dMZUEwNkRDNUtVdE9uSHpMWkZoVkJ1ZGJxbWtSOHh5dVItZnN2VlVlNzFRUC1QaXF0cjRabUJJT2l0ZlI2UVhFZ0JTUUxPQ1VuV1JXcS1SaXI1U3dkUXdZNDNVMFUySEVub3lKS3FzaS0xWGNsamRIM3h4cFow?oc=5"
   },
   {
@@ -80,20 +87,6 @@
    "date": "12-09 11:01",
    "iso": "2026-12-09T11:01:38+00:00",
    "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObkowR1RTLTZsSDhZSDk2QmhLS1p0VUtxYm9nOWI0M2VtZG9xUjNWeGtUV1B0ekhnTUU0WFJpX0J2anY0cDlJVFhYeE5EWGRVWWxaTTN3X2J4RXBIb0RScVphY21DUHh0OU5XZTV3Ul9TckIwTVZBeDdIQTExdm1ieUtZQjM5RWhLRGVqZllKb1Q1Q05ibl9LRW1nZUN0MW4ySXZUWDI0ZWp5TmVGVUE4MUdIZzFGRGVMNUlDNm9LenJMd0wwTHgtdnk4MVloaDcxd0N6UW5CQXVka19oUkxLZlBtZEhBZGpSaEVvUGl4X0ZJUUlJSExUMEtSRHdabTZPWjlWX2V4anFISzZRQmt1c1hXM2otN1h6dDJrUGp4dTktM3EwRnNpMnFta3FJUThFSUZCYjlNMGlzaWNFYTdRRE85TDVndU04cjBoTnhxRmE5TTU5OGIzRHE1M3VEZko0UXZBdFJ1Tk9UQldYTXljVktiNm1GOE8zc2VNb0JrOGFwd1pESENKNV9Zek5PaEFqU3JCdWVtN3JxYldidkRNa1NpZmp6dWktYmFPUG5HaWo5RDFLWjN2Z0lRMHhGNUVzNXZzdVlYbDBDeFQyNUVzakpuWXlXZExsb3FmQWNiSG1WcnZkTUtJYzRsczVFQkJWYl9DaHJnT0h1TjZ4WXlKSXZoU0s2dEowUi1XRGFnNzA5Z21RZmd3eEdFcEdVOU9qNFNlWUZfZw?oc=5"
-  },
-  {
-   "title": "時事全方位｜巴士加價(一)",
-   "source": "Now 新聞",
-   "date": "12-09 05:41",
-   "iso": "2026-12-09T05:41:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBidUltZnNkS0JCQm1EOEUtM3FWbHRob0RPdXlrYlBNSTB0UGdZZXVrUGtpLWlFc3UyRFNvaHktYXFWOC1IRzJ1dFNhOUh1RmpuUXNuQXYzT3BfZ0hZZE54bGdR?oc=5"
-  },
-  {
-   "title": "新皇崗口岸帶動附近租盤交投 港人月租五千住五百呎｜財經透視‧延伸閱讀",
-   "source": "TVB",
-   "date": "12-07 00:15",
-   "iso": "2026-12-07T00:15:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQd00xTTZjUU96TUd4dXZfRlNuWDMtNFpMRTBuTmVQREFWd3Z3TC1FZ3g2WWJCNlVDR2tGOV9Oc0MtMXE4NU9OMW02N1phSVR1bEczYzdzMDNsOVgxLTVBUm5LQjhTY0JINTlxUDg3WDJTT0Vlc1VNUkRtbnRNZWVwM2tHUVhCRU1tanlVUmp0UnJGNmdPRXltNVpxTlVDVWRRUnhpcmNzS3lBaVhqYXRTb29QR3VkbWQtZmdnRFNyRkdIcTlOUFM1SzdJTzBSd2RBNEt1SXp2ellSUUxHLVAxX3Zud2ZWR0V0RG5CMlNHR3hyZTBfUTBKYlQ3OGF0TEJxR2VoMFhqUzhOMUg0aXFweWR0ZThhdFdESUdwTU5PQy0yNk5lVzVHVUt2TWhLYW94UElFaG13NEtMd2Y0WC1DakxFQ09FY2hQMF9mQnN0Wl9UTURnRUFHZ1dHY0ZvU1BhVWphZHN1WFR3aXhKeGF5elZONVVyT2xQN2J2UnV2ZEhJVGJJeHRpaGxiMTZGbkdLS19YU2ROUk9nOEVIX1ZQSTk3OVpMMlV2by1jVHVLMjFWdURfR2FhaC1pMA?oc=5"
   }
  ],
  "ok": true,
@@ -107,11 +100,6 @@
    "t": 1796814098000,
    "s": "香港經濟日報HKET",
    "ti": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%"
-  },
-  {
-   "t": 1796794860000,
-   "s": "Now 新聞",
-   "ti": "時事全方位｜巴士加價(一)"
   }
  ],
  "tips": [
@@ -121,18 +109,18 @@
    "level": "ok"
   },
   {
-   "tag": "週五",
-   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
    "level": "warn"
   },
   {
-   "tag": "有雨",
-   "text": "預測降雨機率 100%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
-   "level": "warn"
+   "tag": "週六",
+   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
+   "level": "info"
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
    "level": "info"
   },
   {
