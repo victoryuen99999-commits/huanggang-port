@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-12T03:05:21+08:00",
+ "generated_at": "2026-12-12T03:11:38+08:00",
  "date": "2026-12-12",
  "weekday": "星期六",
- "clock": "03:05",
+ "clock": "03:11",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -54,6 +54,13 @@ window.HGP_DATA = {
  },
  "warnings": [],
  "news": [
+  {
+   "title": "新皇崗口岸對出3的士「串燒」 綠的車尾嚴重凹陷 2司機2乘客輕傷",
+   "source": "星島頭條",
+   "date": "12-11 19:01",
+   "iso": "2026-12-11T19:01:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPMEN1OTZzRXpRWVZTXzg2NF9Scm1PMUdrSDMwSG1PZFVpU0lhUjRxV0J3M0JmaUpHNnpZS0JvZll5U05mM3MzR3dxZGU3TDQybEU5NFhTaTdrVV9lbkZWRVhMdWVwYlMyc3ZMai00dy0xTXZob2stT0pBX2pna1RidHRrenpSQmpLOUh6SWNMb1VhSjZLcHY1N1pNRTY3Z1gtOWdHdmtGeXZycU5abFl5LUlodVgtNUZYMDF6T0pvNDl4MXFRLVJBSnF4NkFRc19uTFFUdkxidEVTbzVoTHdzcllEc3ZLcmo2YllCX2ZFNmZMb3JlQzZyc29FcjRqekJsYTVLc1RnSmppU19vaEo4SUxfVkhkMFcyUENKS08zS2ZxZW9ScEVJc1FsNEdNM1ZYa01CMGdSX2xZYnJsc3JZeWxSRlhDZURKN2U4TGFrXzJjbzVpME5RdnNkSnNPWlI2MXJoTXpDT29mWTNBdG9sSmprSnVXbDJPQnVPSGhrdHExbEFoMktDcUlOV0FKQ2Q2?oc=5"
+  },
   {
    "title": "新皇崗口岸對出 3的士串燒相撞 4人受傷",
    "source": "香港01",
@@ -128,7 +135,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 7 條，見「口岸新聞」。",
    "level": "info"
   },
   {
