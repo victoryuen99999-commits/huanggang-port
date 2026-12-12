@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T17:52:46+08:00",
+ "generated_at": "2026-12-12T18:00:08+08:00",
  "date": "2026-12-12",
  "weekday": "星期六",
- "clock": "17:52",
+ "clock": "18:00",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,8 +43,8 @@
  },
  "weather": {
   "temp": 20,
-  "humidity": 84,
-  "wind": 17.0,
+  "humidity": 85,
+  "wind": 17.1,
   "code": 2,
   "desc": "局部多雲",
   "tmax": 22,
@@ -103,15 +103,21 @@
    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZERUTW8xMmd3ZlBnU0RzUzF5UDVmbzZ2TmtNOGpSOGNQVmQ4WW9pT1FXU1JzZEVFVGlXV1g2UnAyWEJlOUZ5bW1BNC15MC1EQ3Z5V0pwOFZtRnEwTnZTT2RuNE5PTUtsZWxnaUhBeUs3d3kydFQtbnBCUWR4VTc2YmFrZVRlQzBhMGdqcVZ6d3JjOVgtcXBsdkFJd0dXczNWRzBHbFgxVlpIejBGdjE3LUFZMWJGSUNnc1NPbVJwNzktWWVScC1WQklDa21NNmY4c0xpeG9wYl9MU2JXcFRsOWpGR1RFVFkzQkVRMjNQS0xnSHhCYzg1TVdkYlNjV3I2NnFxQ3FOSENHc3JyeVN2X0UzZkRIQXVldE1LRVVqZlVQNzBaa1FlZVpkQ0kwY2NGTTJpWm0wZVlKRWM?oc=5"
   },
   {
-   "title": "李慧琼總結上任近一年工作 7月曾加開會議通過皇崗口岸港方口岸區條例草案",
-   "source": "TVB",
-   "date": "12-11 04:49",
-   "iso": "2026-12-11T04:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPQW9rcnpSVU9WSTZGUWNnMFpIdG9vSlBlSG9RZ0w4c2x0aFlHazdCaUZZZmliMGxQV3N0d09Hei1qcUVmWGFSNnBoQjJZNWFJbzU2SlAwdnlHbUwtOUZSNHlWaUxXdFlFTll6ejZBT1pQT2lsam1acFBoUGhzMWVaNERCU3dsLVJUY0hvM0drSnJqRDM3SHlxSHVfQXNuSngxUGVscmY4QlIxTXh3OHowWjQ4MzdsMUN3T0JlYUk2N0VaZDNZbUt6RlJXYTJNb21neG13M3dxdzNuc1phMDhRNkxCRE9oTGc1ZDI2eFdqTE4ySks2UzdhWmRtQ0JPOFNsQU1pdzJGb2Y5VjV2Y2NlbjdhbHJHMWg3VzRHLTlLbHZpZmhiRVNQWW53Uk8zTlpuei11WGVOZS1LQjVyaUpVU1hCTmExNDl6am1fQVl0d1pTN0wzZFAzRV9YdlB3VFNpTVFuM1VqMUlPU1Z5cDN1QzAzazgtbTRlZWdBX3EwS2trTGVhRHhzWEx0RHhRZjZNS0V6by02dE9SU25xTUhYQTR3anE2RXQ4ZEd0T2FiUGEtVExDWllkVFo5QnctaWlVZXRpbTJBV28xOTB1SElLWDRYSlI?oc=5"
+   "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
+   "source": "香港01",
+   "date": "12-10 09:26",
+   "iso": "2026-12-10T09:26:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUk5aVjRQbDBhOU13UDdMdURTQmdGcTNzeC15VnVIb3BZWVl2QzNaRTJZekNTM3ZueWNkd2Ric2ZLa2tFak5zSFc2MjJ6UE1TU21GYTcxR3VuLWJIUm00M1NoOGhMbDZmZjFTNjNlSmNTX3EtM294S1BiLUZDSWw1TFJmNTZjdlVUM2FUa3pETTVfaXZ1QWhFVDhXZ25GZW5JT3VnOTJSa0pmUHQ3dk9TaHE5UzJwMW10dkJibmtiMjFkTGhydzBlOVhSOTV1NVBURDhNMnNOZXFJNW4wWlN6WUdBVnptenpoeGdTWTBOR1V5NUhFMy03YkJ1ckdDQk9IMGRHQzZZWW5nZE0tZFJjTkNDbDFyeDlUVTFRQ1pBLUxsQy1INkN5ODZNalNCbzc5SnNjU09tSVVaRTdWNktaeW9sUUNZVHFMVUxGQ25ZcEVLOHpjNFhpQ3Y5RGIxQkVLdU1NbFBQZUk5cEtUQy1ZRzNTR244QzRHZ3J2TGwwU2NfTkViNmc?oc=5"
   }
  ],
  "ok": true,
- "vehicle_events": [],
+ "vehicle_events": [
+  {
+   "t": 1796894779000,
+   "s": "香港01",
+   "ti": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費"
+  }
+ ],
  "tips": [
   {
    "tag": "天氣",
