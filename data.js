@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-13T10:41:56+08:00",
+ "generated_at": "2026-12-13T10:48:08+08:00",
  "date": "2026-12-13",
  "weekday": "星期日",
- "clock": "10:41",
+ "clock": "10:48",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,8 +44,8 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 22,
-  "humidity": 98,
-  "wind": 9.8,
+  "humidity": 99,
+  "wind": 8.4,
   "code": 81,
   "desc": "驟雨",
   "tmax": 25,
@@ -53,11 +53,6 @@ window.HGP_DATA = {
   "pop": 96
  },
  "warnings": [
-  {
-   "title": "黃色暴雨警告信號",
-   "desc": "黃色暴雨警告信號在09時50分發出( 2026年12月13日 )。",
-   "updated": "Sun, 13 Dec 2026 09:50:00 +0800"
-  },
   {
    "title": "雷暴警告",
    "desc": "雷暴警告在09時20分發出( 2026年12月13日 )。",
@@ -138,7 +133,7 @@ window.HGP_DATA = {
  "tips": [
   {
    "tag": "警告",
-   "text": "天文台現正生效：黃色暴雨警告信號、雷暴警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "text": "天文台現正生效：雷暴警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
    "level": "warn"
   },
   {
