@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-13T10:09:20+08:00",
+ "generated_at": "2026-12-13T10:15:34+08:00",
  "date": "2026-12-13",
  "weekday": "星期日",
- "clock": "10:09",
+ "clock": "10:15",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,8 +44,8 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 22,
-  "humidity": 97,
-  "wind": 10.4,
+  "humidity": 98,
+  "wind": 10.8,
   "code": 81,
   "desc": "驟雨",
   "tmax": 25,
@@ -101,13 +101,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZERUTW8xMmd3ZlBnU0RzUzF5UDVmbzZ2TmtNOGpSOGNQVmQ4WW9pT1FXU1JzZEVFVGlXV1g2UnAyWEJlOUZ5bW1BNC15MC1EQ3Z5V0pwOFZtRnEwTnZTT2RuNE5PTUtsZWxnaUhBeUs3d3kydFQtbnBCUWR4VTc2YmFrZVRlQzBhMGdqcVZ6d3JjOVgtcXBsdkFJd0dXczNWRzBHbFgxVlpIejBGdjE3LUFZMWJGSUNnc1NPbVJwNzktWWVScC1WQklDa21NNmY4c0xpeG9wYl9MU2JXcFRsOWpGR1RFVFkzQkVRMjNQS0xnSHhCYzg1TVdkYlNjV3I2NnFxQ3FOSENHc3JyeVN2X0UzZkRIQXVldE1LRVVqZlVQNzBaa1FlZVpkQ0kwY2NGTTJpWm0wZVlKRWM?oc=5"
   },
   {
-   "title": "李慧琼總結上任近一年工作 7月曾加開會議通過皇崗口岸港方口岸區條例草案",
-   "source": "TVB",
-   "date": "12-11 04:49",
-   "iso": "2026-12-11T04:49:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPQW9rcnpSVU9WSTZGUWNnMFpIdG9vSlBlSG9RZ0w4c2x0aFlHazdCaUZZZmliMGxQV3N0d09Hei1qcUVmWGFSNnBoQjJZNWFJbzU2SlAwdnlHbUwtOUZSNHlWaUxXdFlFTll6ejZBT1pQT2lsam1acFBoUGhzMWVaNERCU3dsLVJUY0hvM0drSnJqRDM3SHlxSHVfQXNuSngxUGVscmY4QlIxTXh3OHowWjQ4MzdsMUN3T0JlYUk2N0VaZDNZbUt6RlJXYTJNb21neG13M3dxdzNuc1phMDhRNkxCRE9oTGc1ZDI2eFdqTE4ySks2UzdhWmRtQ0JPOFNsQU1pdzJGb2Y5VjV2Y2NlbjdhbHJHMWg3VzRHLTlLbHZpZmhiRVNQWW53Uk8zTlpuei11WGVOZS1LQjVyaUpVU1hCTmExNDl6am1fQVl0d1pTN0wzZFAzRV9YdlB3VFNpTVFuM1VqMUlPU1Z5cDN1QzAzazgtbTRlZWdBX3EwS2trTGVhRHhzWEx0RHhRZjZNS0V6by02dE9SU25xTUhYQTR3anE2RXQ4ZEd0T2FiUGEtVExDWllkVFo5QnctaWlVZXRpbTJBV28xOTB1SElLWDRYSlI?oc=5"
-  },
-  {
    "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
    "source": "香港01",
    "date": "12-10 09:26",
@@ -120,6 +113,13 @@ window.HGP_DATA = {
    "date": "12-10 07:37",
    "iso": "2026-12-10T07:37:32+00:00",
    "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOWXRGU1BqQ2RsWGhiSVB1X2ZaYVY0QVFUbWxXUDFwQkZFQmRSVmkybnFJNnh4NHRUbDZ1TXl2WURZbU85RURJTG5rN2lkMzRsQ0xaeU1WQ2M0emUwWWNJSkhNVXAtNDQ4SklBYXlQNk5wbUM3ZTJSVlZCVFpseTRqU0YxelBSbzdkUEEya1NGQ2d2cDF5TDh4RktJZHR2UFJyUW11X3FxMEthaEhkQXZjTXNmREgyZDlKbHZOZUpqay1mdkZObWRJNzlXenN2eHFyMko5VW9WZkN4eDNXc1NuMllLTFZkaW1zT29QY2FkVXhnSGpwekdwa1Z4elVlT2dfMllWUVRoZHBSeGlEMHJia1dMZUEwNkRDNUtVdE9uSHpMWkZoVkJ1ZGJxbWtSOHh5dVItZnN2VlVlNzFRUC1QaXF0cjRabUJJT2l0ZlI2UVhFZ0JTUUxPQ1VuV1JXcS1SaXI1U3dkUXdZNDNVMFUySEVub3lKS3FzaS0xWGNsamRIM3h4cFow?oc=5"
+  },
+  {
+   "title": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%【附各路線新收費】",
+   "source": "香港經濟日報HKET",
+   "date": "12-09 11:01",
+   "iso": "2026-12-09T11:01:38+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxObkowR1RTLTZsSDhZSDk2QmhLS1p0VUtxYm9nOWI0M2VtZG9xUjNWeGtUV1B0ekhnTUU0WFJpX0J2anY0cDlJVFhYeE5EWGRVWWxaTTN3X2J4RXBIb0RScVphY21DUHh0OU5XZTV3Ul9TckIwTVZBeDdIQTExdm1ieUtZQjM5RWhLRGVqZllKb1Q1Q05ibl9LRW1nZUN0MW4ySXZUWDI0ZWp5TmVGVUE4MUdIZzFGRGVMNUlDNm9LenJMd0wwTHgtdnk4MVloaDcxd0N6UW5CQXVka19oUkxLZlBtZEhBZGpSaEVvUGl4X0ZJUUlJSExUMEtSRHdabTZPWjlWX2V4anFISzZRQmt1c1hXM2otN1h6dDJrUGp4dTktM3EwRnNpMnFta3FJUThFSUZCYjlNMGlzaWNFYTdRRE85TDVndU04cjBoTnhxRmE5TTU5OGIzRHE1M3VEZko0UXZBdFJ1Tk9UQldYTXljVktiNm1GOE8zc2VNb0JrOGFwd1pESENKNV9Zek5PaEFqU3JCdWVtN3JxYldidkRNa1NpZmp6dWktYmFPUG5HaWo5RDFLWjN2Z0lRMHhGNUVzNXZzdVlYbDBDeFQyNUVzakpuWXlXZExsb3FmQWNiSG1WcnZkTUtJYzRsczVFQkJWYl9DaHJnT0h1TjZ4WXlKSXZoU0s2dEowUi1XRGFnNzA5Z21RZmd3eEdFcEdVOU9qNFNlWUZfZw?oc=5"
   }
  ],
  "ok": true,
@@ -128,6 +128,11 @@ window.HGP_DATA = {
    "t": 1796894779000,
    "s": "香港01",
    "ti": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費"
+  },
+  {
+   "t": 1796814098000,
+   "s": "香港經濟日報HKET",
+   "ti": "巴士加價｜來往陸路口岸「B線」加幅超平均值皇崗口岸B15及B10加幅達17.4%"
   }
  ],
  "tips": [
