@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-13T10:35:19+08:00",
+ "generated_at": "2026-12-13T10:41:56+08:00",
  "date": "2026-12-13",
  "weekday": "星期日",
- "clock": "10:35",
+ "clock": "10:41",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -110,8 +110,8 @@ window.HGP_DATA = {
   {
    "title": "深圳8大口岸攻略｜皇崗24小時、1關口最少人！附福田蓮塘好去處",
    "source": "香港01",
-   "date": "12-10 07:37",
-   "iso": "2026-12-10T07:37:32+00:00",
+   "date": "12-10 08:55",
+   "iso": "2026-12-10T08:55:47+00:00",
    "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOWXRGU1BqQ2RsWGhiSVB1X2ZaYVY0QVFUbWxXUDFwQkZFQmRSVmkybnFJNnh4NHRUbDZ1TXl2WURZbU85RURJTG5rN2lkMzRsQ0xaeU1WQ2M0emUwWWNJSkhNVXAtNDQ4SklBYXlQNk5wbUM3ZTJSVlZCVFpseTRqU0YxelBSbzdkUEEya1NGQ2d2cDF5TDh4RktJZHR2UFJyUW11X3FxMEthaEhkQXZjTXNmREgyZDlKbHZOZUpqay1mdkZObWRJNzlXenN2eHFyMko5VW9WZkN4eDNXc1NuMllLTFZkaW1zT29QY2FkVXhnSGpwekdwa1Z4elVlT2dfMllWUVRoZHBSeGlEMHJia1dMZUEwNkRDNUtVdE9uSHpMWkZoVkJ1ZGJxbWtSOHh5dVItZnN2VlVlNzFRUC1QaXF0cjRabUJJT2l0ZlI2UVhFZ0JTUUxPQ1VuV1JXcS1SaXI1U3dkUXdZNDNVMFUySEVub3lKS3FzaS0xWGNsamRIM3h4cFow?oc=5"
   },
   {
