@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-14T15:14:36+08:00",
- "date": "2026-12-14",
- "weekday": "星期一",
- "clock": "15:14",
+ "generated_at": "2026-12-15T10:31:38+08:00",
+ "date": "2026-12-15",
+ "weekday": "星期二",
+ "clock": "10:31",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,20 +43,20 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 22,
-  "humidity": 59,
-  "wind": 10.2,
+  "temp": 18,
+  "humidity": 66,
+  "wind": 11.9,
   "code": 0,
   "desc": "天晴",
   "tmax": 22,
-  "tmin": 14,
+  "tmin": 13,
   "pop": 0
  },
  "warnings": [],
  "news": [
   {
    "title": "新皇崗口岸巴士開通 葵芳街市生意受影響",
-   "source": "星島日報美國版",
+   "source": "Singtaousa",
    "date": "12-14 03:22",
    "iso": "2026-12-14T03:22:33+00:00",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmdIVW92UU9HZzhHV3FKbUF3a1NRY25zQmhpR3M5OWFIdm1ab0JzbWxEU09KUG1PUnFiaWItMEpJUDVoU0NsWE44MG9uQXoyZGZOck54T09qbGl0c01pWWdTc2w1Y2YzZ1Vrd2t1aE1pUE5DZWlBTE1ReWQ3b0g2ZXFzSzFGQ3VHQXUtcHhFRC1ESjlfSmNiQnQwR1p6Q2M?oc=5"
@@ -80,7 +80,7 @@ window.HGP_DATA = {
    "source": "堅料網",
    "date": "12-14 01:22",
    "iso": "2026-12-14T01:22:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQS25JdndBc050ZVozTFgxU1RRbnlsRFl1NG0zak90YzFhVmNUcGRna1R2eXJzTkhLeWNEZUxBNUhPeGFyLVZfdnVlekQyTUh3ODZSZHZlV0V2ZFllMUVpXzk3bUt2c2JlcmUtUXJRRkVnVjRjb19jRnBZZjRTeUg3ZUlsY0V0VVNCeFNGWEU4OXNDZm9SQ2FUdnFIaE5VNTNkRlZVSGpidkVfcm81STdaSXl4UE9iT01mSW85ZW9GWXlaUUxFc1ZIVUdBSklOeThKM3BIa0k2NVl2LWVhcDJFUmt2UUY3UW9IdlhlSkpIOG5FTTFTWnpxdlc2em0tZ2ttY1cxZTZhV1BDZVBIazExVWVqSGVLcWhsZnJGOExYa19pNk9hU2p4TzJjeVR1akx2aWEySFpuY0wyVjkyc2I2QkFTbUtfUVZxdGg0MWkxTWpydzF2OUhnbVo0c2h5OEpUNWxKdHJwVmlZOU9qd3J4OERmX2ltU0o0c25VZUc1MHphSFNGUXRwOXRKWlN1RUFPdG5IS053aGZ5cUxscDU0aXpMYVkxbllOUjM2SXJ4SGw5VU5Mc21TWUdMNlVacHZfb29GckxNVUx2d0dlNWZiRWJzXzcxcXZ1MlFESEdhS2NuOXk5ekpwOVI3Z2ZaRC1vSTlMNFNSWDFHeUJPOHd2LTZsZ3hQbVlM?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPRWxJam0zc0xGeDRpd3lBV0t3blVZOFhENWFQZHRycHpWRXlnVmd1N1NweVJINktXTlpRVjFqMGtoSXdYT1FyWWdqU19wUTExMG5QNlZqcXJXYWFQQkkwSkNsM1ZXM0dLOWp5bVhZQ1QyRXNzR1B5VnU5bXNfT0RrYl9teVVsQzZIWGRkUlh4SVRBUzdTMkw2aFFzZG1uY2dvVkhlZ3Bic3ppdnhVT2ktdlphOXUxa2JGNDh0ZmlTeUo3d0w4dnluSTlsdUZZTEt5VXc2TGxTZ2VhU2t5cWk3Z3J6bDRsdFZuaElnMTZoZ3otR3dFazJuQktEUEgzRWsxNENxOXFQc0xCalZSVksySWtsMmxLTmRBdkNCMGFrdlNwTEQzNVVUZ1BrQUVRUERmakx0a2xDdjVqazQ3dE11ODIxU3AwQlFmOTd2MjZnNHBQczNvbW1KV3lUUmNoR2lNbkdydXRBaU9VWngxNDEtZ1RldmlscVB6eXJGOEdPYjE3SHg3Q00xYm43d0s5NkRCTUx1VXhXNERRVW8xSHVrRUw2bFhEdENPeXNFc2RZWVVaVktiUTlCQTFKOGpGa1ExV0RZUnRoNFBmbjNiVE93?oc=5"
   },
   {
    "title": "新皇崗口岸開通｜九巴擬B10不途經青衣特別班次變固定班次 葵芳半小時可直達口岸",
@@ -104,18 +104,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
   },
   {
-   "title": "回放｜直擊第60屆工展會首日現場- 直播",
+   "title": "北上玩得夜無有怕 六大口岸過關懶人包",
    "source": "香港文匯報",
-   "date": "12-12 04:27",
-   "iso": "2026-12-12T04:27:17+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkREhUbnBleTFsdEk5UTctejdRU2ZYVnpmRlI0cmlyMXlrSlpPNmFxTmpHRXJEZ0pXUkxTcUIxTlN0M2RIX2E0Q292TE8zOVlTNjdBVTZSNEs2RV9MQzFUaU9QZDRaOTQ5ZXRZcnpWemhybHRYNUQw?oc=5"
+   "date": "12-12 03:00",
+   "iso": "2026-12-12T03:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xX0N5YlgxWTFHSld5YzB2NnhXR3dhWUpCZldwUTItc051Nzh1TldkcUpsclIwdlp0bFFHbzBiMmlUemdTUEFOYWQ1QzVfcXV6YjVNWGxqOTQtVFl1RkRTQnMyVVNIM2Y3MS1oaGNFN2NkZUMwcjg4?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [
   {
    "t": 1797218553000,
-   "s": "星島日報美國版",
+   "s": "Singtaousa",
    "ti": "新皇崗口岸巴士開通 葵芳街市生意受影響"
   },
   {
