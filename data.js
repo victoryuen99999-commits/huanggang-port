@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-15T10:44:20+08:00",
+ "generated_at": "2026-12-15T10:50:34+08:00",
  "date": "2026-12-15",
  "weekday": "星期二",
- "clock": "10:44",
+ "clock": "10:50",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,7 +45,7 @@ window.HGP_DATA = {
  "weather": {
   "temp": 18,
   "humidity": 66,
-  "wind": 11.9,
+  "wind": 12.3,
   "code": 0,
   "desc": "天晴",
   "tmax": 22,
@@ -104,11 +104,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
   },
   {
-   "title": "北上玩得夜無有怕 六大口岸過關懶人包",
+   "title": "深圳羅湖口岸出入境客流突破7000萬人次- 灣區生活",
    "source": "香港文匯報",
-   "date": "12-12 03:00",
-   "iso": "2026-12-12T03:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xX0N5YlgxWTFHSld5YzB2NnhXR3dhWUpCZldwUTItc051Nzh1TldkcUpsclIwdlp0bFFHbzBiMmlUemdTUEFOYWQ1QzVfcXV6YjVNWGxqOTQtVFl1RkRTQnMyVVNIM2Y3MS1oaGNFN2NkZUMwcjg4?oc=5"
+   "date": "12-13 10:47",
+   "iso": "2026-12-13T10:47:10+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93d2ZBN1BiaE5yQVdLX3FwaWpUVEpJVTZLcmNEQzRrcDNOWVNEOXM1WkZaQmJDUmhoU1J2bGhEQWN5RzJpaW52WExMY2RBS0htNEJaNDRvMTJrVElER2lteVBFOWU3TmQ5X3dtdDY2ZEE4WGs3a1g0?oc=5"
   }
  ],
  "ok": true,
