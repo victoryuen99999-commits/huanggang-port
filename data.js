@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-16T18:30:42+08:00",
+ "generated_at": "2026-12-16T18:36:56+08:00",
  "date": "2026-12-16",
  "weekday": "星期三",
- "clock": "18:30",
+ "clock": "18:36",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -84,10 +84,10 @@ window.HGP_DATA = {
   },
   {
    "title": "新皇崗口岸開通｜九巴擬B10不途經青衣特別班次變固定班次 葵芳半小時可直達口岸",
-   "source": "singtao.ca",
-   "date": "12-13 23:16",
-   "iso": "2026-12-13T23:16:04+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPNC0tcVpkajV2eVo0LWdYcXpqVVNCT2F6bnhua2ZwbFl2S0NOWHFJMHVydzU1SWZyQzN1Ym94YngwVTB2Y2xCbnA1RlY3VTZIQnZZbGtkeHdBcThKT05EMmlfeVI4bzRZUnhtaWo5N3E5bkhJT3VkT2dPblhvTzJCUzhNd2NUVE5yXzJVSHRVZEVZQjNOb2t2SDBQcjV6NFNfTGZEMHgyZ2NBLWoxU2F4YVBaaHBlamM5TW9DQzBTbmVSVExGU19oZVluSFRmYjVHanVMcnB6SDJRVmhTOU9rOGMxWXlUTFlKT2draTM0MHlyRVRnS0hnaHROTVVRT0F1SjRSNnF3cEd3YWxidTA0R2lkWnJiV0IzQXN6dWlzcVVqS1MxbU94OGtfOVlWVjd1eTZzeHdhNFppWHBJX3ZWTmUtbTVYdkdCeUtLZjZYOGZFek1uRENBZkRBenNpS3I2NlhoZXlQTW8tN3pqX0YyQjkzdEsxM2x3WHRpTUNkNEs0d1BTUzg2Z0FNUlFQWDhZWHBaSUQ0SDN6dnhTa2tNWHl0OXE2Zkx1dk9FcmtXcUh1eld6cjhnR0Vmejl2ZmFkM2dqZmJ4U1V2VzJiUk9DSXF1NGtoa2lBNGhFd2NJQVd2TEI0a1B5TUlXLUswLVhMWDBxUENTSC1mREFDaGt4b3pGQ2ZOUdIBjAFBVV95cUxPWnRhUE55QUNudkV1cjZKX0wySUgwT0NkTlZNdmxjRWxkR2xhRUtkYjloQVdVcVpUdWdTTzBrRDVUbDE1dmE1emlIVFMxMFNpbjRzMk1yLXZENEVGemdSbGZ2R2hfbnIteF9XNFE2M25xc0FpZF9TNWdQZnI5ZVMwdjVIWjlkNW5NSHVxcQ?oc=5"
+   "source": "星島頭條",
+   "date": "12-13 23:06",
+   "iso": "2026-12-13T23:06:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOVlNoTDJmOEhOdFppNzg4VjBxUWpKdnFPRUFJVWItUUVrRmlPQnNiRG81aGp0R0gzS1NzWEhUblh1Mk80WlRSSE41QjJOempNbE9nSk51Y3FRT3E1ZC14cDZUcHRESkVDbDJ5endVc0RVZ3U2SEk0QTJDTlNPdUljQmNrX0N4WXZTMG5oYUZOTXVfMEpuNXVrUmxtSU9HYUNsakFYWVlpMWVEWXh6dkxmWnpETUl0cEprYVNuTGhMSU1vN1lQLU9TdG9FbTh0MGI0WXNCTEp5cUw4RXhBZ2hFT3d2Uk9ob3pNUmhaWnhUcEF5c21rQ1J1LUxXVUhxaVdmSnFKM29yNnJlODZSaDNBaVVpb3cxa2l5WDZTNWNDRUJ3WEJLaHp2TlVScXZLNjhXN3Joc3gtTkdfNm5WZVozY0cwZ0pmMVdYZklZUlZoRFdVVWpBb3R1dXBOU2lZaTg5YmNSMmcwVWFwRTNPdkVza2dnVHJVcUUwalhzMC1MNHV3XzVfVlhFVzFOcDNGNm9Rc25DdmxfamwwZkNoYms3ckxQT2E5a0xJamRMdWxBQ1Z3MGlQYnBQNXh1ZFJTUm45YlBldzFVYXdnZXlpd3JGb2gtYS1OeDdDUnJUeW0yWEkybUlFSlktelpfSmxkaUJSc3pnMk5ZNUtPYWM?oc=5"
   },
   {
    "title": "新皇崗口岸開通｜巴士直達口岸成葵芳街市死穴 檔主嘆生意銳減被逼減少入貨",
