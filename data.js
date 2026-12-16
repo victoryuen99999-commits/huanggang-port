@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-16T07:02:51+08:00",
+ "generated_at": "2026-12-16T17:53:02+08:00",
  "date": "2026-12-16",
  "weekday": "星期三",
- "clock": "07:02",
+ "clock": "17:53",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,8 +14,8 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
@@ -30,8 +30,8 @@ window.HGP_DATA = {
    "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
    "arr": 0,
@@ -43,24 +43,17 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 14,
-  "humidity": 83,
-  "wind": 14.4,
+  "temp": 16,
+  "humidity": 80,
+  "wind": 10.9,
   "code": 3,
   "desc": "多雲",
-  "tmax": 17,
+  "tmax": 20,
   "tmin": 13,
-  "pop": 16
+  "pop": 49
  },
  "warnings": [],
  "news": [
-  {
-   "title": "重拾北上回憶！ 「聖誕皇巴士團」新田出發最平$100穿梭港九睇燈飾",
-   "source": "香港文匯報",
-   "date": "12-15 05:30",
-   "iso": "2026-12-15T05:30:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LNnFvQmstenh6QTBVT1V3bEI0RGN0WFVEN0ZsZnRRZ3VJUDVPZTZFd2FWaHZCTHdaRW4zRXdzMVFUT3lneDRxWE1IRTBrRS1TcFRiYjZTQzVlQmhBWlV3X3JwLWhRMlFaTDVHaGozUDA2cDFxUHpV?oc=5"
-  },
   {
    "title": "新皇崗口岸巴士開通 葵芳街市生意受影響",
    "source": "Singtaousa",
@@ -109,15 +102,17 @@ window.HGP_DATA = {
    "date": "12-13 23:00",
    "iso": "2026-12-13T23:00:39+00:00",
    "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
+  },
+  {
+   "title": "新皇崗口岸對出 3的士串燒相撞 4人受傷送院",
+   "source": "香港01",
+   "date": "12-11 17:47",
+   "iso": "2026-12-11T17:47:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZERUTW8xMmd3ZlBnU0RzUzF5UDVmbzZ2TmtNOGpSOGNQVmQ4WW9pT1FXU1JzZEVFVGlXV1g2UnAyWEJlOUZ5bW1BNC15MC1EQ3Z5V0pwOFZtRnEwTnZTT2RuNE5PTUtsZWxnaUhBeUs3d3kydFQtbnBCUWR4VTc2YmFrZVRlQzBhMGdqcVZ6d3JjOVgtcXBsdkFJd0dXczNWRzBHbFgxVlpIejBGdjE3LUFZMWJGSUNnc1NPbVJwNzktWWVScC1WQklDa21NNmY4c0xpeG9wYl9MU2JXcFRsOWpGR1RFVFkzQkVRMjNQS0xnSHhCYzg1TVdkYlNjV3I2NnFxQ3FOSENHc3JyeVN2X0UzZkRIQXVldE1LRVVqZlVQNzBaa1FlZVpkQ0kwY2NGTTJpWm0wZVlKRWM?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [
-  {
-   "t": 1797312600000,
-   "s": "香港文匯報",
-   "ti": "重拾北上回憶！ 「聖誕皇巴士團」新田出發最平$100穿梭港九睇燈飾"
-  },
   {
    "t": 1797218553000,
    "s": "Singtaousa",
@@ -136,8 +131,8 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "tag": "傍晚",
+   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
    "level": "info"
   },
   {
