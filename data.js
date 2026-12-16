@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-16T18:18:13+08:00",
+ "generated_at": "2026-12-16T18:24:29+08:00",
  "date": "2026-12-16",
  "weekday": "星期三",
- "clock": "18:18",
+ "clock": "18:24",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -104,11 +104,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
   },
   {
-   "title": "新皇崗口岸對出 3的士串燒相撞 4人受傷送院",
+   "title": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費",
    "source": "香港01",
-   "date": "12-11 17:47",
-   "iso": "2026-12-11T17:47:19+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZERUTW8xMmd3ZlBnU0RzUzF5UDVmbzZ2TmtNOGpSOGNQVmQ4WW9pT1FXU1JzZEVFVGlXV1g2UnAyWEJlOUZ5bW1BNC15MC1EQ3Z5V0pwOFZtRnEwTnZTT2RuNE5PTUtsZWxnaUhBeUs3d3kydFQtbnBCUWR4VTc2YmFrZVRlQzBhMGdqcVZ6d3JjOVgtcXBsdkFJd0dXczNWRzBHbFgxVlpIejBGdjE3LUFZMWJGSUNnc1NPbVJwNzktWWVScC1WQklDa21NNmY4c0xpeG9wYl9MU2JXcFRsOWpGR1RFVFkzQkVRMjNQS0xnSHhCYzg1TVdkYlNjV3I2NnFxQ3FOSENHc3JyeVN2X0UzZkRIQXVldE1LRVVqZlVQNzBaa1FlZVpkQ0kwY2NGTTJpWm0wZVlKRWM?oc=5"
+   "date": "12-10 09:26",
+   "iso": "2026-12-10T09:26:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUk5aVjRQbDBhOU13UDdMdURTQmdGcTNzeC15VnVIb3BZWVl2QzNaRTJZekNTM3ZueWNkd2Ric2ZLa2tFak5zSFc2MjJ6UE1TU21GYTcxR3VuLWJIUm00M1NoOGhMbDZmZjFTNjNlSmNTX3EtM294S1BiLUZDSWw1TFJmNTZjdlVUM2FUa3pETTVfaXZ1QWhFVDhXZ25GZW5JT3VnOTJSa0pmUHQ3dk9TaHE5UzJwMW10dkJibmtiMjFkTGhydzBlOVhSOTV1NVBURDhNMnNOZXFJNW4wWlN6WUdBVnptenpoeGdTWTBOR1V5NUhFMy03YkJ1ckdDQk9IMGRHQzZZWW5nZE0tZFJjTkNDbDFyeDlUVTFRQ1pBLUxsQy1INkN5ODZNalNCbzc5SnNjU09tSVVaRTdWNktaeW9sUUNZVHFMVUxGQ25ZcEVLOHpjNFhpQ3Y5RGIxQkVLdU1NbFBQZUk5cEtUQy1ZRzNTR244QzRHZ3J2TGwwU2NfTkViNmc?oc=5"
   }
  ],
  "ok": true,
@@ -122,6 +122,11 @@ window.HGP_DATA = {
    "t": 1797203112000,
    "s": "星島頭條",
    "ti": "新皇崗口岸開通｜巴士直達口岸成葵芳街市死穴 檔主嘆生意銳減被逼減少入貨"
+  },
+  {
+   "t": 1796894779000,
+   "s": "香港01",
+   "ti": "新皇崗口岸巴士優惠｜九巴「搭2程 俾1程」 城巴港島區首程免費"
   }
  ],
  "tips": [
