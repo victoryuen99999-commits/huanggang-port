@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-18T04:17:29+08:00",
+ "generated_at": "2026-12-18T07:00:05+08:00",
  "date": "2026-12-18",
  "weekday": "星期五",
- "clock": "04:17",
+ "clock": "07:00",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -22,27 +22,36 @@ window.HGP_DATA = {
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
    "arr": 99,
    "dep": 99
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
    "dep": 99
   }
  },
- "weather": null,
+ "weather": {
+  "temp": 17,
+  "humidity": 93,
+  "wind": 7.5,
+  "code": 80,
+  "desc": "驟雨",
+  "tmax": 20,
+  "tmin": 15,
+  "pop": 94
+ },
  "warnings": [],
  "news": [
   {
@@ -53,25 +62,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
   },
   {
-   "title": "緊急警示系統｜保安局：是否發出將綜合考慮對一般市民影響 以免阻市民生活",
-   "source": "Now 新聞",
-   "date": "12-17 03:09",
-   "iso": "2026-12-17T03:09:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xRmFqbDF0a2o0YUg0YndLanFFRHhjTXhUM2w2eDNKbENGRDhkQk1pLTJnSFJnSlBSRFh1dmlUNVpmZmVPNVhDdWM3WEpuNENpU2NHekpycExCa1pTSER4STl3?oc=5"
-  },
-  {
    "title": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港",
    "source": "香港文匯報",
    "date": "12-17 02:52",
    "iso": "2026-12-17T02:52:30+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5"
-  },
-  {
-   "title": "這一年，香港精彩瞬間！",
-   "source": "dotdotnews",
-   "date": "12-16 23:20",
-   "iso": "2026-12-16T23:20:28+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GSTFxSHYyLWZvWnM5dS1PNUZKQVBCUF9XZENic1A1WUYyQUdFVzBxeFBmUmFaQTJXa3ZtOTFlWDRBam5YWDdERmxTd3NtMmZBeE1zdGQ5aWZGbFRLVnVOZjdLRFZTbFpfVTdXT0RaQ0c3TTBqOG9KWmpR?oc=5"
   },
   {
    "title": "一河兩岸歲月變遷皇崗新舊情懷交織- 香港",
@@ -100,6 +95,20 @@ window.HGP_DATA = {
    "date": "12-14 02:22",
    "iso": "2026-12-14T02:22:34+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1RqYVRVazhEMVFwX25KVURieU9sdUlaYnFBZGhHVzRkeXdBbnFuR3lQSDI3UjlYMm9qMi1Pel9tYWlZb0NwT0RlZmFkQ1FzRlpvSmR5RlR1a0dpSmdOQUZkODhYY1hpN1MtVHljR3dyLUk3azZhUVBPclQyRG81OVBzTWp0eUIyQVpsQ29MRnZDY0F4SlYzU1RXRWFBclh3OXllZF9fODA?oc=5"
+  },
+  {
+   "title": "新皇崗口岸開通｜九巴擬B10不途經青衣特別班次變固定班次 葵芳半小時可直達口岸",
+   "source": "singtao.ca",
+   "date": "12-13 23:16",
+   "iso": "2026-12-13T23:16:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPNC0tcVpkajV2eVo0LWdYcXpqVVNCT2F6bnhua2ZwbFl2S0NOWHFJMHVydzU1SWZyQzN1Ym94YngwVTB2Y2xCbnA1RlY3VTZIQnZZbGtkeHdBcThKT05EMmlfeVI4bzRZUnhtaWo5N3E5bkhJT3VkT2dPblhvTzJCUzhNd2NUVE5yXzJVSHRVZEVZQjNOb2t2SDBQcjV6NFNfTGZEMHgyZ2NBLWoxU2F4YVBaaHBlamM5TW9DQzBTbmVSVExGU19oZVluSFRmYjVHanVMcnB6SDJRVmhTOU9rOGMxWXlUTFlKT2draTM0MHlyRVRnS0hnaHROTVVRT0F1SjRSNnF3cEd3YWxidTA0R2lkWnJiV0IzQXN6dWlzcVVqS1MxbU94OGtfOVlWVjd1eTZzeHdhNFppWHBJX3ZWTmUtbTVYdkdCeUtLZjZYOGZFek1uRENBZkRBenNpS3I2NlhoZXlQTW8tN3pqX0YyQjkzdEsxM2x3WHRpTUNkNEs0d1BTUzg2Z0FNUlFQWDhZWHBaSUQ0SDN6dnhTa2tNWHl0OXE2Zkx1dk9FcmtXcUh1eld6cjhnR0Vmejl2ZmFkM2dqZmJ4U1V2VzJiUk9DSXF1NGtoa2lBNGhFd2NJQVd2TEI0a1B5TUlXLUswLVhMWDBxUENTSC1mREFDaGt4b3pGQ2ZOUdIBjAFBVV95cUxPWnRhUE55QUNudkV1cjZKX0wySUgwT0NkTlZNdmxjRWxkR2xhRUtkYjloQVdVcVpUdWdTTzBrRDVUbDE1dmE1emlIVFMxMFNpbjRzMk1yLXZENEVGemdSbGZ2R2hfbnIteF9XNFE2M25xc0FpZF9TNWdQZnI5ZVMwdjVIWjlkNW5NSHVxcQ?oc=5"
+  },
+  {
+   "title": "新皇崗口岸開通帶旺「北上買餸」 港人攻陷「小潮州」赤尾村搶走地雞：師奶最識計數！",
+   "source": "星島頭條",
+   "date": "12-13 23:00",
+   "iso": "2026-12-13T23:00:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
   }
  ],
  "ok": true,
@@ -122,13 +131,18 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
+   "tag": "早更",
+   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "level": "info"
   },
   {
    "tag": "週五",
    "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
+   "level": "warn"
+  },
+  {
+   "tag": "有雨",
+   "text": "預測降雨機率 94%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
