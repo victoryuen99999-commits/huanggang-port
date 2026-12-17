@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-17T16:32:04+08:00",
+ "generated_at": "2026-12-17T22:40:01+08:00",
  "date": "2026-12-17",
  "weekday": "星期四",
- "clock": "16:32",
+ "clock": "22:40",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,24 +14,24 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
    "arr": 0,
    "dep": 0
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
    "arr": 0,
@@ -43,17 +43,24 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 20,
-  "humidity": 72,
-  "wind": 8.8,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 16,
+  "humidity": 83,
+  "wind": 7.3,
+  "code": 2,
+  "desc": "局部多雲",
   "tmax": 20,
   "tmin": 14,
-  "pop": 19
+  "pop": 35
  },
  "warnings": [],
  "news": [
+  {
+   "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
+   "source": "香港01",
+   "date": "12-17 07:57",
+   "iso": "2026-12-17T07:57:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
+  },
   {
    "title": "緊急警示系統｜保安局：是否發出將綜合考慮對一般市民影響 以免阻市民生活",
    "source": "Now 新聞",
@@ -102,17 +109,15 @@ window.HGP_DATA = {
    "date": "12-14 02:22",
    "iso": "2026-12-14T02:22:34+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1RqYVRVazhEMVFwX25KVURieU9sdUlaYnFBZGhHVzRkeXdBbnFuR3lQSDI3UjlYMm9qMi1Pel9tYWlZb0NwT0RlZmFkQ1FzRlpvSmR5RlR1a0dpSmdOQUZkODhYY1hpN1MtVHljR3dyLUk3azZhUVBPclQyRG81OVBzTWp0eUIyQVpsQ29MRnZDY0F4SlYzU1RXRWFBclh3OXllZF9fODA?oc=5"
-  },
-  {
-   "title": "九巴研B10路線分拆 葵芳直達新皇崗口岸車程料縮短",
-   "source": "Singtaousa",
-   "date": "12-14 01:22",
-   "iso": "2026-12-14T01:22:34+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEFmWk82eTIxMHhZR3hCWGV2TVRVTUo1d2pUUEVIR0hPZUZ4QUU2VmJBbVh5NWt5X0c5MUx5V2I0M3lCNkJIb1FBd1FSTTIyTS1MSGRZaFpiN1V0b3A5T0xKRjJMWEstWldqYldOd2N2OFlFRGRzbzNhVnZhVVdlWVdCdjRKU0dKZUE?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [
+  {
+   "t": 1797494279000,
+   "s": "香港01",
+   "ti": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸"
+  },
   {
    "t": 1797218553000,
    "s": "Singtaousa",
