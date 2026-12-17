@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-18T07:19:09+08:00",
+ "generated_at": "2026-12-18T07:25:23+08:00",
  "date": "2026-12-18",
  "weekday": "星期五",
- "clock": "07:19",
+ "clock": "07:25",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -62,13 +62,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
   },
   {
-   "title": "華仔紅館騷明晚開鑼睇完唔怕冇車！ 11條特別線可轉乘皇崗線往深圳",
-   "source": "香港文匯報",
-   "date": "12-17 05:00",
-   "iso": "2026-12-17T05:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42UnN2Si1HSEVQYm0yU3NTY196OTN6eUtkaXN0dVktUWh1ZlVTU1VPbVliaVF1NjJMYXNMVVVwZldxVHZnTkRtMVFILXJYMWp3V1cxTFhoOEdveEZ1NFo3YkFTZ2xxcXdZN2trcWtLNVcwUGZxWTNn?oc=5"
-  },
-  {
    "title": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港",
    "source": "香港文匯報",
    "date": "12-17 02:52",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "12-13 23:16",
    "iso": "2026-12-13T23:16:04+00:00",
    "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPNC0tcVpkajV2eVo0LWdYcXpqVVNCT2F6bnhua2ZwbFl2S0NOWHFJMHVydzU1SWZyQzN1Ym94YngwVTB2Y2xCbnA1RlY3VTZIQnZZbGtkeHdBcThKT05EMmlfeVI4bzRZUnhtaWo5N3E5bkhJT3VkT2dPblhvTzJCUzhNd2NUVE5yXzJVSHRVZEVZQjNOb2t2SDBQcjV6NFNfTGZEMHgyZ2NBLWoxU2F4YVBaaHBlamM5TW9DQzBTbmVSVExGU19oZVluSFRmYjVHanVMcnB6SDJRVmhTOU9rOGMxWXlUTFlKT2draTM0MHlyRVRnS0hnaHROTVVRT0F1SjRSNnF3cEd3YWxidTA0R2lkWnJiV0IzQXN6dWlzcVVqS1MxbU94OGtfOVlWVjd1eTZzeHdhNFppWHBJX3ZWTmUtbTVYdkdCeUtLZjZYOGZFek1uRENBZkRBenNpS3I2NlhoZXlQTW8tN3pqX0YyQjkzdEsxM2x3WHRpTUNkNEs0d1BTUzg2Z0FNUlFQWDhZWHBaSUQ0SDN6dnhTa2tNWHl0OXE2Zkx1dk9FcmtXcUh1eld6cjhnR0Vmejl2ZmFkM2dqZmJ4U1V2VzJiUk9DSXF1NGtoa2lBNGhFd2NJQVd2TEI0a1B5TUlXLUswLVhMWDBxUENTSC1mREFDaGt4b3pGQ2ZOUdIBjAFBVV95cUxPWnRhUE55QUNudkV1cjZKX0wySUgwT0NkTlZNdmxjRWxkR2xhRUtkYjloQVdVcVpUdWdTTzBrRDVUbDE1dmE1emlIVFMxMFNpbjRzMk1yLXZENEVGemdSbGZ2R2hfbnIteF9XNFE2M25xc0FpZF9TNWdQZnI5ZVMwdjVIWjlkNW5NSHVxcQ?oc=5"
+  },
+  {
+   "title": "新皇崗口岸開通帶旺「北上買餸」 港人攻陷「小潮州」赤尾村搶走地雞：師奶最識計數！",
+   "source": "星島頭條",
+   "date": "12-13 23:00",
+   "iso": "2026-12-13T23:00:39+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
   }
  ],
  "ok": true,
