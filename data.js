@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-19T04:43:58+08:00",
+ "generated_at": "2026-12-19T07:29:46+08:00",
  "date": "2026-12-19",
  "weekday": "星期六",
- "clock": "04:43",
+ "clock": "07:29",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 13,
-  "humidity": 91,
-  "wind": 13.2,
-  "code": 53,
-  "desc": "毛毛雨",
+  "temp": 12,
+  "humidity": 97,
+  "wind": 13.7,
+  "code": 80,
+  "desc": "驟雨",
   "tmax": 16,
   "tmin": 10,
-  "pop": 94
+  "pop": 98
  },
  "warnings": [],
  "news": [
@@ -59,7 +59,7 @@ window.HGP_DATA = {
    "source": "TVB",
    "date": "12-18 14:39",
    "iso": "2026-12-18T14:39:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPSTFwS3VuM1p5MmcwbVlSa0JOekhocmgtRnBGcWxxN1ItcmE0M3A4aWdnUENSUVVfdDUzS2RwMWVmRFZKdmFhMmYzZk9nV1pVVEhsbW4waG85VGxkUWNvUHhRZV84WEhGTnFqRTM0aDBMUzVYaDVJdnlNNFlwT3Z6RVJid2RBOHJmcXlYeWZjN0V0Z0RwcnFNbVR4dUp2ejVDbzU5dU1TTlFiSTlydFVwbFBzc0YwdUMyY3BzbTRnSlVjOGpjYnpGTW81S0U0dFRQU0t2YUstckVNbEg0bU5HWlNVWVRsd2dJRmhnUUhiNWc3MkROV2c3M3JvS0tTS0xybjRuZkZHY0o0T3c5WHBzckYzdHVzMHNkSlEzSzRtUFV1MjBiOEJQVVJpNm9LaENIWEdqaTk0MUdpMlhyUzRHRGt5bHNySTlaNVZoTjQzbjREQ1FjMmZQNnF4LXpGcUw3c2NQVjQ5UjdoSkdGM01kVzROTE1aTzRvM1BQb05Mb3ZZbGJxQnlsQWlLTEw2UzY0d0I5R0RqZ0w1SGlQNWdMRHBzMENlSkFCUE1IOXpiYw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNVXlrQ3VjMm5tMEllWHdBM0VpOGNHeGtzdF9FTndKQjRoNUNJaXZ4Yl9ZMm92bFZob2Q1TW9WN2ZoaGhuTndick5FdVBTbnRUcGh4cWdNYi1uT2RsS0ZFVXlub3FuLV9DMmgtZlY2LTA1LS1PbjlpaGlPYTY3TTVjSHpMU2dXc1IxUk1FT18xQUhXeE1aUXNONnhGMnRpY2hMMk1oRlZhWGNvVFAzYjhNdDJCMHZlVGRlWnNXYUUwQzRZcVRCc1BSUlBwb1FXdjdwUmlQYjFBaEdqNlRhNm04c3kyQWtHQWVNUHh2NjVWc2d3b1dIZ3J6dWpDSEFwYzhScHJpRC1vblBUNjlOd0dYdjlxcVhLZE1XVTB4WUZmcEhWZE1ybjlXZkpoeU5Odnd6SExJdHVyM01vZTUzWjNEY08xWjlYZUJoZGg1TjVOSE9mRDVxQjhNVXphTGs3X3ltUVZ6cTIwZzYwUjRCcnhYam1hc1J5cklSdlFFUURydVh2YXJuTjFULWFLN2haTkdNUVdaMkxMMEZjS0R0c2NadlhLemVCMDk5TE9jbmZwdw?oc=5"
   },
   {
    "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
@@ -120,9 +120,9 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
+   "tag": "早更",
+   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "level": "info"
   },
   {
    "tag": "週六",
@@ -131,7 +131,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 94%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 98%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
