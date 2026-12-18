@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-18T10:57:58+08:00",
+ "generated_at": "2026-12-18T16:23:04+08:00",
  "date": "2026-12-18",
  "weekday": "星期五",
- "clock": "10:57",
+ "clock": "16:23",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,17 +43,24 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 19,
-  "humidity": 88,
-  "wind": 9.1,
-  "code": 51,
+  "temp": 20,
+  "humidity": 96,
+  "wind": 11.8,
+  "code": 53,
   "desc": "毛毛雨",
-  "tmax": 20,
-  "tmin": 14,
+  "tmax": 22,
+  "tmin": 15,
   "pop": 76
  },
  "warnings": [],
  "news": [
+  {
+   "title": "今期「港」乜嘢 │ 3大口岸高性價比做冬攻略 冬至北上平靚正之選 自己煮定出街食？",
+   "source": "香港文匯報",
+   "date": "12-18 03:00",
+   "iso": "2026-12-18T03:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WlpUMDdCLWlhTFNkby1OREdDQXdIZVBfNEhiamw0MnpmOHNQSWJlT3dvMDBpZ2VmZnRucHlXLUIyRzFHTmxPSzVubG1EaHhHTWhVSHZJNVc3OGhTWWs5MjhWclpFVGlLMHcyXzEwM3lHbGJPVVcw?oc=5"
+  },
   {
    "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
    "source": "香港01",
@@ -90,11 +97,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmdIVW92UU9HZzhHV3FKbUF3a1NRY25zQmhpR3M5OWFIdm1ab0JzbWxEU09KUG1PUnFiaWItMEpJUDVoU0NsWE44MG9uQXoyZGZOck54T09qbGl0c01pWWdTc2w1Y2YzZ1Vrd2t1aE1pUE5DZWlBTE1ReWQ3b0g2ZXFzSzFGQ3VHQXUtcHhFRC1ESjlfSmNiQnQwR1p6Q2M?oc=5"
   },
   {
-   "title": "新皇崗口岸開通帶旺「北上買餸」 港人攻陷「小潮州」赤尾村搶走地雞：師奶最識計數！",
-   "source": "星島頭條",
-   "date": "12-13 23:00",
-   "iso": "2026-12-13T23:00:39+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxORGF3Skh2amVWcGlvVm1kRG81Z3pKR2xycFc0LTdVSURra2ZPckNVUlRiVi1YMFJVd3E2SzRXSEhTbDNlclFGRU45eHUyWUJVVzVta2JJbkl5VjVHRU13Qzc2eF9kb084eU5Qa20tUTRvOWluaEw1ZWlINjJILUVMa2x1bUxWRlBtb0t1R0pUTERmcFduQUdEb2MzcXItUTlxclk3Sml0UGNQWWJGMDdIeXd5aWZYTWdHOFZGN3pzM3d3S0FUU1lwSW9JaDJleFc0MDJySWRTTmcyaHpScUZjRlc4UkJpTGtkdFR4QWpvdjZGNFBuUkUzeUJfMnRIM05mZXY5ZUxLcG1IT3ViUlFSVkxzZWR1RXFZT0xacXJhNV9ZV1V5Ql9qcEpUWC1wSnF2anJDdm9ONGhxT3VGU0p4NkFfUW93bm5CQnVwWFpueEp6U2dSSDY5bjBUTEdoUkpwZW1HZE5odlNlaVJQR3Q2NHh6TGtkc3FERVdydTJ5WWRBTGw2dGZHZHdPcUtsWk16ZUVCdnFkYlZMSXNTVGFZdzdHRVFlWTdlc2VKWE1PUW00WTlpUzZpZjYwZ3Q4blNQQkMzYVUwLVBjYXhUeE9faTZqcXh3S0o5X092LW15VkJQeDFKRFF4NThjdw?oc=5"
+   "title": "新皇崗口岸開通帶動北上買餸熱潮 港人探索深圳赤尾村等街市",
+   "source": "Singtaousa",
+   "date": "12-14 02:22",
+   "iso": "2026-12-14T02:22:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1RqYVRVazhEMVFwX25KVURieU9sdUlaYnFBZGhHVzRkeXdBbnFuR3lQSDI3UjlYMm9qMi1Pel9tYWlZb0NwT0RlZmFkQ1FzRlpvSmR5RlR1a0dpSmdOQUZkODhYY1hpN1MtVHljR3dyLUk3azZhUVBPclQyRG81OVBzTWp0eUIyQVpsQ29MRnZDY0F4SlYzU1RXRWFBclh3OXllZF9fODA?oc=5"
+  },
+  {
+   "title": "新皇崗口岸開通｜九巴擬B10不途經青衣特別班次變固定班次 葵芳半小時可直達口岸",
+   "source": "singtao.ca",
+   "date": "12-13 23:16",
+   "iso": "2026-12-13T23:16:04+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPNC0tcVpkajV2eVo0LWdYcXpqVVNCT2F6bnhua2ZwbFl2S0NOWHFJMHVydzU1SWZyQzN1Ym94YngwVTB2Y2xCbnA1RlY3VTZIQnZZbGtkeHdBcThKT05EMmlfeVI4bzRZUnhtaWo5N3E5bkhJT3VkT2dPblhvTzJCUzhNd2NUVE5yXzJVSHRVZEVZQjNOb2t2SDBQcjV6NFNfTGZEMHgyZ2NBLWoxU2F4YVBaaHBlamM5TW9DQzBTbmVSVExGU19oZVluSFRmYjVHanVMcnB6SDJRVmhTOU9rOGMxWXlUTFlKT2draTM0MHlyRVRnS0hnaHROTVVRT0F1SjRSNnF3cEd3YWxidTA0R2lkWnJiV0IzQXN6dWlzcVVqS1MxbU94OGtfOVlWVjd1eTZzeHdhNFppWHBJX3ZWTmUtbTVYdkdCeUtLZjZYOGZFek1uRENBZkRBenNpS3I2NlhoZXlQTW8tN3pqX0YyQjkzdEsxM2x3WHRpTUNkNEs0d1BTUzg2Z0FNUlFQWDhZWHBaSUQ0SDN6dnhTa2tNWHl0OXE2Zkx1dk9FcmtXcUh1eld6cjhnR0Vmejl2ZmFkM2dqZmJ4U1V2VzJiUk9DSXF1NGtoa2lBNGhFd2NJQVd2TEI0a1B5TUlXLUswLVhMWDBxUENTSC1mREFDaGt4b3pGQ2ZOUdIBjAFBVV95cUxPWnRhUE55QUNudkV1cjZKX0wySUgwT0NkTlZNdmxjRWxkR2xhRUtkYjloQVdVcVpUdWdTTzBrRDVUbDE1dmE1emlIVFMxMFNpbjRzMk1yLXZENEVGemdSbGZ2R2hfbnIteF9XNFE2M25xc0FpZF9TNWdQZnI5ZVMwdjVIWjlkNW5NSHVxcQ?oc=5"
   }
  ],
  "ok": true,
@@ -128,7 +142,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
   },
   {
