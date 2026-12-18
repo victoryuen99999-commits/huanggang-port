@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T23:48:24+08:00",
+ "generated_at": "2026-12-18T23:55:54+08:00",
  "date": "2026-12-18",
  "weekday": "星期五",
- "clock": "23:48",
+ "clock": "23:55",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -56,9 +56,16 @@
   {
    "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
    "source": "Now 新聞",
-   "date": "12-18 13:40",
-   "iso": "2026-12-18T13:40:00+00:00",
+   "date": "12-18 15:20",
+   "iso": "2026-12-18T15:20:52+00:00",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMM2tHMnUtNngtNTV1d3JSV3Z2ZVJSODlIelBqNHMzVVdLakJCMFRHODdldDk1MXNNMGZuUzA3OGlnYlBZSmRERnZONXZuODJfVmJOam5TbV9HUFcwOTEyRDh3?oc=5"
+  },
+  {
+   "title": "除夕羅湖及深圳灣口岸延長通關時間 旅業界指不擔心引發酒店退訂潮",
+   "source": "TVB",
+   "date": "12-18 14:39",
+   "iso": "2026-12-18T14:39:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPSTFwS3VuM1p5MmcwbVlSa0JOekhocmgtRnBGcWxxN1ItcmE0M3A4aWdnUENSUVVfdDUzS2RwMWVmRFZKdmFhMmYzZk9nV1pVVEhsbW4waG85VGxkUWNvUHhRZV84WEhGTnFqRTM0aDBMUzVYaDVJdnlNNFlwT3Z6RVJid2RBOHJmcXlYeWZjN0V0Z0RwcnFNbVR4dUp2ejVDbzU5dU1TTlFiSTlydFVwbFBzc0YwdUMyY3BzbTRnSlVjOGpjYnpGTW81S0U0dFRQU0t2YUstckVNbEg0bU5HWlNVWVRsd2dJRmhnUUhiNWc3MkROV2c3M3JvS0tTS0xybjRuZkZHY0o0T3c5WHBzckYzdHVzMHNkSlEzSzRtUFV1MjBiOEJQVVJpNm9LaENIWEdqaTk0MUdpMlhyUzRHRGt5bHNySTlaNVZoTjQzbjREQ1FjMmZQNnF4LXpGcUw3c2NQVjQ5UjdoSkdGM01kVzROTE1aTzRvM1BQb05Mb3ZZbGJxQnlsQWlLTEw2UzY0d0I5R0RqZ0w1SGlQNWdMRHBzMENlSkFCUE1IOXpiYw?oc=5"
   },
   {
    "title": "羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務",
@@ -80,13 +87,6 @@
    "date": "12-18 10:24",
    "iso": "2026-12-18T10:24:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTVcyaEdjaTVLZllyQmh5Z1hjNi1FaWg3SlZpV09qU1RTS0QwdFBXazBUU2Q3U0V1V29FQklLcGRncXJzMjAzM1dPSElPSnR4UDMxSlNpaDRaOTlDM0pRcGhHY1VQaHhDLTdjMlF2VmYwTjA2c0pKZ3FrOF9Ib2FsRlIzc3FMRVhPekU4QlB0NXlCWVRxMDJqVVZtVlYxUzFhSnN6ZWh6dWdmQVI0OHZHc3o2cTlRTWNhUjdjS2hpUzZraGUtbjBIREQ5ZEE4NTBIRDVDYXNQN3RQLVNoX3QxdExFTFY1ZWdrb1N3ZmhSeS03VnctQmR0MjB6c2ppeDNibm80ZHhINE9YZnM4ZlFNalhOb2FUV2NqcDNxcGk2bTIxX2tqYTVDQ01MS1lieVZUM3hqam85ZWl3dlJJMTdvQU5VUVA3Z3ZkbEFUSFBMZUo2TVUxdW4zVy1vY1RwZ1U1ZHg4SkxSOFh4emRBdXJ5RmtCX3dKd0tpanMzRGR1WV9sVnFjS2ptLXVPSFc?oc=5"
-  },
-  {
-   "title": "除夕深圳灣口岸旅客及客車通宵通關 羅湖口岸延至翌日凌晨3時",
-   "source": "TVB",
-   "date": "12-18 10:24",
-   "iso": "2026-12-18T10:24:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQbTBGQTN6ZVJ4UkdBdFljRnhjb0tZbUtqVkFMLUdlanJxNHR6NHJVdEpvOEFOcVRlWmcxMFlpc1hfOU00cG4zWlpxZm9OcnJ5a2ExbFNuaFhhNXRUVDJEd1l2bnQ0V1VvQk8zaHhXc1p5cm1BMkFJTnhrZmludV91R292ZVZzZ0pNbHJMdk42QjdBZDRYV0dnSWtuV0U0alItMDd6aS1PTGx4aVlXQm5kS2hsRnZObUVGdHBxZmRSVXVpb1IwdzVjdmZKV0xLc2Fmcy1Ma1N4LTdPT3RidUlEblFmdzhmYXBRQlpFYzBoZGdMU1VRb2F6b3d1aE5pNmtFZTU4NVFuLXprU3J5RTBLY3NUN202bUhoSDI2Zkg1NE5xR0FXRVdXb0F4YnJrU3UwcldIdDdGRWFUMEMzV2pETTNaUnk4ZVB1dXlYWnlfMldGWEl6M2JiQmpHVXpsUnBQUm1xdmctNlZZYlptYWJESEFvcUdGaTM4WUozM21HRkN3YWtQeldiQ0VGbEo?oc=5"
   },
   {
    "title": "今期「港」乜嘢 │ 3大口岸高性價比做冬攻略 冬至北上平靚正之選 自己煮定出街食？",
