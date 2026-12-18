@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-19T00:08:52+08:00",
+ "generated_at": "2026-12-19T03:51:45+08:00",
  "date": "2026-12-19",
  "weekday": "星期六",
- "clock": "00:08",
+ "clock": "03:51",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,30 +43,30 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 15,
-  "humidity": 85,
-  "wind": 13.0,
-  "code": 3,
-  "desc": "多雲",
-  "tmax": 15,
+  "temp": 14,
+  "humidity": 89,
+  "wind": 12.4,
+  "code": 51,
+  "desc": "毛毛雨",
+  "tmax": 16,
   "tmin": 10,
   "pop": 94
  },
  "warnings": [],
  "news": [
   {
-   "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
-   "source": "Now 新聞",
-   "date": "12-18 15:20",
-   "iso": "2026-12-18T15:20:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMM2tHMnUtNngtNTV1d3JSV3Z2ZVJSODlIelBqNHMzVVdLakJCMFRHODdldDk1MXNNMGZuUzA3OGlnYlBZSmRERnZONXZuODJfVmJOam5TbV9HUFcwOTEyRDh3?oc=5"
-  },
-  {
    "title": "除夕羅湖及深圳灣口岸延長通關時間 旅業界指不擔心引發酒店退訂潮",
    "source": "TVB",
    "date": "12-18 14:39",
    "iso": "2026-12-18T14:39:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPSTFwS3VuM1p5MmcwbVlSa0JOekhocmgtRnBGcWxxN1ItcmE0M3A4aWdnUENSUVVfdDUzS2RwMWVmRFZKdmFhMmYzZk9nV1pVVEhsbW4waG85VGxkUWNvUHhRZV84WEhGTnFqRTM0aDBMUzVYaDVJdnlNNFlwT3Z6RVJid2RBOHJmcXlYeWZjN0V0Z0RwcnFNbVR4dUp2ejVDbzU5dU1TTlFiSTlydFVwbFBzc0YwdUMyY3BzbTRnSlVjOGpjYnpGTW81S0U0dFRQU0t2YUstckVNbEg0bU5HWlNVWVRsd2dJRmhnUUhiNWc3MkROV2c3M3JvS0tTS0xybjRuZkZHY0o0T3c5WHBzckYzdHVzMHNkSlEzSzRtUFV1MjBiOEJQVVJpNm9LaENIWEdqaTk0MUdpMlhyUzRHRGt5bHNySTlaNVZoTjQzbjREQ1FjMmZQNnF4LXpGcUw3c2NQVjQ5UjdoSkdGM01kVzROTE1aTzRvM1BQb05Mb3ZZbGJxQnlsQWlLTEw2UzY0d0I5R0RqZ0w1SGlQNWdMRHBzMENlSkFCUE1IOXpiYw?oc=5"
+  },
+  {
+   "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
+   "source": "Now 新聞",
+   "date": "12-18 13:40",
+   "iso": "2026-12-18T13:40:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMM2tHMnUtNngtNTV1d3JSV3Z2ZVJSODlIelBqNHMzVVdLakJCMFRHODdldDk1MXNNMGZuUzA3OGlnYlBZSmRERnZONXZuODJfVmJOam5TbV9HUFcwOTEyRDh3?oc=5"
   },
   {
    "title": "羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務",
@@ -83,11 +83,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oZHVyV2tSUHVkdk9wdHNKSnl5dno0cTdxVGlHLTk1dklVMzBhNUpDVFlmZUhFVl9rWHlvR1FWRHphNW9HUmdnc0xKVGFzcXd6OXN6NV9KWXB0OWFvM1IweDZLWnFjTFM0RUIzWUFuQWd2VlRfV2d3?oc=5"
   },
   {
-   "title": "除夕深圳灣口岸旅客和客車通宵通關 羅湖口岸延至翌日凌晨3時",
+   "title": "除夕深圳灣口岸旅客及客車通宵通關 羅湖口岸延至翌日凌晨3時",
    "source": "TVB",
    "date": "12-18 10:24",
    "iso": "2026-12-18T10:24:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPTVcyaEdjaTVLZllyQmh5Z1hjNi1FaWg3SlZpV09qU1RTS0QwdFBXazBUU2Q3U0V1V29FQklLcGRncXJzMjAzM1dPSElPSnR4UDMxSlNpaDRaOTlDM0pRcGhHY1VQaHhDLTdjMlF2VmYwTjA2c0pKZ3FrOF9Ib2FsRlIzc3FMRVhPekU4QlB0NXlCWVRxMDJqVVZtVlYxUzFhSnN6ZWh6dWdmQVI0OHZHc3o2cTlRTWNhUjdjS2hpUzZraGUtbjBIREQ5ZEE4NTBIRDVDYXNQN3RQLVNoX3QxdExFTFY1ZWdrb1N3ZmhSeS03VnctQmR0MjB6c2ppeDNibm80ZHhINE9YZnM4ZlFNalhOb2FUV2NqcDNxcGk2bTIxX2tqYTVDQ01MS1lieVZUM3hqam85ZWl3dlJJMTdvQU5VUVA3Z3ZkbEFUSFBMZUo2TVUxdW4zVy1vY1RwZ1U1ZHg4SkxSOFh4emRBdXJ5RmtCX3dKd0tpanMzRGR1WV9sVnFjS2ptLXVPSFc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPMGNXV3hBTXMzWFdxeklfZHZIQXJaRllXSkR6eG5ha1RGQ25jSGdLelF3UV9LNFl2MnN3TUJtUk00bTEwSF9oUTVWVm1sYV9XeXc3V0E5UkVTVzdsc3RNaURPVXprcURFV1BodW9OVldRczNoNlJySzBWaGh0eHhMVVdtYXFqeXdYSTNuTk5oZHBfNUwzeXNtS21WS1FFN3B3T2w1cGtfRGZ2amdlaHhKVVJRLVVVWUU4aGRneVZjZVprMkRIVzA4S0liT3RUaHV5ZVdwYnNQaUkxeEpIeVJQSVZHNGE5SkQxU2lzbGhHVzZZY3Z1X2hxUHRubjdWeHhUN05yeGZYb29rdVV3anhEVV95UmRwNTVlMzlOWWV6WENJT2I0MVB5MFdOVzZiNjlTOXlmUTVXOUlRd3FpTnI1R2N4V0QweEVRcHNZUVlGQTdldXUzZjBfZXN6azhDQmZmMEl1U2lTNnZOaWF5NVVydl9mUk41ODFfUFJDblFxMzc2Wkg0MEllRVZwemY?oc=5"
   },
   {
    "title": "今期「港」乜嘢 │ 3大口岸高性價比做冬攻略 冬至北上平靚正之選 自己煮定出街食？",
@@ -97,18 +97,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WlpUMDdCLWlhTFNkby1OREdDQXdIZVBfNEhiamw0MnpmOHNQSWJlT3dvMDBpZ2VmZnRucHlXLUIyRzFHTmxPSzVubG1EaHhHTWhVSHZJNVc3OGhTWWs5MjhWclpFVGlLMHcyXzEwM3lHbGJPVVcw?oc=5"
   },
   {
-   "title": "香港2026之交通基建篇| 兩路一口岸開啟新格局港深聯繫更緊密- 香港",
-   "source": "香港文匯報",
-   "date": "12-17 02:52",
-   "iso": "2026-12-17T02:52:30+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZT05WcjZCaFRuQjZuNDFjUGwweTZ3YVROR3JWSk9OMkFNcUl0VnBsX0ttZTU5SGF6X2VZM1JxNVdncWRBZDhNVGJ5MnZ5MmJVWUd4MzNhdXFZb1htMHl5VHZfdGx1MzhJblBabFVoaVVaYmhldlQ4?oc=5"
-  },
-  {
    "title": "一河兩岸歲月變遷皇崗新舊情懷交織- 香港",
    "source": "香港文匯報",
    "date": "12-16 20:40",
    "iso": "2026-12-16T20:40:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02ZGprNWZSNGxETnRIS0xKY3JiMHpaQjdwSTNyOE9VWnVxanRPczVSbjJmRkd4RDU4bnJqYWgtcHVuUDl1dTJ2RV85RGV4SVF0MXVJcWhwbmY4WUliLUhhVGxXeXJJcHg5VmlsbjFDQjBQcUJ5VFNV?oc=5"
+  },
+  {
+   "title": "深圳皇崗口岸過關指南 | 國泰 HK",
+   "source": "Cathay Pacific",
+   "date": "12-16 13:46",
+   "iso": "2026-12-16T13:46:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEZQLWRHbHFCNktFdG1lOGhzSi1ZVjFnM0w5ejRudVI3NDdpdS1iSW1jSmlCb015VlAtR2MxT3RnQjhXN1RmNlFKTWpUTWMtbHNtWVBaRS1CVWpKUG0ycDY4d054ZTRJNlo1a2dkR2c1dVhwS3VoVlhmbzBITHo3QjVzUXhCVlFSSWJxR0lwZVRhM3NQS2otZ2J3?oc=5"
   }
  ],
  "ok": true,
