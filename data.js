@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-18T23:55:54+08:00",
- "date": "2026-12-18",
- "weekday": "星期五",
- "clock": "23:55",
+ "generated_at": "2026-12-19T00:02:33+08:00",
+ "date": "2026-12-19",
+ "weekday": "星期六",
+ "clock": "00:02",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,12 +45,12 @@ window.HGP_DATA = {
  "weather": {
   "temp": 15,
   "humidity": 85,
-  "wind": 12.9,
+  "wind": 13.0,
   "code": 3,
   "desc": "多雲",
-  "tmax": 22,
-  "tmin": 15,
-  "pop": 92
+  "tmax": 15,
+  "tmin": 10,
+  "pop": 94
  },
  "warnings": [],
  "news": [
@@ -125,13 +125,13 @@ window.HGP_DATA = {
    "level": "warn"
   },
   {
-   "tag": "週五",
-   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
-   "level": "warn"
+   "tag": "週六",
+   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
+   "level": "info"
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 92%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 94%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
