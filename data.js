@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-18T10:45:32+08:00",
+ "generated_at": "2026-12-18T10:51:45+08:00",
  "date": "2026-12-18",
  "weekday": "星期五",
- "clock": "10:45",
+ "clock": "10:51",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -50,7 +50,7 @@ window.HGP_DATA = {
   "desc": "毛毛雨",
   "tmax": 20,
   "tmin": 14,
-  "pop": 90
+  "pop": 76
  },
  "warnings": [],
  "news": [
@@ -123,7 +123,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 90%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 76%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
