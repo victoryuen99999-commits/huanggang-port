@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-20T03:48:19+08:00",
+ "generated_at": "2026-12-20T05:58:15+08:00",
  "date": "2026-12-20",
  "weekday": "星期日",
- "clock": "03:48",
+ "clock": "05:58",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 9,
-  "humidity": 74,
-  "wind": 18.3,
+  "temp": 8,
+  "humidity": 75,
+  "wind": 17.3,
   "code": 3,
   "desc": "多雲",
   "tmax": 14,
@@ -78,13 +78,6 @@ window.HGP_DATA = {
    "date": "12-18 14:39",
    "iso": "2026-12-18T14:39:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNVXlrQ3VjMm5tMEllWHdBM0VpOGNHeGtzdF9FTndKQjRoNUNJaXZ4Yl9ZMm92bFZob2Q1TW9WN2ZoaGhuTndick5FdVBTbnRUcGh4cWdNYi1uT2RsS0ZFVXlub3FuLV9DMmgtZlY2LTA1LS1PbjlpaGlPYTY3TTVjSHpMU2dXc1IxUk1FT18xQUhXeE1aUXNONnhGMnRpY2hMMk1oRlZhWGNvVFAzYjhNdDJCMHZlVGRlWnNXYUUwQzRZcVRCc1BSUlBwb1FXdjdwUmlQYjFBaEdqNlRhNm04c3kyQWtHQWVNUHh2NjVWc2d3b1dIZ3J6dWpDSEFwYzhScHJpRC1vblBUNjlOd0dYdjlxcVhLZE1XVTB4WUZmcEhWZE1ybjlXZkpoeU5Odnd6SExJdHVyM01vZTUzWjNEY08xWjlYZUJoZGg1TjVOSE9mRDVxQjhNVXphTGs3X3ltUVZ6cTIwZzYwUjRCcnhYam1hc1J5cklSdlFFUURydVh2YXJuTjFULWFLN2haTkdNUVdaMkxMMEZjS0R0c2NadlhLemVCMDk5TE9jbmZwdw?oc=5"
-  },
-  {
-   "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
-   "source": "Now 新聞",
-   "date": "12-18 13:40",
-   "iso": "2026-12-18T13:40:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMM2tHMnUtNngtNTV1d3JSV3Z2ZVJSODlIelBqNHMzVVdLakJCMFRHODdldDk1MXNNMGZuUzA3OGlnYlBZSmRERnZONXZuODJfVmJOam5TbV9HUFcwOTEyRDh3?oc=5"
   },
   {
    "title": "羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務",
@@ -120,6 +113,13 @@ window.HGP_DATA = {
    "date": "12-17 07:57",
    "iso": "2026-12-17T07:57:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
+  },
+  {
+   "title": "一河兩岸歲月變遷皇崗新舊情懷交織- 香港",
+   "source": "香港文匯報",
+   "date": "12-16 20:40",
+   "iso": "2026-12-16T20:40:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02ZGprNWZSNGxETnRIS0xKY3JiMHpaQjdwSTNyOE9VWnVxanRPczVSbjJmRkd4RDU4bnJqYWgtcHVuUDl1dTJ2RV85RGV4SVF0MXVJcWhwbmY4WUliLUhhVGxXeXJJcHg5VmlsbjFDQjBQcUJ5VFNV?oc=5"
   }
  ],
  "ok": true,
