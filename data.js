@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-19T17:05:08+08:00",
+ "generated_at": "2026-12-19T17:11:22+08:00",
  "date": "2026-12-19",
  "weekday": "星期六",
- "clock": "17:05",
+ "clock": "17:11",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -115,15 +115,21 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WlpUMDdCLWlhTFNkby1OREdDQXdIZVBfNEhiamw0MnpmOHNQSWJlT3dvMDBpZ2VmZnRucHlXLUIyRzFHTmxPSzVubG1EaHhHTWhVSHZJNVc3OGhTWWs5MjhWclpFVGlLMHcyXzEwM3lHbGJPVVcw?oc=5"
   },
   {
-   "title": "一河兩岸歲月變遷皇崗新舊情懷交織- 香港",
-   "source": "香港文匯報",
-   "date": "12-16 20:40",
-   "iso": "2026-12-16T20:40:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02ZGprNWZSNGxETnRIS0xKY3JiMHpaQjdwSTNyOE9VWnVxanRPczVSbjJmRkd4RDU4bnJqYWgtcHVuUDl1dTJ2RV85RGV4SVF0MXVJcWhwbmY4WUliLUhhVGxXeXJJcHg5VmlsbjFDQjBQcUJ5VFNV?oc=5"
+   "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
+   "source": "香港01",
+   "date": "12-17 07:57",
+   "iso": "2026-12-17T07:57:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
   }
  ],
  "ok": true,
- "vehicle_events": [],
+ "vehicle_events": [
+  {
+   "t": 1797494279000,
+   "s": "香港01",
+   "ti": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸"
+  }
+ ],
  "tips": [
   {
    "tag": "警告",
