@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-19T23:37:39+08:00",
- "date": "2026-12-19",
- "weekday": "星期六",
- "clock": "23:37",
+ "generated_at": "2026-12-20T02:55:10+08:00",
+ "date": "2026-12-20",
+ "weekday": "星期日",
+ "clock": "02:55",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -26,16 +26,16 @@ window.HGP_DATA = {
    "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
    "arr": 99,
    "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 10,
-  "humidity": 78,
-  "wind": 16.7,
+  "temp": 9,
+  "humidity": 73,
+  "wind": 18.3,
   "code": 3,
   "desc": "多雲",
-  "tmax": 17,
-  "tmin": 10,
-  "pop": 91
+  "tmax": 14,
+  "tmin": 7,
+  "pop": 20
  },
  "warnings": [
   {
@@ -67,10 +67,10 @@ window.HGP_DATA = {
  "news": [
   {
    "title": "皇崗口岸條例草案刊憲至三讀通過僅四天 李慧琼：不可只計算日數",
-   "source": "Now 新聞",
-   "date": "12-19 02:02",
-   "iso": "2026-12-19T02:02:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUMi1qTEdwMXptbWtUWDctcjIwS3FPVVYxZjJ2MFFmNmZmRU5qV3J1dU1YVHh2Wjl6cUo3X1hnbXdmV004cGs1eGpqMjFwQnAyYVFMX3RoSVZKOVE3b00zMHp3?oc=5"
+   "source": "Yahoo",
+   "date": "12-19 02:26",
+   "iso": "2026-12-19T02:26:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQb21wMW9mdWxkY0U0Y055OXJqSDhveWMzM19SWXdMY0JEelhiNmlQOExiamxoa09EUlBWZTJJdlFqRm5HUWdUTmdDVHhvNVdPamc2Rl9YSkNmQnNzR2ZBRzIzTDBkYmN4cXVtNW5NOVEtQmp2dUw4Z0UzYi1Wb3dxYkRjR2hoNnI4Ry1TbEllQUlHZ0dVX25OQk1yRWV5UnhXcEJ4RFI4MjZrLUktNmVYZkVfWVI3UXg0TUl5blM3SER5LTVVbkVlSW9kM1JFUkZ1VDRkRUxzYkRhM1pvU3BkLUM5YllxY1JacFhzMjRXSWZMNkRJZm5QT2ZGZ2NzeGYzbEkzMGhUUEhwanF3RDNGNUZrU3pkTDJOZlVoa195cExQTk1BeXVBVC15dHlzOU5oS1EyYUdiTktzR3l3akNUZ3pBT1A0TjA3WjUtd3NMM2JoUG5xbEt3ZVBpeFYta3VwWEM4VVp5TlRJWlo5SE1Tb29vdFNwb3kzem5Cdk16UkNsWjd5ZHdZWi1yRTlxMWo2VlJtcThBNGRpcEJ5NDBSQ1hseEdRZw?oc=5"
   },
   {
    "title": "除夕羅湖及深圳灣口岸延長通關時間 旅業界指不擔心引發酒店退訂潮",
@@ -78,13 +78,6 @@ window.HGP_DATA = {
    "date": "12-18 14:39",
    "iso": "2026-12-18T14:39:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNVXlrQ3VjMm5tMEllWHdBM0VpOGNHeGtzdF9FTndKQjRoNUNJaXZ4Yl9ZMm92bFZob2Q1TW9WN2ZoaGhuTndick5FdVBTbnRUcGh4cWdNYi1uT2RsS0ZFVXlub3FuLV9DMmgtZlY2LTA1LS1PbjlpaGlPYTY3TTVjSHpMU2dXc1IxUk1FT18xQUhXeE1aUXNONnhGMnRpY2hMMk1oRlZhWGNvVFAzYjhNdDJCMHZlVGRlWnNXYUUwQzRZcVRCc1BSUlBwb1FXdjdwUmlQYjFBaEdqNlRhNm04c3kyQWtHQWVNUHh2NjVWc2d3b1dIZ3J6dWpDSEFwYzhScHJpRC1vblBUNjlOd0dYdjlxcVhLZE1XVTB4WUZmcEhWZE1ybjlXZkpoeU5Odnd6SExJdHVyM01vZTUzWjNEY08xWjlYZUJoZGg1TjVOSE9mRDVxQjhNVXphTGs3X3ltUVZ6cTIwZzYwUjRCcnhYam1hc1J5cklSdlFFUURydVh2YXJuTjFULWFLN2haTkdNUVdaMkxMMEZjS0R0c2NadlhLemVCMDk5TE9jbmZwdw?oc=5"
-  },
-  {
-   "title": "即日焦點：羅湖口岸除夕延長服務至凌晨三時／長者健齡服務本月30日起推出",
-   "source": "Now 新聞",
-   "date": "12-18 13:40",
-   "iso": "2026-12-18T13:40:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMM2tHMnUtNngtNTV1d3JSV3Z2ZVJSODlIelBqNHMzVVdLakJCMFRHODdldDk1MXNNMGZuUzA3OGlnYlBZSmRERnZONXZuODJfVmJOam5TbV9HUFcwOTEyRDh3?oc=5"
   },
   {
    "title": "羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務",
@@ -120,6 +113,13 @@ window.HGP_DATA = {
    "date": "12-17 07:57",
    "iso": "2026-12-17T07:57:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
+  },
+  {
+   "title": "一河兩岸歲月變遷皇崗新舊情懷交織- 香港",
+   "source": "香港文匯報",
+   "date": "12-16 20:40",
+   "iso": "2026-12-16T20:40:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02ZGprNWZSNGxETnRIS0xKY3JiMHpaQjdwSTNyOE9VWnVxanRPczVSbjJmRkd4RDU4bnJqYWgtcHVuUDl1dTJ2RV85RGV4SVF0MXVJcWhwbmY4WUliLUhhVGxXeXJJcHg5VmlsbjFDQjBQcUJ5VFNV?oc=5"
   }
  ],
  "ok": true,
@@ -142,13 +142,8 @@ window.HGP_DATA = {
    "level": "warn"
   },
   {
-   "tag": "週六",
-   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
-   "level": "info"
-  },
-  {
-   "tag": "有雨",
-   "text": "預測降雨機率 91%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "tag": "週日",
+   "text": "傍晚 5 時至 10 時返港高峰，入境大堂壓力最大。",
    "level": "warn"
   },
   {
