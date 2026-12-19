@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-19T11:25:19+08:00",
+ "generated_at": "2026-12-19T16:39:56+08:00",
  "date": "2026-12-19",
  "weekday": "星期六",
- "clock": "11:25",
+ "clock": "16:39",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,22 +43,33 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 16,
-  "humidity": 74,
-  "wind": 10.7,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 13,
+  "humidity": 86,
+  "wind": 12.2,
+  "code": 51,
+  "desc": "毛毛雨",
   "tmax": 17,
   "tmin": 9,
   "pop": 84
  },
- "warnings": [],
+ "warnings": [
+  {
+   "title": "強烈季候風信號",
+   "desc": "強烈季候風信號在16時30分發出( 2026年12月19日 )。",
+   "updated": "Sat, 19 Dec 2026 16:30:00 +0800"
+  },
+  {
+   "title": "寒冷天氣警告",
+   "desc": "寒冷天氣警告在11時45分發出( 2026年12月19日 )。",
+   "updated": "Sat, 19 Dec 2026 11:45:00 +0800"
+  }
+ ],
  "news": [
   {
    "title": "皇崗口岸條例草案刊憲至三讀通過僅四天 李慧琼：不可只計算日數",
    "source": "Yahoo",
-   "date": "12-19 02:21",
-   "iso": "2026-12-19T02:21:57+00:00",
+   "date": "12-19 02:26",
+   "iso": "2026-12-19T02:26:57+00:00",
    "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQb21wMW9mdWxkY0U0Y055OXJqSDhveWMzM19SWXdMY0JEelhiNmlQOExiamxoa09EUlBWZTJJdlFqRm5HUWdUTmdDVHhvNVdPamc2Rl9YSkNmQnNzR2ZBRzIzTDBkYmN4cXVtNW5NOVEtQmp2dUw4Z0UzYi1Wb3dxYkRjR2hoNnI4Ry1TbEllQUlHZ0dVX25OQk1yRWV5UnhXcEJ4RFI4MjZrLUktNmVYZkVfWVI3UXg0TUl5blM3SER5LTVVbkVlSW9kM1JFUkZ1VDRkRUxzYkRhM1pvU3BkLUM5YllxY1JacFhzMjRXSWZMNkRJZm5QT2ZGZ2NzeGYzbEkzMGhUUEhwanF3RDNGNUZrU3pkTDJOZlVoa195cExQTk1BeXVBVC15dHlzOU5oS1EyYUdiTktzR3l3akNUZ3pBT1A0TjA3WjUtd3NMM2JoUG5xbEt3ZVBpeFYta3VwWEM4VVp5TlRJWlo5SE1Tb29vdFNwb3kzem5Cdk16UkNsWjd5ZHdZWi1yRTlxMWo2VlJtcThBNGRpcEJ5NDBSQ1hseEdRZw?oc=5"
   },
   {
@@ -115,9 +126,9 @@ window.HGP_DATA = {
  "vehicle_events": [],
  "tips": [
   {
-   "tag": "天氣",
-   "text": "天文台現時無天氣警告生效。",
-   "level": "ok"
+   "tag": "警告",
+   "text": "天文台現正生效：強烈季候風信號、寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "level": "warn"
   },
   {
    "tag": "週六",
