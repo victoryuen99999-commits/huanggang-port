@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-21T02:23:14+08:00",
+ "generated_at": "2026-12-21T04:41:37+08:00",
  "date": "2026-12-21",
  "weekday": "星期一",
- "clock": "02:23",
+ "clock": "04:41",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 6,
-  "humidity": 73,
-  "wind": 12.6,
+  "temp": 5,
+  "humidity": 76,
+  "wind": 12.2,
   "code": 0,
   "desc": "天晴",
   "tmax": 15,
@@ -79,10 +79,10 @@ window.HGP_DATA = {
   },
   {
    "title": "皇崗口岸條例草案刊憲至三讀通過僅四天 李慧琼：不可只計算日數",
-   "source": "Yahoo",
-   "date": "12-19 02:26",
-   "iso": "2026-12-19T02:26:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQb21wMW9mdWxkY0U0Y055OXJqSDhveWMzM19SWXdMY0JEelhiNmlQOExiamxoa09EUlBWZTJJdlFqRm5HUWdUTmdDVHhvNVdPamc2Rl9YSkNmQnNzR2ZBRzIzTDBkYmN4cXVtNW5NOVEtQmp2dUw4Z0UzYi1Wb3dxYkRjR2hoNnI4Ry1TbEllQUlHZ0dVX25OQk1yRWV5UnhXcEJ4RFI4MjZrLUktNmVYZkVfWVI3UXg0TUl5blM3SER5LTVVbkVlSW9kM1JFUkZ1VDRkRUxzYkRhM1pvU3BkLUM5YllxY1JacFhzMjRXSWZMNkRJZm5QT2ZGZ2NzeGYzbEkzMGhUUEhwanF3RDNGNUZrU3pkTDJOZlVoa195cExQTk1BeXVBVC15dHlzOU5oS1EyYUdiTktzR3l3akNUZ3pBT1A0TjA3WjUtd3NMM2JoUG5xbEt3ZVBpeFYta3VwWEM4VVp5TlRJWlo5SE1Tb29vdFNwb3kzem5Cdk16UkNsWjd5ZHdZWi1yRTlxMWo2VlJtcThBNGRpcEJ5NDBSQ1hseEdRZw?oc=5"
+   "source": "Now 新聞",
+   "date": "12-19 02:02",
+   "iso": "2026-12-19T02:02:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUMi1qTEdwMXptbWtUWDctcjIwS3FPVVYxZjJ2MFFmNmZmRU5qV3J1dU1YVHh2Wjl6cUo3X1hnbXdmV004cGs1eGpqMjFwQnAyYVFMX3RoSVZKOVE3b00zMHp3?oc=5"
   },
   {
    "title": "羅湖口岸除夕延長服務至凌晨三時 深圳灣口岸通宵服務",
