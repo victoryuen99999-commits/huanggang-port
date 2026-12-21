@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-21T22:04:20+08:00",
- "date": "2026-12-21",
- "weekday": "星期一",
- "clock": "22:04",
+ "generated_at": "2026-12-22T05:43:33+08:00",
+ "date": "2026-12-22",
+ "weekday": "星期二",
+ "clock": "05:43",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -44,13 +44,13 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 10,
-  "humidity": 76,
-  "wind": 7.4,
-  "code": 0,
-  "desc": "天晴",
-  "tmax": 14,
-  "tmin": 6,
-  "pop": 0
+  "humidity": 77,
+  "wind": 7.8,
+  "code": 1,
+  "desc": "大致晴朗",
+  "tmax": 19,
+  "tmin": 10,
+  "pop": 4
  },
  "warnings": [
   {
@@ -63,8 +63,8 @@ window.HGP_DATA = {
   {
    "title": "北上注意｜聖誕假期深港口岸料逼爆 一文看清預計客流高峰時間段",
    "source": "香港01",
-   "date": "12-21 12:45",
-   "iso": "2026-12-21T12:45:03+00:00",
+   "date": "12-21 11:08",
+   "iso": "2026-12-21T11:08:58+00:00",
    "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQbmFITFhFNGdZOW9xWk1qaGRUSXQyQUZsb21oTkVvYlJ4U000ZFBsQ2pURjF6LU1td0o4TWZ6REVNbTRYMWVXcG1kbzlPd1RVNXlJTUZBZHMxUVpCeHJFMWtKYmxDbFJLSldQSUM2VmJ5T09ZRjhUWlB0bDZ1OXdMV2dzajVsdkIzejctaERTODZLN3VmYnJBQlZSUDFNZFBzVDRFeUtSWXVFYlF5elVINVdodFl0Ui0xSDB5eDAxeDdzc05LV25taWJLZ0hyclBIbTV4UFRfYnRDQXJRUWJSZGp5alBLNVVNakh0TTg4bFE3bHIwWXBacV9BSTgzT19nd2FOYTBxNHBBWUFTS3NNVzNSMGUtMktaQW0zeXVGQjZqbWcxNmdLQUtDMjBleU5JcjdmUk1KekxpS0daOWoyS0pOV1RqWHZvem85UVBZdnpfUzZNYWVSeTBGUHB5ZjhjYldOSlFFUTQxMmhBZEc3ejVxUTdINjNMZ3lvRjVvZ1NGUWxjV2Z5Tkt5N0I4UjBlUlRveG1wa1BWNVJIY2VkTl96SEh4V3c0ZDBhQnRQYzVBUWhiTjVjN3J1dE9fNmNweTRvbWUyRTM?oc=5"
   },
   {
@@ -123,6 +123,11 @@ window.HGP_DATA = {
   {
    "tag": "警告",
    "text": "天文台現正生效：寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "level": "warn"
+  },
+  {
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
    "level": "warn"
   },
   {
