@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T14:04:07+08:00",
+ "generated_at": "2026-12-21T21:13:50+08:00",
  "date": "2026-12-21",
  "weekday": "星期一",
- "clock": "14:04",
+ "clock": "21:13",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,12 +42,12 @@
   }
  },
  "weather": {
-  "temp": 15,
-  "humidity": 51,
-  "wind": 7.3,
+  "temp": 11,
+  "humidity": 75,
+  "wind": 8.2,
   "code": 0,
   "desc": "天晴",
-  "tmax": 15,
+  "tmax": 14,
   "tmin": 6,
   "pop": 0
  },
@@ -59,6 +59,27 @@
   }
  ],
  "news": [
+  {
+   "title": "北上注意｜聖誕假期深港口岸料逼爆 一文看清預計客流高峰時間段",
+   "source": "香港01",
+   "date": "12-21 12:45",
+   "iso": "2026-12-21T12:45:03+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQbmFITFhFNGdZOW9xWk1qaGRUSXQyQUZsb21oTkVvYlJ4U000ZFBsQ2pURjF6LU1td0o4TWZ6REVNbTRYMWVXcG1kbzlPd1RVNXlJTUZBZHMxUVpCeHJFMWtKYmxDbFJLSldQSUM2VmJ5T09ZRjhUWlB0bDZ1OXdMV2dzajVsdkIzejctaERTODZLN3VmYnJBQlZSUDFNZFBzVDRFeUtSWXVFYlF5elVINVdodFl0Ui0xSDB5eDAxeDdzc05LV25taWJLZ0hyclBIbTV4UFRfYnRDQXJRUWJSZGp5alBLNVVNakh0TTg4bFE3bHIwWXBacV9BSTgzT19nd2FOYTBxNHBBWUFTS3NNVzNSMGUtMktaQW0zeXVGQjZqbWcxNmdLQUtDMjBleU5JcjdmUk1KekxpS0daOWoyS0pOV1RqWHZvem85UVBZdnpfUzZNYWVSeTBGUHB5ZjhjYldOSlFFUTQxMmhBZEc3ejVxUTdINjNMZ3lvRjVvZ1NGUWxjV2Z5Tkt5N0I4UjBlUlRveG1wa1BWNVJIY2VkTl96SEh4V3c0ZDBhQnRQYzVBUWhiTjVjN3J1dE9fNmNweTRvbWUyRTM?oc=5"
+  },
+  {
+   "title": "周末，深港口岸將迎客流高峰- 神州",
+   "source": "香港文匯報",
+   "date": "12-21 09:20",
+   "iso": "2026-12-21T09:20:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5a3JoZVFnM2QwUENnUU02eEtTdl9ZbXgtdmZWMXhuS29LajZodmRJLXNmb0ZnclAtXzh1eTVpSm9fUS1NempCWm9ES1BwOXhWVk54WU1ubHFRb3FxSXE3bzZTeXFtRjFObnZnRUZPVUNwTUFWbXln?oc=5"
+  },
+  {
+   "title": "香港城巴聖誕假期全面加強機場及口岸服務",
+   "source": "www.hkcna.hk",
+   "date": "12-21 06:06",
+   "iso": "2026-12-21T06:06:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxX09nRkdLS2M1MUxpQjU1VHNfX1Y4XzA0djVHUzJKSG5FaXlyZXN0bi1vRzFiR3dCV0VMNWRxUXR6NDhVMmVVT296TGJaTmZId2RKX2pOc2VWQ09WNzc3ME80dkFLSkJFbXJfbnlQcw?oc=5"
+  },
   {
    "title": "城巴聖誕假加強機場及口岸服務石澳總站化身飄雪聖誕小屋- 香港",
    "source": "香港文匯報",
@@ -72,13 +93,6 @@
    "date": "12-21 05:28",
    "iso": "2026-12-21T05:28:27+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xbU1tRVpBbzNLNlFMUDEwSlMzeUc5VzFJcnNobF81MTUzRS10RmtMSVNGVHBlcmpLVWtqYnI3NmdmeTdBWFhNZ2JKOFkxS0c4c1Nnd2dXLWRQRXlYcTJhSE1XQkM5OU92TGJob291NTRUM2tkNWtFYkpR?oc=5"
-  },
-  {
-   "title": "走過2026｜新皇崗口岸啟用、首推合作查驗 六號幹線貫通 「兩蚊車」變「兩蚊兩折」 - i-CABLE",
-   "source": "i-CABLE",
-   "date": "12-20 02:08",
-   "iso": "2026-12-20T02:08:27+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQbTgxWFFvVC1RQmlzVk1SazFPZVVYTXZkajJaeXhYMlZ5V2daUUlaNnpVVXFSM3ozMldMbHFqZHU1d0VhSXJvdkxyWk1acEItMVVId28tZWFaU2hxWXRKRDBzMk9ibXpJb3E5Q2hXMkItMjlfMXZ0bjhxQ0I5QmFVcmlzMWpTamozcFpIb21SV21McFRCWktiM0M0N3RpdTFiMFNieFA1V2VQS1VSaHhNQVp5b2s1eDVjUWNDdWNSUHVPanBZbUhCVUlRUFBTeHlveHNpLXRzNnFYRFhlX2JqQ29xM0RFODFVZG92ZTN3QzV3MVVJZm84S3FsdFFibTBSZzlNYWttMW9uZExqb2l2Z0RRdE13Mm83YktOMFdGckFmTlV0N3k5ekZaNmUxeUY1aVBGQWtpS0tRdm16UVB1by10V3VDT00xUEN0YXMzME5ZbWdkYl9YNw?oc=5"
   },
   {
    "title": "皇崗口岸條例草案刊憲至三讀通過僅四天 李慧琼：不可只計算日數",
@@ -100,20 +114,6 @@
    "date": "12-18 11:28",
    "iso": "2026-12-18T11:28:22+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oZHVyV2tSUHVkdk9wdHNKSnl5dno0cTdxVGlHLTk1dklVMzBhNUpDVFlmZUhFVl9rWHlvR1FWRHphNW9HUmdnc0xKVGFzcXd6OXN6NV9KWXB0OWFvM1IweDZLWnFjTFM0RUIzWUFuQWd2VlRfV2d3?oc=5"
-  },
-  {
-   "title": "除夕深圳灣口岸旅客及客車通宵通關 羅湖口岸延至翌日凌晨3時",
-   "source": "TVB",
-   "date": "12-18 10:24",
-   "iso": "2026-12-18T10:24:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxPMGNXV3hBTXMzWFdxeklfZHZIQXJaRllXSkR6eG5ha1RGQ25jSGdLelF3UV9LNFl2MnN3TUJtUk00bTEwSF9oUTVWVm1sYV9XeXc3V0E5UkVTVzdsc3RNaURPVXprcURFV1BodW9OVldRczNoNlJySzBWaGh0eHhMVVdtYXFqeXdYSTNuTk5oZHBfNUwzeXNtS21WS1FFN3B3T2w1cGtfRGZ2amdlaHhKVVJRLVVVWUU4aGRneVZjZVprMkRIVzA4S0liT3RUaHV5ZVdwYnNQaUkxeEpIeVJQSVZHNGE5SkQxU2lzbGhHVzZZY3Z1X2hxUHRubjdWeHhUN05yeGZYb29rdVV3anhEVV95UmRwNTVlMzlOWWV6WENJT2I0MVB5MFdOVzZiNjlTOXlmUTVXOUlRd3FpTnI1R2N4V0QweEVRcHNZUVlGQTdldXUzZjBfZXN6azhDQmZmMEl1U2lTNnZOaWF5NVVydl9mUk41ODFfUFJDblFxMzc2Wkg0MEllRVZwemY?oc=5"
-  },
-  {
-   "title": "今期「港」乜嘢 │ 3大口岸高性價比做冬攻略 冬至北上平靚正之選 自己煮定出街食？",
-   "source": "香港文匯報",
-   "date": "12-18 03:00",
-   "iso": "2026-12-18T03:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WlpUMDdCLWlhTFNkby1OREdDQXdIZVBfNEhiamw0MnpmOHNQSWJlT3dvMDBpZ2VmZnRucHlXLUIyRzFHTmxPSzVubG1EaHhHTWhVSHZJNVc3OGhTWWs5MjhWclpFVGlLMHcyXzEwM3lHbGJPVVcw?oc=5"
   }
  ],
  "ok": true,
@@ -128,6 +128,11 @@
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
