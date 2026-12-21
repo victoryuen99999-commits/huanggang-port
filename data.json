@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T13:57:55+08:00",
+ "generated_at": "2026-12-21T14:04:07+08:00",
  "date": "2026-12-21",
  "weekday": "星期一",
- "clock": "13:57",
+ "clock": "14:04",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,9 +42,9 @@
   }
  },
  "weather": {
-  "temp": 14,
-  "humidity": 52,
-  "wind": 7.6,
+  "temp": 15,
+  "humidity": 51,
+  "wind": 7.3,
   "code": 0,
   "desc": "天晴",
   "tmax": 15,
@@ -59,6 +59,13 @@
   }
  ],
  "news": [
+  {
+   "title": "城巴聖誕假加強機場及口岸服務石澳總站化身飄雪聖誕小屋- 香港",
+   "source": "香港文匯報",
+   "date": "12-21 05:53",
+   "iso": "2026-12-21T05:53:37+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41NHB6aktiU1prc2dfaGozc0VtSVg1TUkwWjVTZDN3QV9MVWd5Z19ta2lILTRST2xDMkpsRExiOERMcXQwSkpHd0FPMkZweFV5eFNOYWpGNHZqNHJGdFFIUWxQTlNEeEJhcF9yODNfbW1JLXlTbHdZ?oc=5"
+  },
   {
    "title": "城巴聖誕加開東廊特快直達皇崗口岸逾30條路線特別安排一文睇- 港聞",
    "source": "dotdotnews",
@@ -107,23 +114,10 @@
    "date": "12-18 03:00",
    "iso": "2026-12-18T03:00:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94WlpUMDdCLWlhTFNkby1OREdDQXdIZVBfNEhiamw0MnpmOHNQSWJlT3dvMDBpZ2VmZnRucHlXLUIyRzFHTmxPSzVubG1EaHhHTWhVSHZJNVc3OGhTWWs5MjhWclpFVGlLMHcyXzEwM3lHbGJPVVcw?oc=5"
-  },
-  {
-   "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
-   "source": "香港01",
-   "date": "12-17 07:57",
-   "iso": "2026-12-17T07:57:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
   }
  ],
  "ok": true,
- "vehicle_events": [
-  {
-   "t": 1797494279000,
-   "s": "香港01",
-   "ti": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸"
-  }
- ],
+ "vehicle_events": [],
  "tips": [
   {
    "tag": "警告",
