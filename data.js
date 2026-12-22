@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-22T11:38:13+08:00",
+ "generated_at": "2026-12-22T11:44:34+08:00",
  "date": "2026-12-22",
  "weekday": "星期二",
- "clock": "11:38",
+ "clock": "11:44",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -55,6 +55,13 @@ window.HGP_DATA = {
  "warnings": [],
  "news": [
   {
+   "title": "北上注意｜聖誕假期深港口岸料逼爆 一文看清預計客流高峰時間段",
+   "source": "香港01",
+   "date": "12-21 11:08",
+   "iso": "2026-12-21T11:08:58+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQbmFITFhFNGdZOW9xWk1qaGRUSXQyQUZsb21oTkVvYlJ4U000ZFBsQ2pURjF6LU1td0o4TWZ6REVNbTRYMWVXcG1kbzlPd1RVNXlJTUZBZHMxUVpCeHJFMWtKYmxDbFJLSldQSUM2VmJ5T09ZRjhUWlB0bDZ1OXdMV2dzajVsdkIzejctaERTODZLN3VmYnJBQlZSUDFNZFBzVDRFeUtSWXVFYlF5elVINVdodFl0Ui0xSDB5eDAxeDdzc05LV25taWJLZ0hyclBIbTV4UFRfYnRDQXJRUWJSZGp5alBLNVVNakh0TTg4bFE3bHIwWXBacV9BSTgzT19nd2FOYTBxNHBBWUFTS3NNVzNSMGUtMktaQW0zeXVGQjZqbWcxNmdLQUtDMjBleU5JcjdmUk1KekxpS0daOWoyS0pOV1RqWHZvem85UVBZdnpfUzZNYWVSeTBGUHB5ZjhjYldOSlFFUTQxMmhBZEc3ejVxUTdINjNMZ3lvRjVvZ1NGUWxjV2Z5Tkt5N0I4UjBlUlRveG1wa1BWNVJIY2VkTl96SEh4V3c0ZDBhQnRQYzVBUWhiTjVjN3J1dE9fNmNweTRvbWUyRTM?oc=5"
+  },
+  {
    "title": "周末，深港口岸將迎客流高峰- 神州",
    "source": "香港文匯報",
    "date": "12-21 09:20",
@@ -102,23 +109,10 @@ window.HGP_DATA = {
    "date": "12-18 11:28",
    "iso": "2026-12-18T11:28:22+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oZHVyV2tSUHVkdk9wdHNKSnl5dno0cTdxVGlHLTk1dklVMzBhNUpDVFlmZUhFVl9rWHlvR1FWRHphNW9HUmdnc0xKVGFzcXd6OXN6NV9KWXB0OWFvM1IweDZLWnFjTFM0RUIzWUFuQWd2VlRfV2d3?oc=5"
-  },
-  {
-   "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
-   "source": "香港01",
-   "date": "12-17 07:57",
-   "iso": "2026-12-17T07:57:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
   }
  ],
  "ok": true,
- "vehicle_events": [
-  {
-   "t": 1797494279000,
-   "s": "香港01",
-   "ti": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸"
-  }
- ],
+ "vehicle_events": [],
  "tips": [
   {
    "tag": "天氣",
@@ -129,6 +123,11 @@ window.HGP_DATA = {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
