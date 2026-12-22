@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-22T18:49:21+08:00",
- "date": "2026-12-22",
- "weekday": "星期二",
- "clock": "18:49",
+ "generated_at": "2026-12-23T01:30:15+08:00",
+ "date": "2026-12-23",
+ "weekday": "星期三",
+ "clock": "01:30",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,17 +43,24 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 17,
-  "humidity": 76,
-  "wind": 6.8,
-  "code": 3,
-  "desc": "多雲",
-  "tmax": 20,
-  "tmin": 10,
-  "pop": 4
+  "temp": 15,
+  "humidity": 80,
+  "wind": 10.5,
+  "code": 1,
+  "desc": "大致晴朗",
+  "tmax": 24,
+  "tmin": 14,
+  "pop": 2
  },
  "warnings": [],
  "news": [
+  {
+   "title": "聖誕新年｜城巴九巴班次懶人包 皇崗口岸B13線首設東區走廊特快",
+   "source": "香港01",
+   "date": "12-22 10:55",
+   "iso": "2026-12-22T10:55:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNbWdWcTZZX1EyV0ZqSm9IY1NDOVpTMXZ1enlod2NWQllaT0xPb2lqLVBwWnVwV0tVWHRHOE1wczNfSlU3aWlaUDl0aE5pZVVVd3VDM2w3SVp0WURMOWpMcmlTVlhFMXBhOG9DbFRway1NQ2FJZkgxc2RXcjFvSnBJdjgzZmduRVh0bThQekZTUlNxbkhvQjkycnNzTGwyRElNMER4eGZ5cjlVb0RGOHJPU2dUZ2F0c0Z1ZWtNUjhuRVZHZTF0eXNYLUYyUzI4ZldOREtEeFpEbzA1NDNkTW1RZXFoT1JqZXRDSzBnU0JjV3R0VE9uVzhYZmRiSzhBZXRhaFYzQ0loQ2p3Tk44dFZ4by02ektZempuTFExdHh4dEpkdlEzd2twR0pjalZJVnprWURiMU9qcEF4SjJSQnpXUzZBV0lBVXhfdkF3Q1NZU3JlQ1F2c2g2Um84elVmVnBPaDduVDFSX0gyRDItVUJBa2RQclBJcTlBeXBNTm40Yy1ZTVVaWnEyNE1mcXMxWTZ1YmN0clBSei03eHZlZEpseFZVM3M3U2FPdVdNa3ByYkppcGxJ?oc=5"
+  },
   {
    "title": "周末，深港口岸將迎客流高峰- 神州",
    "source": "香港文匯報",
@@ -99,13 +106,13 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
+   "level": "warn"
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
    "level": "info"
   },
   {
