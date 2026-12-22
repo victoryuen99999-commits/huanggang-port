@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-22T06:37:52+08:00",
+ "generated_at": "2026-12-22T10:54:18+08:00",
  "date": "2026-12-22",
  "weekday": "星期二",
- "clock": "06:37",
+ "clock": "10:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,8 +14,8 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
@@ -30,8 +30,8 @@ window.HGP_DATA = {
    "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
    "arr": 0,
@@ -43,30 +43,17 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 10,
-  "humidity": 79,
-  "wind": 7.7,
-  "code": 0,
-  "desc": "天晴",
+  "temp": 16,
+  "humidity": 61,
+  "wind": 8.3,
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 19,
   "tmin": 10,
-  "pop": 4
+  "pop": 0
  },
- "warnings": [
-  {
-   "title": "寒冷天氣警告",
-   "desc": "寒冷天氣警告在11時45分發出( 2026年12月19日 )。",
-   "updated": "Sat, 19 Dec 2026 11:45:00 +0800"
-  }
- ],
+ "warnings": [],
  "news": [
-  {
-   "title": "北上注意｜聖誕假期深港口岸料逼爆 一文看清預計客流高峰時間段",
-   "source": "香港01",
-   "date": "12-21 11:08",
-   "iso": "2026-12-21T11:08:58+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQbmFITFhFNGdZOW9xWk1qaGRUSXQyQUZsb21oTkVvYlJ4U000ZFBsQ2pURjF6LU1td0o4TWZ6REVNbTRYMWVXcG1kbzlPd1RVNXlJTUZBZHMxUVpCeHJFMWtKYmxDbFJLSldQSUM2VmJ5T09ZRjhUWlB0bDZ1OXdMV2dzajVsdkIzejctaERTODZLN3VmYnJBQlZSUDFNZFBzVDRFeUtSWXVFYlF5elVINVdodFl0Ui0xSDB5eDAxeDdzc05LV25taWJLZ0hyclBIbTV4UFRfYnRDQXJRUWJSZGp5alBLNVVNakh0TTg4bFE3bHIwWXBacV9BSTgzT19nd2FOYTBxNHBBWUFTS3NNVzNSMGUtMktaQW0zeXVGQjZqbWcxNmdLQUtDMjBleU5JcjdmUk1KekxpS0daOWoyS0pOV1RqWHZvem85UVBZdnpfUzZNYWVSeTBGUHB5ZjhjYldOSlFFUTQxMmhBZEc3ejVxUTdINjNMZ3lvRjVvZ1NGUWxjV2Z5Tkt5N0I4UjBlUlRveG1wa1BWNVJIY2VkTl96SEh4V3c0ZDBhQnRQYzVBUWhiTjVjN3J1dE9fNmNweTRvbWUyRTM?oc=5"
-  },
   {
    "title": "周末，深港口岸將迎客流高峰- 神州",
    "source": "香港文匯報",
@@ -110,30 +97,38 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZF9WNlRxeXhoaXltZkxkZmxlZnhESlZjWF9yeFptN2g2NVZ2TGVnSFRMZm1TUmdwcUhoWWowS3RYMy1LSC1oLV95alNWblNnTHRjcGE2SGJvUlJIQWd2alRR?oc=5"
   },
   {
-   "title": "羅湖口岸、深圳灣口岸，最新安排！",
-   "source": "香港文匯報",
-   "date": "12-18 11:28",
-   "iso": "2026-12-18T11:28:22+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oZHVyV2tSUHVkdk9wdHNKSnl5dno0cTdxVGlHLTk1dklVMzBhNUpDVFlmZUhFVl9rWHlvR1FWRHphNW9HUmdnc0xKVGFzcXd6OXN6NV9KWXB0OWFvM1IweDZLWnFjTFM0RUIzWUFuQWd2VlRfV2d3?oc=5"
+   "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
+   "source": "香港01",
+   "date": "12-17 07:57",
+   "iso": "2026-12-17T07:57:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
+  },
+  {
+   "title": "深圳皇崗口岸過關指南 | 國泰 HK",
+   "source": "Cathay Pacific",
+   "date": "12-16 13:46",
+   "iso": "2026-12-16T13:46:35+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEZQLWRHbHFCNktFdG1lOGhzSi1ZVjFnM0w5ejRudVI3NDdpdS1iSW1jSmlCb015VlAtR2MxT3RnQjhXN1RmNlFKTWpUTWMtbHNtWVBaRS1CVWpKUG0ycDY4d054ZTRJNlo1a2dkR2c1dVhwS3VoVlhmbzBITHo3QjVzUXhCVlFSSWJxR0lwZVRhM3NQS2otZ2J3?oc=5"
   }
  ],
  "ok": true,
- "vehicle_events": [],
+ "vehicle_events": [
+  {
+   "t": 1797494279000,
+   "s": "香港01",
+   "ti": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸"
+  }
+ ],
  "tips": [
   {
-   "tag": "警告",
-   "text": "天文台現正生效：寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
-   "level": "warn"
+   "tag": "天氣",
+   "text": "天文台現時無天氣警告生效。",
+   "level": "ok"
   },
   {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
-  },
-  {
-   "tag": "車流",
-   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
-   "level": "warn"
   },
   {
    "tag": "禁區",
