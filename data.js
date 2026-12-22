@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-22T11:25:49+08:00",
+ "generated_at": "2026-12-22T11:32:02+08:00",
  "date": "2026-12-22",
  "weekday": "星期二",
- "clock": "11:25",
+ "clock": "11:32",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,7 +45,7 @@ window.HGP_DATA = {
  "weather": {
   "temp": 17,
   "humidity": 60,
-  "wind": 8.6,
+  "wind": 8.4,
   "code": 2,
   "desc": "局部多雲",
   "tmax": 19,
@@ -97,18 +97,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZF9WNlRxeXhoaXltZkxkZmxlZnhESlZjWF9yeFptN2g2NVZ2TGVnSFRMZm1TUmdwcUhoWWowS3RYMy1LSC1oLV95alNWblNnTHRjcGE2SGJvUlJIQWd2alRR?oc=5"
   },
   {
+   "title": "羅湖口岸、深圳灣口岸，最新安排！",
+   "source": "香港文匯報",
+   "date": "12-18 11:28",
+   "iso": "2026-12-18T11:28:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oZHVyV2tSUHVkdk9wdHNKSnl5dno0cTdxVGlHLTk1dklVMzBhNUpDVFlmZUhFVl9rWHlvR1FWRHphNW9HUmdnc0xKVGFzcXd6OXN6NV9KWXB0OWFvM1IweDZLWnFjTFM0RUIzWUFuQWd2VlRfV2d3?oc=5"
+  },
+  {
    "title": "巴士加價｜三巴15條B車加幅全超平均值 有條逾17.4% 涉皇崗口岸",
    "source": "香港01",
    "date": "12-17 07:57",
    "iso": "2026-12-17T07:57:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPUEJadi1XT2xpeFhSQV9uTHNMdndxWjdBOVd0NVVOY01pSmVrZnFqUnRNektMMGRfV2NkNnNvdU1TS0JnQnZJT1hoazdZX1NrZHdpRkZNaGkxZDJCSFdVdXFQWnVNdDVfWHdLN1ZadFBlRHJGcVg1ZUIyMDFWRERfakpMa0ZFUWpqU0o0dTNGUUZGMGp1bEpDc1NONkhBdjJvdnRyekd5SHBhdTUxTWlsd3FQdkNPak1ZTFZIaDJFQnpXVV9XSDFJTXlXUEwtdGlTUHpicGxxQmx6UU5TdjdCdDlWRlFKTDVSaHUtMFpBdzZzYlRmRkRwZ0FDeVNHa3ZuYTc5aG8yUGlMMENiNVlUSE1nSlpLMXdMSUF4Y0NBTXEzWXJqeXJfYXVzWFJRczRsbGpaMzBDMTFJbEx4dU9valJQdjkxM01FMnlwWGxPWEprWTJFT3p6d0c1VXFlYWhhQWdFaTNaVjAwdW5YQ1VuTXdrVkFQcGZ2SzYzLWFZRXItTkpZSjNwVERmRnZ3b29BeWoxeUZ5QQ?oc=5"
-  },
-  {
-   "title": "深圳皇崗口岸過關指南 | 國泰 HK",
-   "source": "Cathay Pacific",
-   "date": "12-16 13:46",
-   "iso": "2026-12-16T13:46:35+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEZQLWRHbHFCNktFdG1lOGhzSi1ZVjFnM0w5ejRudVI3NDdpdS1iSW1jSmlCb015VlAtR2MxT3RnQjhXN1RmNlFKTWpUTWMtbHNtWVBaRS1CVWpKUG0ycDY4d054ZTRJNlo1a2dkR2c1dVhwS3VoVlhmbzBITHo3QjVzUXhCVlFSSWJxR0lwZVRhM3NQS2otZ2J3?oc=5"
   }
  ],
  "ok": true,
