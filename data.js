@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-23T18:36:37+08:00",
- "date": "2026-12-23",
- "weekday": "星期三",
- "clock": "18:36",
+ "generated_at": "2026-12-24T01:16:29+08:00",
+ "date": "2026-12-24",
+ "weekday": "星期四",
+ "clock": "01:16",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,30 +43,30 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 20,
-  "humidity": 80,
-  "wind": 5.6,
-  "code": 1,
-  "desc": "大致晴朗",
+  "temp": 18,
+  "humidity": 93,
+  "wind": 5.9,
+  "code": 2,
+  "desc": "局部多雲",
   "tmax": 24,
-  "tmin": 12,
-  "pop": 25
+  "tmin": 16,
+  "pop": 4
  },
  "warnings": [],
  "news": [
+  {
+   "title": "皇崗搭城巴失iPhone 存已故外公外婆照片 內地女願付千元酬謝金",
+   "source": "香港01",
+   "date": "12-23 11:02",
+   "iso": "2026-12-23T11:02:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQTHpxVU56T19mWlRMZG4tb0dmQ0JwMlVzcndodHlCbWswbmV2N0MtMnhlM3NUYVI5eTY4RlFuNWxGUnA4VzB0REJvREwzN2lPb1paYW1Eb1RfcFFyVVZ2OUNpMnc2SWRwYkZGR01id3RDOVN5eTVVcUF1MW9LRU1vS2RHQ0NaRnR2eVZ2c2t2VmN2ZkpoQlFvQ3VZN01DUjZyZWtQd1VrTVg5SmhEVXZBeXZTRGJyLWh3ekMtbjBnSFpTcXJPTjVVZFRSQk5VYTFoeFZTcm5oaFBmOVZjOHVJcUZwWWxiOGZ3U1pvZFd6ZW9iZnhMQ1c5UDZORHNiV0pZc2kxZkwxWE9KNFo1WTZ3a01mdWFjT2JFZkw1WGZyQlBuSDlkV0VVSEJseFFOelJGR3l5XzhmMXU5a2RFb2d5alVWYXNabmh3eVhROWhqWV9KM2RfVEhYVUFCWVYtV05CUDhZdkRRMXBLMlVTVThaTEU3eWl0M1ZWaXYzSUlQOHRTQ2dudHE0bHBHZkVfT0k4bkRhS083dzlSYk1KQkNTUjY0Tmt3dXhpeXh5Ug?oc=5"
+  },
   {
    "title": "羅湖口岸改造工程2027年1月啟動 標誌向「消費目的地」轉型",
    "source": "星島頭條",
    "date": "12-23 07:15",
    "iso": "2026-12-23T07:15:39+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQUjYyNW51Y1puUEVHeU1kTG9QV2xCQXA4a1F3ZW5uSVlONjA5RTZtNXFDN0FjTHlFLWRzSEtrVm4wU1ZESGRwMVlwb1BZckdwZGJtV21LVkFraWw5N0dWWVpjeFh3NERKbGs5YnF2RFhDRHhkSUdfT2hmc1IyTng1N0NjTkkwODcydzdmbFBJTmlpemhtbnYxcUtnOUF2VGYxXzJLOFkxZklEd1p6Sk9lckJPc0F6Sk1nbDZvYy1GY1hSRVZhQVd6a2lESGlWaEkyVVZvdUlzSy1vdjBncGt3bnJPSWI3OGdndWJKSjZ0SC1DMEVFQ2lUOGVLOWlsNmFlVVRvOEJmZWxiNGJrcm9GSElFemRFVFJCYXlqQnVoNWVITHF1aG44aVBPdkNKV21xdUdoMTMwRkxQN1hkOU5LS3RzUW1lM29wd0Jyb2RnNEVTcFdELWkwOEVhSE1BUy1RSEdaclZzcDZXeEJBcm4wUXZvR3JpMUNOSERPX3NvOW9nQ1JkVk9F?oc=5"
-  },
-  {
-   "title": "聖誕過關｜官方料883萬人次通關 周日湧現回港潮！記得避這時段",
-   "source": "香港01",
-   "date": "12-23 05:05",
-   "iso": "2026-12-23T05:05:29+00:00",
-   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNMHdVTTk4TnU5bDNtYVdEYXU5SlZ6dXNXbW1fTGM5UWRTOTl2RkpxY0VEOFl3Rlk3Ym1DVGozOUM4ZGZHR1NTY2lLdUo5cGpTUnU5d052MXk5ellsMmJGMEdIdFc0X1g4blptdmJrd3VBOFNySlQ2TTY5ZlJXbTllTW9aSi1DYUlHVGpaYV9JUkR1X2p0ZmZRbnVwUmo3SldDa281MjhKS1BVLVoxVEtJbjE5MkhLei1qQndhZXlMeFZCbVFFZUdkZ0FIQmxVa0F2ZWozM2oxWWtXSnFQWEY2MllFYmQxN1dYb1VHcXA0RG9EaW1Rc2ZuSllNMWpMWC1tUUpBYlI3al93N1Y0MWxCUlE2b1JuMjB2aV9pc2JNVUVUdWRIZ2g1ZVVyOXBuTUtOMXg0RjFXcDNPVzZyNmR0LXpOYmViWmNTQUpEeWdmckNYZWJIa1k0TFQ5bEN3RnJhbUpEUy0xNkhrMlhsNTNxc3hLUnRTb3dFQUNsTU5YcHJZUmJWOGViMEZRRVd5cFdsTXc?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOWlFfUXZJOW9VdGlrVTFob1Nwai1aTTVGdUVSWVpHM1poUDZoalh5TVB4QWkyZHM2MW03eDJ4SUctUzU1YUNlbm5haWFFNXdZX1VLbEUwWnVlc3h3WWdacU95b3BheFNkRjJKRy1IX2haS2VlLVlSUzByWGFHNzgzWGg0Vy1haTl3MlhTUFpXcVI1eEVMV0V0b2RMNGNEbERuanhSeEZqUlAxMVAxRVc4ellULU1Kb0VnTl9VSHRRZ19sTkd5WDRwdmRXOHV3SFpPcjFRLVlJQW5GRHFYT0cta3VyVUNVeC1ZNThsamhhRVVleVdlSkhLSDlRSEZTRHJhQjJVNVBmNmlSNXkxclVFQkRCZkxWRGJIV3Zod3lBTTNKTW5HQWVpZHA0ZThjNFdXU3FIaHFyV0syTnJSQlYwNzB3Y0VkWlFwb0EwWWNyRkV0b0Z5c1lkV3dfR2RxcDNCRHVaTU5pYUh6c3g4akNz?oc=5"
   },
   {
    "title": "聖誕及元旦假期 陸路口岸通關特別安排一文睇晒",
@@ -120,9 +120,9 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
+   "level": "warn"
   },
   {
    "tag": "通告",
