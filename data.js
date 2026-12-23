@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-24T02:04:14+08:00",
+ "generated_at": "2026-12-24T05:57:39+08:00",
  "date": "2026-12-24",
  "weekday": "星期四",
- "clock": "02:04",
+ "clock": "05:57",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,11 +43,11 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 18,
-  "humidity": 92,
-  "wind": 5.7,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 17,
+  "humidity": 83,
+  "wind": 9.7,
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 24,
   "tmin": 16,
   "pop": 4
@@ -83,13 +83,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OMGYtTWpOX3VjM3BBU3lQS3g4aUNxenNEWWVLS3h3LWZjZVZYZ2xHd21Qb3dmMG9iTnJsTkpVdUluWFVvenRPbFFsTnF1eWZBZm4zSnJManlaVzljRVo3TXln?oc=5"
   },
   {
-   "title": "聖誕及元旦丨料1038萬人次出入境 周五出境高峰近77萬",
-   "source": "信報網站",
-   "date": "12-23 04:08",
-   "iso": "2026-12-23T04:08:45+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQU1FMMGlVQ0FIeXBwcWwwTDc5aXktQk5tSEVKVm1lbWJDWEtUV1pacFVsZ2I2LVZpUWYxbVJ6RmppWnVUZXhXTEV2aFYybndvVzVhRHRvbzVuU29wTUVKZ3d5T3RzYkptWkJ3a2JPQzJLWHRPZDA4MW1nX2lNcWNDOWJKeGhCX3pHcWZ4WkVMWGttUWo3UmRJcHJqYTlGSVFVNWZleVU5bl9vRnJUR3E4QXlhMlVudllkVFpzckt5QzdEc0hmZ3R0aU5MMjZQTWIybExCcWlGWDhaemMtY2tGbG9BV1BjWlBtd2I2LVZVbndyTm12OVZJWE9EdnRHeHczdmhpYjhCME9kb0JTV3hfTFBQM2RTRUx1MVY5UFkyZ0VYN2YyVXR6bEFnYUgxbWFHS2Qzd2dxLV90dzV2SnNhRzdWcHhCMXZXcG9KVHFwYk5uc2tkOXlEbGhFdmwxRmhVOGNjVFVFZk1hSTJEcXc?oc=5"
-  },
-  {
    "title": "聖誕新年｜城巴九巴班次懶人包 皇崗口岸B13線首設東區走廊特快",
    "source": "香港01",
    "date": "12-22 10:55",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "12-21 06:06",
    "iso": "2026-12-21T06:06:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxX09nRkdLS2M1MUxpQjU1VHNfX1Y4XzA0djVHUzJKSG5FaXlyZXN0bi1vRzFiR3dCV0VMNWRxUXR6NDhVMmVVT296TGJaTmZId2RKX2pOc2VWQ09WNzc3ME80dkFLSkJFbXJfbnlQcw?oc=5"
+  },
+  {
+   "title": "城巴聖誕加開東廊特快直達皇崗口岸逾30條路線特別安排一文睇- 港聞",
+   "source": "dotdotnews",
+   "date": "12-21 05:28",
+   "iso": "2026-12-21T05:28:27+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xbU1tRVpBbzNLNlFMUDEwSlMzeUc5VzFJcnNobF81MTUzRS10RmtMSVNGVHBlcmpLVWtqYnI3NmdmeTdBWFhNZ2JKOFkxS0c4c1Nnd2dXLWRQRXlYcTJhSE1XQkM5OU92TGJob291NTRUM2tkNWtFYkpR?oc=5"
   }
  ],
  "ok": true,
