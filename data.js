@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-23T07:14:55+08:00",
+ "generated_at": "2026-12-23T10:48:47+08:00",
  "date": "2026-12-23",
  "weekday": "星期三",
- "clock": "07:14",
+ "clock": "10:48",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,13 +43,13 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 13,
-  "humidity": 87,
-  "wind": 10.1,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 20,
+  "humidity": 65,
+  "wind": 9.0,
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 24,
-  "tmin": 13,
+  "tmin": 12,
   "pop": 8
  },
  "warnings": [],
@@ -104,11 +104,6 @@ window.HGP_DATA = {
    "tag": "天氣",
    "text": "天文台現時無天氣警告生效。",
    "level": "ok"
-  },
-  {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
-   "level": "info"
   },
   {
    "tag": "通告",
