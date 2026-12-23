@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-23T17:52:57+08:00",
+ "generated_at": "2026-12-23T17:59:08+08:00",
  "date": "2026-12-23",
  "weekday": "星期三",
- "clock": "17:52",
+ "clock": "17:59",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -69,13 +69,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNMHdVTTk4TnU5bDNtYVdEYXU5SlZ6dXNXbW1fTGM5UWRTOTl2RkpxY0VEOFl3Rlk3Ym1DVGozOUM4ZGZHR1NTY2lLdUo5cGpTUnU5d052MXk5ellsMmJGMEdIdFc0X1g4blptdmJrd3VBOFNySlQ2TTY5ZlJXbTllTW9aSi1DYUlHVGpaYV9JUkR1X2p0ZmZRbnVwUmo3SldDa281MjhKS1BVLVoxVEtJbjE5MkhLei1qQndhZXlMeFZCbVFFZUdkZ0FIQmxVa0F2ZWozM2oxWWtXSnFQWEY2MllFYmQxN1dYb1VHcXA0RG9EaW1Rc2ZuSllNMWpMWC1tUUpBYlI3al93N1Y0MWxCUlE2b1JuMjB2aV9pc2JNVUVUdWRIZ2g1ZVVyOXBuTUtOMXg0RjFXcDNPVzZyNmR0LXpOYmViWmNTQUpEeWdmckNYZWJIa1k0TFQ5bEN3RnJhbUpEUy0xNkhrMlhsNTNxc3hLUnRTb3dFQUNsTU5YcHJZUmJWOGViMEZRRVd5cFdsTXc?oc=5"
   },
   {
-   "title": "聖誕及元旦假期 陸路口岸通關特別安排一文睇晒",
-   "source": "Now 新聞",
-   "date": "12-23 04:37",
-   "iso": "2026-12-23T04:37:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ObXhzTVNwZ0RZbkNyd1lZR3E2WFVQT2ZsaEtoOFVuRFJ1bnprc0ZibHl4UUFoakZWeHZLWFdIZFNmR3hCenQ2b2dPa19kN3phUGZyWXoxZFRJUEJLaS03VzFB?oc=5"
-  },
-  {
    "title": "入境處料聖誕及元旦假期約有1038萬人次出入境",
    "source": "Now 新聞",
    "date": "12-23 04:12",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "12-21 09:20",
    "iso": "2026-12-21T09:20:52+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5a3JoZVFnM2QwUENnUU02eEtTdl9ZbXgtdmZWMXhuS29LajZodmRJLXNmb0ZnclAtXzh1eTVpSm9fUS1NempCWm9ES1BwOXhWVk54WU1ubHFRb3FxSXE3bzZTeXFtRjFObnZnRUZPVUNwTUFWbXln?oc=5"
+  },
+  {
+   "title": "香港城巴聖誕假期全面加強機場及口岸服務",
+   "source": "www.hkcna.hk",
+   "date": "12-21 06:06",
+   "iso": "2026-12-21T06:06:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxX09nRkdLS2M1MUxpQjU1VHNfX1Y4XzA0djVHUzJKSG5FaXlyZXN0bi1vRzFiR3dCV0VMNWRxUXR6NDhVMmVVT296TGJaTmZId2RKX2pOc2VWQ09WNzc3ME80dkFLSkJFbXJfbnlQcw?oc=5"
   }
  ],
  "ok": true,
