@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-23T17:59:08+08:00",
+ "generated_at": "2026-12-23T18:05:23+08:00",
  "date": "2026-12-23",
  "weekday": "星期三",
- "clock": "17:59",
+ "clock": "18:05",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,7 +44,7 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 21,
-  "humidity": 76,
+  "humidity": 78,
   "wind": 5.3,
   "code": 1,
   "desc": "大致晴朗",
@@ -67,6 +67,13 @@ window.HGP_DATA = {
    "date": "12-23 05:05",
    "iso": "2026-12-23T05:05:29+00:00",
    "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxNMHdVTTk4TnU5bDNtYVdEYXU5SlZ6dXNXbW1fTGM5UWRTOTl2RkpxY0VEOFl3Rlk3Ym1DVGozOUM4ZGZHR1NTY2lLdUo5cGpTUnU5d052MXk5ellsMmJGMEdIdFc0X1g4blptdmJrd3VBOFNySlQ2TTY5ZlJXbTllTW9aSi1DYUlHVGpaYV9JUkR1X2p0ZmZRbnVwUmo3SldDa281MjhKS1BVLVoxVEtJbjE5MkhLei1qQndhZXlMeFZCbVFFZUdkZ0FIQmxVa0F2ZWozM2oxWWtXSnFQWEY2MllFYmQxN1dYb1VHcXA0RG9EaW1Rc2ZuSllNMWpMWC1tUUpBYlI3al93N1Y0MWxCUlE2b1JuMjB2aV9pc2JNVUVUdWRIZ2g1ZVVyOXBuTUtOMXg0RjFXcDNPVzZyNmR0LXpOYmViWmNTQUpEeWdmckNYZWJIa1k0TFQ5bEN3RnJhbUpEUy0xNkhrMlhsNTNxc3hLUnRTb3dFQUNsTU5YcHJZUmJWOGViMEZRRVd5cFdsTXc?oc=5"
+  },
+  {
+   "title": "聖誕及元旦假期 陸路口岸通關特別安排一文睇晒",
+   "source": "Now 新聞",
+   "date": "12-23 04:37",
+   "iso": "2026-12-23T04:37:25+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ObXhzTVNwZ0RZbkNyd1lZR3E2WFVQT2ZsaEtoOFVuRFJ1bnprc0ZibHl4UUFoakZWeHZLWFdIZFNmR3hCenQ2b2dPa19kN3phUGZyWXoxZFRJUEJLaS03VzFB?oc=5"
   },
   {
    "title": "入境處料聖誕及元旦假期約有1038萬人次出入境",
@@ -95,13 +102,6 @@ window.HGP_DATA = {
    "date": "12-22 10:55",
    "iso": "2026-12-22T10:55:56+00:00",
    "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNbWdWcTZZX1EyV0ZqSm9IY1NDOVpTMXZ1enlod2NWQllaT0xPb2lqLVBwWnVwV0tVWHRHOE1wczNfSlU3aWlaUDl0aE5pZVVVd3VDM2w3SVp0WURMOWpMcmlTVlhFMXBhOG9DbFRway1NQ2FJZkgxc2RXcjFvSnBJdjgzZmduRVh0bThQekZTUlNxbkhvQjkycnNzTGwyRElNMER4eGZ5cjlVb0RGOHJPU2dUZ2F0c0Z1ZWtNUjhuRVZHZTF0eXNYLUYyUzI4ZldOREtEeFpEbzA1NDNkTW1RZXFoT1JqZXRDSzBnU0JjV3R0VE9uVzhYZmRiSzhBZXRhaFYzQ0loQ2p3Tk44dFZ4by02ektZempuTFExdHh4dEpkdlEzd2twR0pjalZJVnprWURiMU9qcEF4SjJSQnpXUzZBV0lBVXhfdkF3Q1NZU3JlQ1F2c2g2Um84elVmVnBPaDduVDFSX0gyRDItVUJBa2RQclBJcTlBeXBNTm40Yy1ZTVVaWnEyNE1mcXMxWTZ1YmN0clBSei03eHZlZEpseFZVM3M3U2FPdVdNa3ByYkppcGxJ?oc=5"
-  },
-  {
-   "title": "周末，深港口岸將迎客流高峰- 神州",
-   "source": "香港文匯報",
-   "date": "12-21 09:20",
-   "iso": "2026-12-21T09:20:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5a3JoZVFnM2QwUENnUU02eEtTdl9ZbXgtdmZWMXhuS29LajZodmRJLXNmb0ZnclAtXzh1eTVpSm9fUS1NempCWm9ES1BwOXhWVk54WU1ubHFRb3FxSXE3bzZTeXFtRjFObnZnRUZPVUNwTUFWbXln?oc=5"
   },
   {
    "title": "香港城巴聖誕假期全面加強機場及口岸服務",
