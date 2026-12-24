@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T01:32:16+08:00",
+ "generated_at": "2026-12-25T05:37:07+08:00",
  "date": "2026-12-25",
  "weekday": "星期五",
- "clock": "01:32",
+ "clock": "05:37",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,13 +42,13 @@
   }
  },
  "weather": {
-  "temp": 19,
-  "humidity": 90,
-  "wind": 7.2,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 16,
+  "humidity": 82,
+  "wind": 11.8,
+  "code": 51,
+  "desc": "毛毛雨",
   "tmax": 19,
-  "tmin": 12,
+  "tmin": 11,
   "pop": 79
  },
  "warnings": [],
@@ -61,18 +61,18 @@
    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOamYyQklNX0pyMXRqc2kxQ0oyck42ZUtBdUZrcWY2ZXZCRTFUZEFBbnlEbjZBczlUZ1JiQXY0M0tCNjhHOFlBTldiSkRpTE9QUl9CU0l0UlpNTVQtdGpPRVJLQXNOcV92aWtSTkpOTW81d3M5Zm40bFFCMDY1ZXlrUGxQaXk1MHRNTy1oTWg2clNoYlFCYTE1ZGt0cmhGeHRhVDZ6c2ZvQl9ldG0zM0pGYzFhcGZXUTNMQlpWQTJ3OW52M3hab1VVMmV2SDJDUmd3Z0haWFN1UEExN0xoV3E4cGczbTVZRkhrV0ZfZTFlcThOYVRoYU44V0hRVTBWY3k1Y1puWUxadXN2NjZsTHk4dGF1anBORzl6YW9LWVIxSEdmSmMxT0RKOU1YVmhsMXg1RFM1SlhuNlBTYnNMckdfdlViU2hzZnBxekxxTk11b21fMkw1UHNXWTRKUUFudw?oc=5"
   },
   {
-   "title": "聖誕日料為陸路口岸出境高峰 27號為回程尖峰",
-   "source": "巴士的報",
-   "date": "12-24 14:43",
-   "iso": "2026-12-24T14:43:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdlNKU2RZVmhESmFZRUpPeXcyR1BRWEVaSXJNXzM5TzNoQkI2VXVfWmppWThNYXNXS3hSNkgzYk9sTjlaaGVfYS02TThIMHFnalVhVHhjWkIzOE1mNFVNdkcwQ1BncS14eVotaDR1YjFIUkdhbWpPVm1aQXFRdnVBT2JfdXVfaUdWOXJPWjYtTENJQmpVRklNUFlTekk4emJqcTFQNFBrdmVacUdvbE9zME1sVUNxbndqQ1NSUmFLaTNLZ1FsSDY3OE1wWlFPaWxoaTBZa3VfdkZkWkVHOXZlX2RMRUZjdVZYZll2WlYzdjMzaktPemROVmwxTFc1RWR0WTVxeWQ5dXRCSEdxeTZCcG9FNmlfaDFzMVJUVjR1MkswZlc2REZiWkpYRU5mblU1aV8wU0pYQUdpdW1hSXZMQWtTWUE1UVlTamxZRlN3?oc=5"
-  },
-  {
    "title": "新皇崗口岸手機網速實測！csl.黃金漫遊飆破1196Mbps秒開YouTube",
    "source": "香港01",
    "date": "12-24 03:27",
    "iso": "2026-12-24T03:27:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYWVjU2pTN0tjSW9oYkIzSU1WbzNWZnFiZlZBQnpMQ0RWaWZ0S0tsaTRNQVVBTWFwbEFvMkNBLXRCMnBZVXhBTUNtSDZpTDk0WldlbUJQU2R1a2ppNEctUndXUE1vSW9Mb0VjZkxscmFzVjJ5VlhydEZfVnVja2NUbzdXNFpWQ1VmNWtoenRuVi1wQnZrbTZHVXgxa1pVLU9lcVdoY2p2cmxPWGhmeVZ5Vy1Oa3FBQUc4QXNwT1M1Z0IxYl9GVlpxanBUX1dXS3AxRHZSM0RJNjlNNk5wVUp6LThGMmJUR1Vyak5IbmN2TmJhN3ZzOTFuQ01IN2VicDVXOFRnd3k0b2Y3bDdfZHR0eGFsa0JKX05ERUVJV2NJZjZlV1U0NTZvSDI4TXZPSDdWSTJhNVB4bEh5aFhnbnVmZkRockxHdFE4Q1FEOWNTZGhBRHdvSHVWQUU5NFYtcXJwZm9Ed0FqWUJUWDN4TnBWMndnUVc?oc=5"
+  },
+  {
+   "title": "北上注意！今起迎通關高峰 這一日人潮高峰持續長達9小時",
+   "source": "堅料網",
+   "date": "12-24 02:44",
+   "iso": "2026-12-24T02:44:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQQ1B5dFYzNVBqTzlYdVl3bWNMa3JPYjNfMm42NXN2Q3c2WDNKVjZZLUI1b0FqMFVVM3FRWFlhWU8xZHVhQm9kQjJtYnJwME8wOU8tWWNhd2EtUjdfLW10U3IwTUVPMjJ1YXhQUFEwOFBfWVZJX21UVXhUd1B2all0U0xXdms5R2JYcWF1Y3dqN1dDSkYzTXhSS0xCcWN5cHVFdW1DbGIzUmg1QzFCVVpHT1NtNXR2NlZ0M2wyZU1CR2pmUkNKME9IeF9oTXhlbTMtS2FiR2k5Yl9wNE1jTUFGdE9RU2hsVHYycnlUbVFWZDVGVVhjV29nMUdyUTJRSFFNYzZMcGZaSGR1ZTZzdDk2R08xUHdfMjEwSDNndV9MTmVjQmFrOWNlWkJNV0F5MHJPMHkwOHhDM2tZYVJ4TWl0SjREUFNWUkFWVEJxRUoySkpVSXU1akxyc2pyQUFNNlJmS0ktMjVIYkFlM2Z2UXZRb1pNcjUxemlUNUJfTzNKeWRvZWR4Yl9KUjBVNnIydk0zWDY0aUd6djhhOEQxUXdIU2ItR1EyUGNoVG93TVdrdnNhaU5GOUU2NkYtTzJwc0ludXdma3BjUTh5elRQcUJDZ3Y0WW9JQjhRX3BNTGVYa3BXazg2LXd5aTFmdGJKczdYODBGcFRCMWZ3UHNtUUpFYnBuVGtBbmppbTNhaFBDRnJLVkRmN2VWU1QyTWFDVHJHdnJPeXltN2ZxQkktMURPVXVsdHVBZnhHdjJzZzFaaDVwNHkzcmJuLUd3?oc=5"
   },
   {
    "title": "聖誕新年｜城巴九巴班次懶人包 皇崗口岸B13線首設東區走廊特快",
