@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-24T18:04:06+08:00",
- "date": "2026-12-24",
- "weekday": "星期四",
- "clock": "18:04",
+ "generated_at": "2026-12-25T00:37:45+08:00",
+ "date": "2026-12-25",
+ "weekday": "星期五",
+ "clock": "00:37",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,30 +43,37 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 22,
-  "humidity": 75,
-  "wind": 6.6,
-  "code": 1,
-  "desc": "大致晴朗",
-  "tmax": 25,
-  "tmin": 18,
-  "pop": 24
+  "temp": 19,
+  "humidity": 89,
+  "wind": 6.9,
+  "code": 3,
+  "desc": "多雲",
+  "tmax": 19,
+  "tmin": 12,
+  "pop": 79
  },
  "warnings": [],
  "news": [
+  {
+   "title": "截至晚上9時 出入境人次逾107 萬署理關長視察口岸",
+   "source": "巴士的報",
+   "date": "12-24 15:29",
+   "iso": "2026-12-24T15:29:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOamYyQklNX0pyMXRqc2kxQ0oyck42ZUtBdUZrcWY2ZXZCRTFUZEFBbnlEbjZBczlUZ1JiQXY0M0tCNjhHOFlBTldiSkRpTE9QUl9CU0l0UlpNTVQtdGpPRVJLQXNOcV92aWtSTkpOTW81d3M5Zm40bFFCMDY1ZXlrUGxQaXk1MHRNTy1oTWg2clNoYlFCYTE1ZGt0cmhGeHRhVDZ6c2ZvQl9ldG0zM0pGYzFhcGZXUTNMQlpWQTJ3OW52M3hab1VVMmV2SDJDUmd3Z0haWFN1UEExN0xoV3E4cGczbTVZRkhrV0ZfZTFlcThOYVRoYU44V0hRVTBWY3k1Y1puWUxadXN2NjZsTHk4dGF1anBORzl6YW9LWVIxSEdmSmMxT0RKOU1YVmhsMXg1RFM1SlhuNlBTYnNMckdfdlViU2hzZnBxekxxTk11b21fMkw1UHNXWTRKUUFudw?oc=5"
+  },
+  {
+   "title": "聖誕日料為陸路口岸出境高峰 27號為回程尖峰",
+   "source": "巴士的報",
+   "date": "12-24 14:43",
+   "iso": "2026-12-24T14:43:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdlNKU2RZVmhESmFZRUpPeXcyR1BRWEVaSXJNXzM5TzNoQkI2VXVfWmppWThNYXNXS3hSNkgzYk9sTjlaaGVfYS02TThIMHFnalVhVHhjWkIzOE1mNFVNdkcwQ1BncS14eVotaDR1YjFIUkdhbWpPVm1aQXFRdnVBT2JfdXVfaUdWOXJPWjYtTENJQmpVRklNUFlTekk4emJqcTFQNFBrdmVacUdvbE9zME1sVUNxbndqQ1NSUmFLaTNLZ1FsSDY3OE1wWlFPaWxoaTBZa3VfdkZkWkVHOXZlX2RMRUZjdVZYZll2WlYzdjMzaktPemROVmwxTFc1RWR0WTVxeWQ5dXRCSEdxeTZCcG9FNmlfaDFzMVJUVjR1MkswZlc2REZiWkpYRU5mblU1aV8wU0pYQUdpdW1hSXZMQWtTWUE1UVlTamxZRlN3?oc=5"
+  },
   {
    "title": "新皇崗口岸手機網速實測！csl.黃金漫遊飆破1196Mbps秒開YouTube",
    "source": "香港01",
    "date": "12-24 03:27",
    "iso": "2026-12-24T03:27:18+00:00",
    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYWVjU2pTN0tjSW9oYkIzSU1WbzNWZnFiZlZBQnpMQ0RWaWZ0S0tsaTRNQVVBTWFwbEFvMkNBLXRCMnBZVXhBTUNtSDZpTDk0WldlbUJQU2R1a2ppNEctUndXUE1vSW9Mb0VjZkxscmFzVjJ5VlhydEZfVnVja2NUbzdXNFpWQ1VmNWtoenRuVi1wQnZrbTZHVXgxa1pVLU9lcVdoY2p2cmxPWGhmeVZ5Vy1Oa3FBQUc4QXNwT1M1Z0IxYl9GVlpxanBUX1dXS3AxRHZSM0RJNjlNNk5wVUp6LThGMmJUR1Vyak5IbmN2TmJhN3ZzOTFuQ01IN2VicDVXOFRnd3k0b2Y3bDdfZHR0eGFsa0JKX05ERUVJV2NJZjZlV1U0NTZvSDI4TXZPSDdWSTJhNVB4bEh5aFhnbnVmZkRockxHdFE4Q1FEOWNTZGhBRHdvSHVWQUU5NFYtcXJwZm9Ed0FqWUJUWDN4TnBWMndnUVc?oc=5"
-  },
-  {
-   "title": "聖誕及元旦假期 陸路口岸通關特別安排一文睇晒",
-   "source": "Now 新聞",
-   "date": "12-23 04:37",
-   "iso": "2026-12-23T04:37:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ObXhzTVNwZ0RZbkNyd1lZR3E2WFVQT2ZsaEtoOFVuRFJ1bnprc0ZibHl4UUFoakZWeHZLWFdIZFNmR3hCenQ2b2dPa19kN3phUGZyWXoxZFRJUEJLaS03VzFB?oc=5"
   },
   {
    "title": "聖誕新年｜城巴九巴班次懶人包 皇崗口岸B13線首設東區走廊特快",
@@ -92,13 +99,23 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
+   "level": "warn"
+  },
+  {
+   "tag": "週五",
+   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
+   "level": "warn"
+  },
+  {
+   "tag": "有雨",
+   "text": "預測降雨機率 79%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "level": "warn"
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 4 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
    "level": "info"
   },
   {
