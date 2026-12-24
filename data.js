@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-25T06:04:42+08:00",
+ "generated_at": "2026-12-25T06:10:54+08:00",
  "date": "2026-12-25",
  "weekday": "星期五",
- "clock": "06:04",
+ "clock": "06:10",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -76,6 +76,13 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQQ1B5dFYzNVBqTzlYdVl3bWNMa3JPYjNfMm42NXN2Q3c2WDNKVjZZLUI1b0FqMFVVM3FRWFlhWU8xZHVhQm9kQjJtYnJwME8wOU8tWWNhd2EtUjdfLW10U3IwTUVPMjJ1YXhQUFEwOFBfWVZJX21UVXhUd1B2all0U0xXdms5R2JYcWF1Y3dqN1dDSkYzTXhSS0xCcWN5cHVFdW1DbGIzUmg1QzFCVVpHT1NtNXR2NlZ0M2wyZU1CR2pmUkNKME9IeF9oTXhlbTMtS2FiR2k5Yl9wNE1jTUFGdE9RU2hsVHYycnlUbVFWZDVGVVhjV29nMUdyUTJRSFFNYzZMcGZaSGR1ZTZzdDk2R08xUHdfMjEwSDNndV9MTmVjQmFrOWNlWkJNV0F5MHJPMHkwOHhDM2tZYVJ4TWl0SjREUFNWUkFWVEJxRUoySkpVSXU1akxyc2pyQUFNNlJmS0ktMjVIYkFlM2Z2UXZRb1pNcjUxemlUNUJfTzNKeWRvZWR4Yl9KUjBVNnIydk0zWDY0aUd6djhhOEQxUXdIU2ItR1EyUGNoVG93TVdrdnNhaU5GOUU2NkYtTzJwc0ludXdma3BjUTh5elRQcUJDZ3Y0WW9JQjhRX3BNTGVYa3BXazg2LXd5aTFmdGJKczdYODBGcFRCMWZ3UHNtUUpFYnBuVGtBbmppbTNhaFBDRnJLVkRmN2VWU1QyTWFDVHJHdnJPeXltN2ZxQkktMURPVXVsdHVBZnhHdjJzZzFaaDVwNHkzcmJuLUd3?oc=5"
   },
   {
+   "title": "皇崗搭城巴失iPhone 存已故外公外婆照片 內地女願付千元酬謝金",
+   "source": "香港01",
+   "date": "12-23 11:02",
+   "iso": "2026-12-23T11:02:01+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQTHpxVU56T19mWlRMZG4tb0dmQ0JwMlVzcndodHlCbWswbmV2N0MtMnhlM3NUYVI5eTY4RlFuNWxGUnA4VzB0REJvREwzN2lPb1paYW1Eb1RfcFFyVVZ2OUNpMnc2SWRwYkZGR01id3RDOVN5eTVVcUF1MW9LRU1vS2RHQ0NaRnR2eVZ2c2t2VmN2ZkpoQlFvQ3VZN01DUjZyZWtQd1VrTVg5SmhEVXZBeXZTRGJyLWh3ekMtbjBnSFpTcXJPTjVVZFRSQk5VYTFoeFZTcm5oaFBmOVZjOHVJcUZwWWxiOGZ3U1pvZFd6ZW9iZnhMQ1c5UDZORHNiV0pZc2kxZkwxWE9KNFo1WTZ3a01mdWFjT2JFZkw1WGZyQlBuSDlkV0VVSEJseFFOelJGR3l5XzhmMXU5a2RFb2d5alVWYXNabmh3eVhROWhqWV9KM2RfVEhYVUFCWVYtV05CUDhZdkRRMXBLMlVTVThaTEU3eWl0M1ZWaXYzSUlQOHRTQ2dudHE0bHBHZkVfT0k4bkRhS083dzlSYk1KQkNTUjY0Tmt3dXhpeXh5Ug?oc=5"
+  },
+  {
    "title": "聖誕新年｜城巴九巴班次懶人包 皇崗口岸B13線首設東區走廊特快",
    "source": "香港01",
    "date": "12-22 10:55",
@@ -110,7 +117,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
    "level": "info"
   },
   {
