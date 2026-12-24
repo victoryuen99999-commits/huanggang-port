@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-24T11:08:03+08:00",
+ "generated_at": "2026-12-24T11:14:17+08:00",
  "date": "2026-12-24",
  "weekday": "星期四",
- "clock": "11:08",
+ "clock": "11:14",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -83,13 +83,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxNbWdWcTZZX1EyV0ZqSm9IY1NDOVpTMXZ1enlod2NWQllaT0xPb2lqLVBwWnVwV0tVWHRHOE1wczNfSlU3aWlaUDl0aE5pZVVVd3VDM2w3SVp0WURMOWpMcmlTVlhFMXBhOG9DbFRway1NQ2FJZkgxc2RXcjFvSnBJdjgzZmduRVh0bThQekZTUlNxbkhvQjkycnNzTGwyRElNMER4eGZ5cjlVb0RGOHJPU2dUZ2F0c0Z1ZWtNUjhuRVZHZTF0eXNYLUYyUzI4ZldOREtEeFpEbzA1NDNkTW1RZXFoT1JqZXRDSzBnU0JjV3R0VE9uVzhYZmRiSzhBZXRhaFYzQ0loQ2p3Tk44dFZ4by02ektZempuTFExdHh4dEpkdlEzd2twR0pjalZJVnprWURiMU9qcEF4SjJSQnpXUzZBV0lBVXhfdkF3Q1NZU3JlQ1F2c2g2Um84elVmVnBPaDduVDFSX0gyRDItVUJBa2RQclBJcTlBeXBNTm40Yy1ZTVVaWnEyNE1mcXMxWTZ1YmN0clBSei03eHZlZEpseFZVM3M3U2FPdVdNa3ByYkppcGxJ?oc=5"
   },
   {
-   "title": "香港城巴聖誕假期全面加強機場及口岸服務",
-   "source": "www.hkcna.hk",
-   "date": "12-21 06:06",
-   "iso": "2026-12-21T06:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxX09nRkdLS2M1MUxpQjU1VHNfX1Y4XzA0djVHUzJKSG5FaXlyZXN0bi1vRzFiR3dCV0VMNWRxUXR6NDhVMmVVT296TGJaTmZId2RKX2pOc2VWQ09WNzc3ME80dkFLSkJFbXJfbnlQcw?oc=5"
-  },
-  {
    "title": "城巴聖誕加開東廊特快直達皇崗口岸逾30條路線特別安排一文睇- 港聞",
    "source": "dotdotnews",
    "date": "12-21 05:28",
@@ -107,7 +100,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 5 條，見「口岸新聞」。",
    "level": "info"
   },
   {
