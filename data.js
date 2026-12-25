@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-26T01:18:00+08:00",
+ "generated_at": "2026-12-26T05:29:27+08:00",
  "date": "2026-12-26",
  "weekday": "星期六",
- "clock": "01:18",
+ "clock": "05:29",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 10,
-  "humidity": 63,
-  "wind": 18.0,
+  "temp": 9,
+  "humidity": 59,
+  "wind": 19.9,
   "code": 3,
   "desc": "多雲",
   "tmax": 14,
@@ -66,11 +66,18 @@ window.HGP_DATA = {
  ],
  "news": [
   {
-   "title": "聖誕長周末首日 截至晚上9時錄逾114 萬人次出入境",
-   "source": "巴士的報",
-   "date": "12-25 14:31",
-   "iso": "2026-12-25T14:31:53+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPM2RJWVV0d1ZsNkJULXhrd2NmcFp5QWJ5WW51MXh1UGpBdnpWaDY5ODlBQUdXZmZIcVdGcnJQV0s5X25sa0hTQnVXcFpXTzZFVFptWnZNSXA0UVVweTEyM3hnbkJyd1hFMG9ZMnRxYks3Z2FCU19vZjh4TG9uQVpja21oV1NoNHBFNVlQVkZGTVg1VW92aUEtSlNvMXl3Y0tzMUItOUhBWkhOZHZDWWJMUzRIQTI5d09lYy1PaHFnN3E2eXh1ZWI0am1aZGJIekRHMW0tNjFyTEt0M3hWTTl1UU5vZjcycFU5QmhpdHBFQ0FwMGR2eEtpT0xNLWZXcVhoUXR5V0pNUXQ4eU5rM1ZYek9zMkFrU3BTbHBlLWFOcENsWDBER1VZWWdsSVRsYl83WmxVN2x5NFI4dkNjUU5zMTRJQ0xocHJ4TDRMbFZPWmZrUEVCbjBUTnRfcmU?oc=5"
+   "title": "北上港人逼爆深圳灣 新皇崗運作暢順「過關輕鬆」",
+   "source": "星島頭條",
+   "date": "12-25 19:00",
+   "iso": "2026-12-25T19:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOcU0xMmI1NkJpS1NsWG81WDF3UUM4a09zMnI4SlAwcDc4MmNqckFuOGZOMEQ5UlBuRURWMEJJc1ZpclBzZGVxU0hhTmRRYWoyd0VBQnhIVnNmTUFXU0Ytdi1JSjhRRVRCS1QyYnRKNTczVDcwWXRmbTUySlMwNWJKdjlIcEVsb3RybXFIVC1jcFVISFhIdm1WdkZoVEdrZzdVNHdQd0R6ZUpwcDhzUnhnNUNNT1VPLXpISGh1andESkN5bTlSeXluaHg4ZmFkaTJhS3FsRjk1MDFqRGF2aHdPUFFfOE1rTlpRMXRoVkliNjR4blVja3pQV3p5VWtXNDk0eU01TWJtOE1KMkpQTkZYc2hvWDV3SXhOaVp5YTBoYzJvYzFoeDUxM09wZmxhOEc2RXltdHpRc0pVM01VV2o3aVctWHh5cUk2bXpYSWNYZTdRWDNvVWE0OVYwTFNkdTdDTWNwZE1BNA?oc=5"
+  },
+  {
+   "title": "截至下午4時 逾60萬人次出境",
+   "source": "香港電台新聞網",
+   "date": "12-25 11:46",
+   "iso": "2026-12-25T11:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnbEduOVUyQkQ3UVpHQ25VOEY2LXlWc2pxaFRTLUdhSWNWaXRvcjIyMG5sc2lST2JzcDkzeGcwdHJFRGlQWTgyNGhDYlBva1hManZheGpCcTF1NU44OFpDUHRycWwwZVpLWllLZ3duaw?oc=5"
   },
   {
    "title": "聖誕節 | 連假新皇崗口岸現北上潮 大家族包團遊潮汕、內地客寧住深圳即日來回",
@@ -113,13 +120,6 @@ window.HGP_DATA = {
    "date": "12-25 03:16",
    "iso": "2026-12-25T03:16:51+00:00",
    "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPc05oclo5ZncwdEFyeC0wVlphdHFXQmxxM2FqcjFmSE1GNWhDdngyVnN5cEFoTndaT056dWY0X0FXSzAyNFdld2VId2o1dWNvQzFxa3JtWmdYZHZFaHdETTlNLVFsUU9GVUhYNHFtSTNBRlFWNTRiV29GaXhOM1FySGh4U3hwbG1kTUprVzFkMlFhTzlnZDhscjNUdjhXZmxKZ0FtTHBmcXliZWJFN25FMGVuT09ZcDNVb3E4djZpUjhlTEpxXzB2UXdBdjhzT1VNeDN5UFloQjRqd0x1Mlh3U0phdXB0NW9sRi1fQXF0YUpySkJBUWpDcUs0ZDJEWk1DTkVIcEttNEoxb1Rlb05GYWdVbnFpT3lRUmVIZTYzMzBERmNZWWg3b2tkYTV1clI3UFNRQUNQYXRZdGgtdS0yZTRpUkMyeThib3RRc3B0Nm5JLXdISkZyWXVNM05uMWlGaE83SVo0TEh0cDJoV1k1Yk83dWNQMUFlbEpoczJrTUc3TTZWUlVZWUdOUEFXeFZ2amtnWkU4MXdkZnlneHBGU29rZXlWekYzc25LM25Gdk51MjBjaUFKczAxYnRvUQ?oc=5"
-  },
-  {
-   "title": "聖誕日料為陸路口岸出境高峰 27號為回程尖峰",
-   "source": "巴士的報",
-   "date": "12-24 14:43",
-   "iso": "2026-12-24T14:43:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdlNKU2RZVmhESmFZRUpPeXcyR1BRWEVaSXJNXzM5TzNoQkI2VXVfWmppWThNYXNXS3hSNkgzYk9sTjlaaGVfYS02TThIMHFnalVhVHhjWkIzOE1mNFVNdkcwQ1BncS14eVotaDR1YjFIUkdhbWpPVm1aQXFRdnVBT2JfdXVfaUdWOXJPWjYtTENJQmpVRklNUFlTekk4emJqcTFQNFBrdmVacUdvbE9zME1sVUNxbndqQ1NSUmFLaTNLZ1FsSDY3OE1wWlFPaWxoaTBZa3VfdkZkWkVHOXZlX2RMRUZjdVZYZll2WlYzdjMzaktPemROVmwxTFc1RWR0WTVxeWQ5dXRCSEdxeTZCcG9FNmlfaDFzMVJUVjR1MkswZlc2REZiWkpYRU5mblU1aV8wU0pYQUdpdW1hSXZMQWtTWUE1UVlTamxZRlN3?oc=5"
   }
  ],
  "ok": true,
@@ -147,7 +147,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "車流",
-   "text": "近 36 小時有 3 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
    "level": "warn"
   },
   {
