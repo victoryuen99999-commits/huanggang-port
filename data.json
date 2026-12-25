@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T00:24:55+08:00",
+ "generated_at": "2026-12-26T00:32:06+08:00",
  "date": "2026-12-26",
  "weekday": "星期六",
- "clock": "00:24",
+ "clock": "00:32",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,7 +44,7 @@
  "weather": {
   "temp": 10,
   "humidity": 65,
-  "wind": 18.7,
+  "wind": 18.5,
   "code": 3,
   "desc": "多雲",
   "tmax": 14,
@@ -114,11 +114,11 @@
    "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPc05oclo5ZncwdEFyeC0wVlphdHFXQmxxM2FqcjFmSE1GNWhDdngyVnN5cEFoTndaT056dWY0X0FXSzAyNFdld2VId2o1dWNvQzFxa3JtWmdYZHZFaHdETTlNLVFsUU9GVUhYNHFtSTNBRlFWNTRiV29GaXhOM1FySGh4U3hwbG1kTUprVzFkMlFhTzlnZDhscjNUdjhXZmxKZ0FtTHBmcXliZWJFN25FMGVuT09ZcDNVb3E4djZpUjhlTEpxXzB2UXdBdjhzT1VNeDN5UFloQjRqd0x1Mlh3U0phdXB0NW9sRi1fQXF0YUpySkJBUWpDcUs0ZDJEWk1DTkVIcEttNEoxb1Rlb05GYWdVbnFpT3lRUmVIZTYzMzBERmNZWWg3b2tkYTV1clI3UFNRQUNQYXRZdGgtdS0yZTRpUkMyeThib3RRc3B0Nm5JLXdISkZyWXVNM05uMWlGaE83SVo0TEh0cDJoV1k1Yk83dWNQMUFlbEpoczJrTUc3TTZWUlVZWUdOUEFXeFZ2amtnWkU4MXdkZnlneHBGU29rZXlWekYzc25LM25Gdk51MjBjaUFKczAxYnRvUQ?oc=5"
   },
   {
-   "title": "截至晚上9時 出入境人次逾107 萬署理關長視察口岸",
+   "title": "聖誕日料為陸路口岸出境高峰 27號為回程尖峰",
    "source": "巴士的報",
-   "date": "12-24 15:29",
-   "iso": "2026-12-24T15:29:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOamYyQklNX0pyMXRqc2kxQ0oyck42ZUtBdUZrcWY2ZXZCRTFUZEFBbnlEbjZBczlUZ1JiQXY0M0tCNjhHOFlBTldiSkRpTE9QUl9CU0l0UlpNTVQtdGpPRVJLQXNOcV92aWtSTkpOTW81d3M5Zm40bFFCMDY1ZXlrUGxQaXk1MHRNTy1oTWg2clNoYlFCYTE1ZGt0cmhGeHRhVDZ6c2ZvQl9ldG0zM0pGYzFhcGZXUTNMQlpWQTJ3OW52M3hab1VVMmV2SDJDUmd3Z0haWFN1UEExN0xoV3E4cGczbTVZRkhrV0ZfZTFlcThOYVRoYU44V0hRVTBWY3k1Y1puWUxadXN2NjZsTHk4dGF1anBORzl6YW9LWVIxSEdmSmMxT0RKOU1YVmhsMXg1RFM1SlhuNlBTYnNMckdfdlViU2hzZnBxekxxTk11b21fMkw1UHNXWTRKUUFudw?oc=5"
+   "date": "12-24 14:43",
+   "iso": "2026-12-24T14:43:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdlNKU2RZVmhESmFZRUpPeXcyR1BRWEVaSXJNXzM5TzNoQkI2VXVfWmppWThNYXNXS3hSNkgzYk9sTjlaaGVfYS02TThIMHFnalVhVHhjWkIzOE1mNFVNdkcwQ1BncS14eVotaDR1YjFIUkdhbWpPVm1aQXFRdnVBT2JfdXVfaUdWOXJPWjYtTENJQmpVRklNUFlTekk4emJqcTFQNFBrdmVacUdvbE9zME1sVUNxbndqQ1NSUmFLaTNLZ1FsSDY3OE1wWlFPaWxoaTBZa3VfdkZkWkVHOXZlX2RMRUZjdVZYZll2WlYzdjMzaktPemROVmwxTFc1RWR0WTVxeWQ5dXRCSEdxeTZCcG9FNmlfaDFzMVJUVjR1MkswZlc2REZiWkpYRU5mblU1aV8wU0pYQUdpdW1hSXZMQWtTWUE1UVlTamxZRlN3?oc=5"
   }
  ],
  "ok": true,
@@ -146,7 +146,7 @@
   },
   {
    "tag": "車流",
-   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "text": "近 36 小時有 3 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
    "level": "warn"
   },
   {
