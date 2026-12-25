@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-25T09:54:21+08:00",
+ "generated_at": "2026-12-25T10:00:51+08:00",
  "date": "2026-12-25",
  "weekday": "星期五",
- "clock": "09:54",
+ "clock": "10:00",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -35,7 +35,7 @@ window.HGP_DATA = {
   },
   "SBC": {
    "arr": 0,
-   "dep": 0
+   "dep": 1
   },
   "STK": {
    "arr": 99,
@@ -45,15 +45,28 @@ window.HGP_DATA = {
  "weather": {
   "temp": 14,
   "humidity": 79,
-  "wind": 16.1,
+  "wind": 16.8,
   "code": 3,
   "desc": "多雲",
   "tmax": 19,
   "tmin": 12,
   "pop": 47
  },
- "warnings": [],
+ "warnings": [
+  {
+   "title": "強烈季候風信號",
+   "desc": "強烈季候風信號在10時00分發出( 2026年12月25日 )。",
+   "updated": "Fri, 25 Dec 2026 10:00:00 +0800"
+  }
+ ],
  "news": [
+  {
+   "title": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰 候檢逾40分鐘",
+   "source": "香港01",
+   "date": "12-25 01:35",
+   "iso": "2026-12-25T01:35:14+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQM2xhQnhRMm9YdDk0WlpkLW1kM2ZTYlh3aDJlaTlFdUg1NjZ5R0lWYXVCczBoUlZtSmJVc2NQaXdJbW1ocl9mQ3ZTMXNIQ0s4WWFReGo5VnFYWGdTM040eEtNdkhjZ3RlaEVTbVZxZW1oMk9WUkJFa2J3NWFuRmFySW45TFBRUUpIcEh0SmM2SU9TSk1Bd1lQRkp6RWljb0NnM3FxYzdoTE1kS05OX3ROeVpZeVBnWGdfUnJ5Wmp4bFRtcWJRbmxLTnRSSnVFNERfTzNHYzNZdm13R2lLUmF5NW1RNjVqa2pueTBJbjZlZXdHZVhMVEp4NVUxT0c5d3hTaWhSVE9iUWkwaFkwWF96U0VnSjExVlZCdlQ2Nlg3eHRBWGlQd3RTUEI1eGdIaFE2T3VPN1JEcDZEOEtNdE5aSU5SSEJ3VU9QMVdPS3RWTFg1TWJyUktsM2tHTDljNFk5Mmx6OUt3QVU4M3ctNzZlOHdpSE9TcUFBaHE2Qk1ZTzVPUkMwZ3hPbVpMVzM4SVZaZXhUcmdJZEQtS2dhNHZ6VjJtUHJnUE5a?oc=5"
+  },
   {
    "title": "截至晚上9時 出入境人次逾107 萬署理關長視察口岸",
    "source": "巴士的報",
@@ -101,9 +114,9 @@ window.HGP_DATA = {
  "vehicle_events": [],
  "tips": [
   {
-   "tag": "天氣",
-   "text": "天文台現時無天氣警告生效。",
-   "level": "ok"
+   "tag": "警告",
+   "text": "天文台現正生效：強烈季候風信號。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "level": "warn"
   },
   {
    "tag": "週五",
@@ -112,8 +125,13 @@ window.HGP_DATA = {
   },
   {
    "tag": "通告",
-   "text": "口岸相關新聞 6 條，見「口岸新聞」。",
+   "text": "口岸相關新聞 7 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
