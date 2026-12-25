@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-25T06:29:31+08:00",
+ "generated_at": "2026-12-25T09:54:21+08:00",
  "date": "2026-12-25",
  "weekday": "星期五",
- "clock": "06:29",
+ "clock": "09:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 15,
-  "humidity": 82,
-  "wind": 12.4,
-  "code": 51,
-  "desc": "毛毛雨",
+  "temp": 14,
+  "humidity": 79,
+  "wind": 16.1,
+  "code": 3,
+  "desc": "多雲",
   "tmax": 19,
-  "tmin": 11,
-  "pop": 79
+  "tmin": 12,
+  "pop": 47
  },
  "warnings": [],
  "news": [
@@ -73,7 +73,7 @@ window.HGP_DATA = {
    "source": "堅料網",
    "date": "12-24 02:44",
    "iso": "2026-12-24T02:44:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxQQ1B5dFYzNVBqTzlYdVl3bWNMa3JPYjNfMm42NXN2Q3c2WDNKVjZZLUI1b0FqMFVVM3FRWFlhWU8xZHVhQm9kQjJtYnJwME8wOU8tWWNhd2EtUjdfLW10U3IwTUVPMjJ1YXhQUFEwOFBfWVZJX21UVXhUd1B2all0U0xXdms5R2JYcWF1Y3dqN1dDSkYzTXhSS0xCcWN5cHVFdW1DbGIzUmg1QzFCVVpHT1NtNXR2NlZ0M2wyZU1CR2pmUkNKME9IeF9oTXhlbTMtS2FiR2k5Yl9wNE1jTUFGdE9RU2hsVHYycnlUbVFWZDVGVVhjV29nMUdyUTJRSFFNYzZMcGZaSGR1ZTZzdDk2R08xUHdfMjEwSDNndV9MTmVjQmFrOWNlWkJNV0F5MHJPMHkwOHhDM2tZYVJ4TWl0SjREUFNWUkFWVEJxRUoySkpVSXU1akxyc2pyQUFNNlJmS0ktMjVIYkFlM2Z2UXZRb1pNcjUxemlUNUJfTzNKeWRvZWR4Yl9KUjBVNnIydk0zWDY0aUd6djhhOEQxUXdIU2ItR1EyUGNoVG93TVdrdnNhaU5GOUU2NkYtTzJwc0ludXdma3BjUTh5elRQcUJDZ3Y0WW9JQjhRX3BNTGVYa3BXazg2LXd5aTFmdGJKczdYODBGcFRCMWZ3UHNtUUpFYnBuVGtBbmppbTNhaFBDRnJLVkRmN2VWU1QyTWFDVHJHdnJPeXltN2ZxQkktMURPVXVsdHVBZnhHdjJzZzFaaDVwNHkzcmJuLUd3?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMioAVBVV95cUxOcktiZlFIOHktMEw2VnJMV0F0SklvMEhzdTFjMUZWU3JaajEtdjY5aG1sX3BnODFSNWFfYmt6VkVUZEdaSTlWNUFoRmhiR05IN1pPc2t3bkkwbGxQM1VBZXdRNUxuZkE2SjluRFR3NXExQzN1RWZyd05ReldxVVlSX0FMQlAxdEp3Z3F1VFdfdlQxckM0S2oySXlCZzg4Z21rSG5LMFpzTUtROE81RmloRUVqdzktVU5OUFZ3VlRrZnp5SWY2Nzd5MHB5enZNdjlaQk53OXZGa3dKbUp2anhOaUREeWJPV05UeUh3LUswM2xLM19FMXBhTXM3Qy1WSzlGN3VhNWRvejBBbC0ycGx4YzhjVjVLUDVveF81MkNSNDlXZEZNTndQdF9LbzBJUjQyWkRaa3JBV1ZITXI2UHlmQTFiN0ZpenM0U05QUGdiNDJkVnlTM19kM1N4Qml5aDludWtSOE0wemwwcHk1V0RtWDB5SFNuZkdWVWZ3WEE1SWNWbVZqME5CaGZKUVFELW5JRU4zcXh5UElhU01hVVRxRW90RUNXZzBQYV94TVRwRmU2TTdPeE5mS2tFSGZsWWhvdTRFQ09yRmlvWXpYelR6QW5SaGZoWjg3Ny16d3hzUnhHSi1EZjBPUjFXY01sZGJlRTd3Zmp0ZU1JYllpU3RJYlFfSzdGVHRNSzl4LXFXV1dCVmhnZlNuSFQ3eHRITEFYSUM1X01CQ1JxUDdlRnExZUZxREVCS2xPemlHM0RBVzJRWW1oaG82WkRrc2lwdXM4S3VqMXN1NU8xYy1MWGF1cjJCeTYtWkw0STY5blVBMlRkbFV0ZHJOb09pNGJJVUh0YzVBc2J0N1hIRmVNQ0pTY3ZpT3dBNi1RcUV0NkFuZ1Y?oc=5"
   },
   {
    "title": "皇崗搭城巴失iPhone 存已故外公外婆照片 內地女願付千元酬謝金",
@@ -108,11 +108,6 @@ window.HGP_DATA = {
   {
    "tag": "週五",
    "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
-   "level": "warn"
-  },
-  {
-   "tag": "有雨",
-   "text": "預測降雨機率 79%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
