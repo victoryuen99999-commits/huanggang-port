@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T10:07:02+08:00",
+ "generated_at": "2026-12-25T10:13:13+08:00",
  "date": "2026-12-25",
  "weekday": "星期五",
- "clock": "10:07",
+ "clock": "10:13",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -60,11 +60,11 @@
  ],
  "news": [
   {
-   "title": "聖誕各口岸消息最新｜港珠澳大橋車入珠海極度高峰 候檢逾40分鐘",
+   "title": "聖誕各口岸最新｜深圳灣口岸北上人湧 港珠澳車入珠海候逾40分鐘",
    "source": "香港01",
-   "date": "12-25 01:35",
-   "iso": "2026-12-25T01:35:14+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQM2xhQnhRMm9YdDk0WlpkLW1kM2ZTYlh3aDJlaTlFdUg1NjZ5R0lWYXVCczBoUlZtSmJVc2NQaXdJbW1ocl9mQ3ZTMXNIQ0s4WWFReGo5VnFYWGdTM040eEtNdkhjZ3RlaEVTbVZxZW1oMk9WUkJFa2J3NWFuRmFySW45TFBRUUpIcEh0SmM2SU9TSk1Bd1lQRkp6RWljb0NnM3FxYzdoTE1kS05OX3ROeVpZeVBnWGdfUnJ5Wmp4bFRtcWJRbmxLTnRSSnVFNERfTzNHYzNZdm13R2lLUmF5NW1RNjVqa2pueTBJbjZlZXdHZVhMVEp4NVUxT0c5d3hTaWhSVE9iUWkwaFkwWF96U0VnSjExVlZCdlQ2Nlg3eHRBWGlQd3RTUEI1eGdIaFE2T3VPN1JEcDZEOEtNdE5aSU5SSEJ3VU9QMVdPS3RWTFg1TWJyUktsM2tHTDljNFk5Mmx6OUt3QVU4M3ctNzZlOHdpSE9TcUFBaHE2Qk1ZTzVPUkMwZ3hPbVpMVzM4SVZaZXhUcmdJZEQtS2dhNHZ6VjJtUHJnUE5a?oc=5"
+   "date": "12-25 02:06",
+   "iso": "2026-12-25T02:06:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxObTBHSG9nbTRJUTQ5b2lUUXhVVUNjZ3hvbmlZZGowQ2Z6MUF5SE1yaFFLTl9sWnZfTy1EVXRnS3Bsc0tUOU5YSTljNXZWbXhMRTlwVXJCWkkyZzljZUNwY2lQTFdoTVI3Vlc4NnBKc25RM0NERFFIVlBIbmNqdU9vOEFUTlI0QnFVLUtRSVVxYVZsZ3JFQVAtbFVtanpJX2hfNVlFS1hZS3MwRXo2RmxGOGtMMWg1ZGs0SjJwT204SDhQc196c0psQUZsV21SbUdVQWs3Y2xnNFc4eGtyb3pkOEluWFJnWmw4SGttMlRVZGQ1alF6N1BTbW5mUnotQ3N5RFJyNklYS2pKVmI0MThzaWFzelgxSHhLT3A4Rm9LeVgwdVdNUlBXRV9UVWFZRktnY2xkNDR0LXpzUktDUGR0TTRjcEhJUEIwa2pOLXVnRkVWb01uU1dMc3NoRWdBX3RTSzdFdGtndVNFWlJvZmFhVVpqLTFWcVlqbDhJT1g1YmI2X0U4ZE9CYi1NLTctOVhPa0duNl8zbXNVRXNsb0R1M0NjcnQ5ellu?oc=5"
   },
   {
    "title": "截至晚上9時 出入境人次逾107 萬署理關長視察口岸",
@@ -126,11 +126,6 @@
    "tag": "通告",
    "text": "口岸相關新聞 7 條，見「口岸新聞」。",
    "level": "info"
-  },
-  {
-   "tag": "車流",
-   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
-   "level": "warn"
   },
   {
    "tag": "禁區",
