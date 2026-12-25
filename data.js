@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-25T17:40:23+08:00",
- "date": "2026-12-25",
- "weekday": "星期五",
- "clock": "17:40",
+ "generated_at": "2026-12-26T00:24:55+08:00",
+ "date": "2026-12-26",
+ "weekday": "星期六",
+ "clock": "00:24",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,25 +43,20 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 14,
-  "humidity": 70,
-  "wind": 16.2,
+  "temp": 10,
+  "humidity": 65,
+  "wind": 18.7,
   "code": 3,
   "desc": "多雲",
-  "tmax": 19,
-  "tmin": 11,
-  "pop": 75
+  "tmax": 14,
+  "tmin": 7,
+  "pop": 7
  },
  "warnings": [
   {
    "title": "寒冷天氣警告",
    "desc": "寒冷天氣警告在16時20分發出( 2026年12月25日 )。",
    "updated": "Fri, 25 Dec 2026 16:20:00 +0800"
-  },
-  {
-   "title": "黃色火災危險警告",
-   "desc": "黃色火災危險警告在11時45分發出( 2026年12月25日 )。",
-   "updated": "Fri, 25 Dec 2026 11:45:00 +0800"
   },
   {
    "title": "強烈季候風信號",
@@ -71,11 +66,11 @@ window.HGP_DATA = {
  ],
  "news": [
   {
-   "title": "聖誕假期深圳灣口岸人流增 網民稱過關等候逾一小時",
-   "source": "堅料網",
-   "date": "12-25 08:34",
-   "iso": "2026-12-25T08:34:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxNMkw2dmF0STVJQmpKakNfck9Lem5Xd0ZTc01Za19nRERzZGRxWHNvUHYzU3R6TW50cldQVVRkQ3U2MExNbUlUOUhPaTZ4RUtOQmk3WVZOTWtzMHlHOWY1eGVpT1dTanJscktJWFcwVmdVWHkwM3h6TDdEOXhWQTRGV2RyV3k3bnlRUW5kdUp4ZTZSTno0OS1JTlBBZ3Z6LXlKR1I5MjVtREF3WmpoVmdnVXI5TUdjLTBldzYyQ3dzcFJ4TFVGTURHcjFwMjNTWFllb0htZGtxb1dwUU5GSHRabm5QbkFyT042Tlh5ZFJ3Y1dTb0JFODNCdURoVGdXcDVRV2tYN1BJSHE2R2ZuaHByZDJnT0o4d0xNazVNZGJISnJrcTdyWHJNeU1tYkFpdjF6d2QxMnVJOWVLbXNVSDl1MWFhOU45UGw3OTB4QVB3Z2wxdV9JQ2swb1BxNXV1Vkx2WHNBREppa2V2cXFadFZ0cnh6dUtpcERzekRwVHozWnowQWlWRm03UTJyMEVheFpydjI2ejFQWWtDRlFXQXVUVlNudXNpUXpxeWJUc0hnWVZfRVZyV3hMWHZadENMMldLWTJkZWRZbm9FbGVNekhiM3FaU0NyTmVF?oc=5"
+   "title": "聖誕長周末首日 截至晚上9時錄逾114 萬人次出入境",
+   "source": "巴士的報",
+   "date": "12-25 14:31",
+   "iso": "2026-12-25T14:31:53+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPM2RJWVV0d1ZsNkJULXhrd2NmcFp5QWJ5WW51MXh1UGpBdnpWaDY5ODlBQUdXZmZIcVdGcnJQV0s5X25sa0hTQnVXcFpXTzZFVFptWnZNSXA0UVVweTEyM3hnbkJyd1hFMG9ZMnRxYks3Z2FCU19vZjh4TG9uQVpja21oV1NoNHBFNVlQVkZGTVg1VW92aUEtSlNvMXl3Y0tzMUItOUhBWkhOZHZDWWJMUzRIQTI5d09lYy1PaHFnN3E2eXh1ZWI0am1aZGJIekRHMW0tNjFyTEt0M3hWTTl1UU5vZjcycFU5QmhpdHBFQ0FwMGR2eEtpT0xNLWZXcVhoUXR5V0pNUXQ4eU5rM1ZYek9zMkFrU3BTbHBlLWFOcENsWDBER1VZWWdsSVRsYl83WmxVN2x5NFI4dkNjUU5zMTRJQ0xocHJ4TDRMbFZPWmZrUEVCbjBUTnRfcmU?oc=5"
   },
   {
    "title": "聖誕節 | 連假新皇崗口岸現北上潮 大家族包團遊潮汕、內地客寧住深圳即日來回",
@@ -132,28 +127,18 @@ window.HGP_DATA = {
  "tips": [
   {
    "tag": "警告",
-   "text": "天文台現正生效：寒冷天氣警告、黃色火災危險警告、強烈季候風信號。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "text": "天文台現正生效：寒冷天氣警告、強烈季候風信號。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
    "level": "warn"
   },
   {
-   "tag": "防火",
-   "text": "火災危險警告生效：吸煙、明火、戶外焊接及燃燒作業須停止或按程序審批；留意雜草及垃圾堆積起火風險。",
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
    "level": "warn"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
+   "tag": "週六",
+   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
    "level": "info"
-  },
-  {
-   "tag": "週五",
-   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
-   "level": "warn"
-  },
-  {
-   "tag": "有雨",
-   "text": "預測降雨機率 75%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
-   "level": "warn"
   },
   {
    "tag": "通告",
@@ -162,7 +147,7 @@ window.HGP_DATA = {
   },
   {
    "tag": "車流",
-   "text": "近 36 小時有 3 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
    "level": "warn"
   },
   {
