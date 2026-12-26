@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-26T10:30:19+08:00",
+ "generated_at": "2026-12-26T15:50:32+08:00",
  "date": "2026-12-26",
  "weekday": "星期六",
- "clock": "10:30",
+ "clock": "15:50",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,9 +43,9 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 10,
-  "humidity": 49,
-  "wind": 19.1,
+  "temp": 13,
+  "humidity": 36,
+  "wind": 15.0,
   "code": 3,
   "desc": "多雲",
   "tmax": 14,
@@ -85,18 +85,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oeVhEODEzUVMzeERxSGIxUHV3cExuY0NBQ0JLS19tT1BtR1l1LXFzZEdtMXItWDRLV2ROZU1wRS1oa1FXd3NYaXZDYnh4UHhGLTFtMWVrSmVIR1ZvRHFFN3VyZ09tUENxT1JiNTV3bURqTm5MYTNR?oc=5"
   },
   {
-   "title": "「老友」請假豪購「新客」晝遊夜返- 香港",
+   "title": "家庭客北上新皇崗口岸成首選- 內地",
    "source": "香港文匯報",
-   "date": "12-25 22:30",
-   "iso": "2026-12-25T22:30:12+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jT21vM2FweVhsTUw0STR4LWk4YkdzY2dYRVJ1S2llNkhieHNYdWh3UmJfLU1rYVVXVTVESUpzN29PM1hUS01xbEE4MkJiTnhpWGV0c21tMk1DVUFRc1MyQzBlbUxUcHZoT3pZLW1td0xPU1dzd2RB?oc=5"
-  },
-  {
-   "title": "【特稿】皇崗的士「客疏車多」 初訪客「尋鐵受挫」",
-   "source": "香港文匯報",
-   "date": "12-25 22:29",
-   "iso": "2026-12-25T22:29:56+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tYndpZGxlTUxhdHFWaGZseG9vOTc3QXpCa0JPUXVrLWhJM2VNdjZseWJsa1YzdWp6aHF6eFlWajdHejZBbkxUUnFLQnE2YUdJRmRhcExMaWdmcllab19BTUZYNTE3RnZ6eXBmVEh4c0JiZjlIUG1V?oc=5"
+   "date": "12-25 22:28",
+   "iso": "2026-12-25T22:28:47+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpNGR0eFZxZWZNSHQ2aXBmRS1CSEo0ck9LQzJfODVpelAyeGNMUnNpU3BLa2U5U3lNeUhUT004T1pOTmhCMlRxZFFGZ1hLOHBhZXlkM0R3eXp0cGpYclIyb1c2dVFvbzRsTFRkTGJWMUtVNERlOWd3?oc=5"
   },
   {
    "title": "北上港人逼爆深圳灣 新皇崗運作暢順「過關輕鬆」",
@@ -106,11 +99,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOcU0xMmI1NkJpS1NsWG81WDF3UUM4a09zMnI4SlAwcDc4MmNqckFuOGZOMEQ5UlBuRURWMEJJc1ZpclBzZGVxU0hhTmRRYWoyd0VBQnhIVnNmTUFXU0Ytdi1JSjhRRVRCS1QyYnRKNTczVDcwWXRmbTUySlMwNWJKdjlIcEVsb3RybXFIVC1jcFVISFhIdm1WdkZoVEdrZzdVNHdQd0R6ZUpwcDhzUnhnNUNNT1VPLXpISGh1andESkN5bTlSeXluaHg4ZmFkaTJhS3FsRjk1MDFqRGF2aHdPUFFfOE1rTlpRMXRoVkliNjR4blVja3pQV3p5VWtXNDk0eU01TWJtOE1KMkpQTkZYc2hvWDV3SXhOaVp5YTBoYzJvYzFoeDUxM09wZmxhOEc2RXltdHpRc0pVM01VV2o3aVctWHh5cUk2bXpYSWNYZTdRWDNvVWE0OVYwTFNkdTdDTWNwZE1BNA?oc=5"
   },
   {
+   "title": "截至下午4時 逾60萬人次出境",
+   "source": "香港電台新聞網",
+   "date": "12-25 11:46",
+   "iso": "2026-12-25T11:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnbEduOVUyQkQ3UVpHQ25VOEY2LXlWc2pxaFRTLUdhSWNWaXRvcjIyMG5sc2lST2JzcDkzeGcwdHJFRGlQWTgyNGhDYlBva1hManZheGpCcTF1NU44OFpDUHRycWwwZVpLWllLZ3duaw?oc=5"
+  },
+  {
    "title": "聖誕節 | 連假新皇崗口岸現北上潮 大家族包團遊潮汕、內地客寧住深圳即日來回",
-   "source": "星島頭條",
-   "date": "12-25 06:58",
-   "iso": "2026-12-25T06:58:18+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNOVRtS29WWnJMOUZ4T3B1MkpaSGVsUGo4UGtEM0dvX2paOVpuQVo3QXVZaUo1TFFpdktyWUFSOWFEeWswdi1vMmwtV0EyZnQ4ODRMcGJpSE5KbDZlNWdlN0FsOVAwZ2Nnd2dsNHc1akVzQzk3dUR5eDVZb25BbExsOVNCN1ktTTR3QkwxYXFYUG9JSjlISUlUVEk5MkZRejRlUzFCbGpKd0RNYzlVWi1oeFZldTlJWWJMcHBFN1JqaTNiaUI1LTFWVldLY1p1ai1vLXMwb3cxaUVkekhHSlpRUnVmUGFLSmtRRVJpeElpdEd6cWFGWjJtTkg5R05nakN4dHl0OXUwa0REVENPLXlyOEloZ2k2M3FiWTNqVU9XUk1wWDNvbVVacnlkUmlzaUdzdV9ZX3VucFNzZFlKaTRSLVRqYUxNYktzeFhGOGV3UFVGd1Z5YURfT2tDMi1ncTN4ZjdlN2Nka0JYVTlNR1paTnF6UTBadkg3aVIxWWRzNzVQcXNfSHJ6YXhFSGlDTVpfUlA4UnMyN21FWUl5UGJMd0MwaFhTNUljUENkcXhSd2NSd19pZDBHbEdkRllnTnpCQjNvQlJiZlJfd2E0SVF4WUd5WGRUOXUwTlh3ZDBWZHB6b2EyWTNYTVBUeC1rblp6?oc=5"
+   "source": "singtao.ca",
+   "date": "12-25 08:03",
+   "iso": "2026-12-25T08:03:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPX1FOcEZNcXVFS0FJZC1Fa0tYTHpMbFFadjFRMDdkWmJnalU2VS0xZEJpUm1JU3FCZUsyeVNHWDlsU3BnU2MtTE1CbGhfRlUxekR6SHFMQjdOcUl4S2x3ZzlablU1MmxINWJlUWRNS2pUdmJMclRLVkZkY0RWUkdBQ1U4TGZpRjV0d3dkVmhsQ2VETEZCSGZlb2s3N0J3bDhJaERDVVpZTUpqODk5a1k3NlFsTlREQjJkNU5MQW5jZnV2XzFDTF9KVUEyQTg1by1kQ3hwTkpoa1lVbXZWUEF1M2dUUURTdWp4RWg5QzBMU2I3a3FGbkF3enBiTXptZUJGS3dXVWowa1JmYXl4aklDYmUzRXZEVG44MU1zbFN4aXZLNE95anc2NWNUR0JUelQ4VnpsZmFCMmFqMUE1TDVGY3VMOTZENVJVZHdtekRONVA1T3paSVh5VXFBYTRfTUtoNDVHa1Y2YlRWNDlmRXNaS1pyZUlPQlZGdHpJVW5VbGhqYWNfSlVzNG1saC1vQlhRV2ptZFZhYTVuRkdkbks5bV8wenc3T3ZhUUdQenQ1T0JLSkpCZzVlR0lvWk92OW9acG5tYXQ1bjVtWVhnNmxhOEh1LWNaS2pwTEFqay1qNDIxbmRiVXBueFN6SnpWbXVSaENtQnJmRHNNZDJ00gGMAUFVX3lxTE9JVlVEV2QwdHI0ZUdVWHI2ZkRWZDZIUGxQSWxIZG5GdUNVeVF1Zllua2dEMVIyOGhMTHNSUGVXdVVOVHNjdnE2NmFYc2pBNTI2WVRKZlpkakpIQkRhTjQzeFVJTFBuZ1VMVXFHMlRvMkNXX2NqVWNld1ZPLW9Oc0JkSXlLVW0xZUJrUkR2?oc=5"
   },
   {
    "title": "新皇崗口岸首聖誕 深方口岸逾百人等網約車 港爸媽帶子探索自然",
