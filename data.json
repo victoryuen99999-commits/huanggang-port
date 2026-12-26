@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T23:40:39+08:00",
- "date": "2026-12-26",
- "weekday": "星期六",
- "clock": "23:40",
+ "generated_at": "2026-12-27T03:21:14+08:00",
+ "date": "2026-12-27",
+ "weekday": "星期日",
+ "clock": "03:21",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -25,16 +25,16 @@
    "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
    "arr": 99,
    "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -42,14 +42,14 @@
   }
  },
  "weather": {
-  "temp": 8,
-  "humidity": 43,
-  "wind": 16.6,
-  "code": 1,
-  "desc": "大致晴朗",
-  "tmax": 12,
-  "tmin": 7,
-  "pop": 21
+  "temp": 6,
+  "humidity": 41,
+  "wind": 16.7,
+  "code": 0,
+  "desc": "天晴",
+  "tmax": 14,
+  "tmin": 5,
+  "pop": 0
  },
  "warnings": [
   {
@@ -75,6 +75,13 @@
  ],
  "news": [
   {
+   "title": "周六截至上午10時 逾21.1 萬人次出入境",
+   "source": "巴士的報",
+   "date": "12-26 04:52",
+   "iso": "2026-12-26T04:52:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeEJOOVFMM0NWNV9CemJzblVHbndaLUNqQ0RqQ0NBdDJENTFHVl9Vd1NXM0FpMk9vRFFFRnRBWG5KZFpWLVZVb0tDMGd1QnZMQXFpYVY1cHRwNkZBYkhRSUdZYlhfc1VKd19nQjMwWGROSmNzM1RZNUxyRzZaRmVZWjNnQkV6Sk1Gbl9mdDU0dFQ4ZWQ5X0ZUZ0tnSGlpSGQ4aVhNeG14aTNtY25obVdPQ01VRE9TdmRGZ0NQcU1taWlWVGhfQ1RPMS1ZdTI5V2JySGNhUE5mOXdVdjlDODZSNEdpZGhwVlUxcjFHeHFRdzNRRmx5dUZzdnpUVG53YThRYm84YlhsdWs3NzBEZ29xT05zU1ZHMUk?oc=5"
+  },
+  {
    "title": "聖誕假首日62萬港人出境 深圳灣口岸實施人潮管制 西九高鐵站「逼爆」",
    "source": "大公文匯網",
    "date": "12-26 00:37",
@@ -89,11 +96,11 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oeVhEODEzUVMzeERxSGIxUHV3cExuY0NBQ0JLS19tT1BtR1l1LXFzZEdtMXItWDRLV2ROZU1wRS1oa1FXd3NYaXZDYnh4UHhGLTFtMWVrSmVIR1ZvRHFFN3VyZ09tUENxT1JiNTV3bURqTm5MYTNR?oc=5"
   },
   {
-   "title": "北上港人逼爆深圳灣 新皇崗運作暢順「過關輕鬆」",
-   "source": "星島頭條",
-   "date": "12-25 19:00",
-   "iso": "2026-12-25T19:00:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOcU0xMmI1NkJpS1NsWG81WDF3UUM4a09zMnI4SlAwcDc4MmNqckFuOGZOMEQ5UlBuRURWMEJJc1ZpclBzZGVxU0hhTmRRYWoyd0VBQnhIVnNmTUFXU0Ytdi1JSjhRRVRCS1QyYnRKNTczVDcwWXRmbTUySlMwNWJKdjlIcEVsb3RybXFIVC1jcFVISFhIdm1WdkZoVEdrZzdVNHdQd0R6ZUpwcDhzUnhnNUNNT1VPLXpISGh1andESkN5bTlSeXluaHg4ZmFkaTJhS3FsRjk1MDFqRGF2aHdPUFFfOE1rTlpRMXRoVkliNjR4blVja3pQV3p5VWtXNDk0eU01TWJtOE1KMkpQTkZYc2hvWDV3SXhOaVp5YTBoYzJvYzFoeDUxM09wZmxhOEc2RXltdHpRc0pVM01VV2o3aVctWHh5cUk2bXpYSWNYZTdRWDNvVWE0OVYwTFNkdTdDTWNwZE1BNA?oc=5"
+   "title": "截至下午4時 逾60萬人次出境",
+   "source": "香港電台新聞網",
+   "date": "12-25 11:46",
+   "iso": "2026-12-25T11:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnbEduOVUyQkQ3UVpHQ25VOEY2LXlWc2pxaFRTLUdhSWNWaXRvcjIyMG5sc2lST2JzcDkzeGcwdHJFRGlQWTgyNGhDYlBva1hManZheGpCcTF1NU44OFpDUHRycWwwZVpLWllLZ3duaw?oc=5"
   },
   {
    "title": "聖誕口岸消息最新｜深圳灣口岸續須等50分鐘 內地已實施人流管制",
@@ -122,13 +129,6 @@
    "date": "12-25 06:00",
    "iso": "2026-12-25T06:00:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFNZOWgxNjkwSkNmSThDV3Y3Z0M5VG55dFJSQkVLODdsSVRkODctZDc0V1BmN09VZ05Sc3VQdVRzNXU3d3d5Sjc4YWlkRzVWdk9MT1lQTHdWTnhFWXFMMVdtcC1PSFRxYW9zN0o3dDlnQW4tR0k3RWNKQk1sU3JPMG5DcmFMdm1GOVNEYklKcmJqZVFWNTc3amIxNHpnNmpIenVxY1hvRnBfbEk1NHY1ZTVjeERtLXIyM2I0cmZpT2ZZT2ZxRHZHT013Umw3enNyS1hLNDd2S1U5NjQ3Qml2WXVXSkszNXZzMHIwZXFIQW1iUnNqYzhkc2tJaktxcTBWQWN2SnA4QlRCWHoxekZQdjBSY2gxTHFhUzhud19vNVFUSF9lVjlETVU4ZURiOWdUaTRmbjAxVW5DY1ppbVpDM09NUzFZY1BPdW42X2hiZHNyZzVDV3ZsVHBKeTUzbVM4Z1dDdVg1YTJzVDd1OFhmUGVsb2owNS1JUXVQcXZlODVNN3BTam53MW4zYk5Pa1VKVk1lUnJocFNKSTIxWUZRQXQwWUEtZEEx?oc=5"
-  },
-  {
-   "title": "聖誕節北上｜深圳灣口岸早上逼爆 實測新皇崗口岸5分鐘暢通過關",
-   "source": "香港01",
-   "date": "12-25 03:16",
-   "iso": "2026-12-25T03:16:51+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPc05oclo5ZncwdEFyeC0wVlphdHFXQmxxM2FqcjFmSE1GNWhDdngyVnN5cEFoTndaT056dWY0X0FXSzAyNFdld2VId2o1dWNvQzFxa3JtWmdYZHZFaHdETTlNLVFsUU9GVUhYNHFtSTNBRlFWNTRiV29GaXhOM1FySGh4U3hwbG1kTUprVzFkMlFhTzlnZDhscjNUdjhXZmxKZ0FtTHBmcXliZWJFN25FMGVuT09ZcDNVb3E4djZpUjhlTEpxXzB2UXdBdjhzT1VNeDN5UFloQjRqd0x1Mlh3U0phdXB0NW9sRi1fQXF0YUpySkJBUWpDcUs0ZDJEWk1DTkVIcEttNEoxb1Rlb05GYWdVbnFpT3lRUmVIZTYzMzBERmNZWWg3b2tkYTV1clI3UFNRQUNQYXRZdGgtdS0yZTRpUkMyeThib3RRc3B0Nm5JLXdISkZyWXVNM05uMWlGaE83SVo0TEh0cDJoV1k1Yk83dWNQMUFlbEpoczJrTUc3TTZWUlVZWUdOUEFXeFZ2amtnWkU4MXdkZnlneHBGU29rZXlWekYzc25LM25Gdk51MjBjaUFKczAxYnRvUQ?oc=5"
   }
  ],
  "ok": true,
@@ -150,9 +150,9 @@
    "level": "warn"
   },
   {
-   "tag": "週六",
-   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
-   "level": "info"
+   "tag": "週日",
+   "text": "傍晚 5 時至 10 時返港高峰，入境大堂壓力最大。",
+   "level": "warn"
   },
   {
    "tag": "通告",
