@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-26T16:40:43+08:00",
+ "generated_at": "2026-12-26T22:48:50+08:00",
  "date": "2026-12-26",
  "weekday": "星期六",
- "clock": "16:40",
+ "clock": "22:48",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,24 +14,24 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
    "arr": 0,
    "dep": 0
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
    "arr": 0,
@@ -43,11 +43,11 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 12,
-  "humidity": 46,
-  "wind": 9.4,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 8,
+  "humidity": 42,
+  "wind": 16.2,
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 12,
   "tmin": 7,
   "pop": 21
@@ -90,13 +90,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oeVhEODEzUVMzeERxSGIxUHV3cExuY0NBQ0JLS19tT1BtR1l1LXFzZEdtMXItWDRLV2ROZU1wRS1oa1FXd3NYaXZDYnh4UHhGLTFtMWVrSmVIR1ZvRHFFN3VyZ09tUENxT1JiNTV3bURqTm5MYTNR?oc=5"
   },
   {
-   "title": "家庭客北上新皇崗口岸成首選- 內地",
-   "source": "香港文匯報",
-   "date": "12-25 22:28",
-   "iso": "2026-12-25T22:28:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpNGR0eFZxZWZNSHQ2aXBmRS1CSEo0ck9LQzJfODVpelAyeGNMUnNpU3BLa2U5U3lNeUhUT004T1pOTmhCMlRxZFFGZ1hLOHBhZXlkM0R3eXp0cGpYclIyb1c2dVFvbzRsTFRkTGJWMUtVNERlOWd3?oc=5"
-  },
-  {
    "title": "北上港人逼爆深圳灣 新皇崗運作暢順「過關輕鬆」",
    "source": "星島頭條",
    "date": "12-25 19:00",
@@ -104,11 +97,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOcU0xMmI1NkJpS1NsWG81WDF3UUM4a09zMnI4SlAwcDc4MmNqckFuOGZOMEQ5UlBuRURWMEJJc1ZpclBzZGVxU0hhTmRRYWoyd0VBQnhIVnNmTUFXU0Ytdi1JSjhRRVRCS1QyYnRKNTczVDcwWXRmbTUySlMwNWJKdjlIcEVsb3RybXFIVC1jcFVISFhIdm1WdkZoVEdrZzdVNHdQd0R6ZUpwcDhzUnhnNUNNT1VPLXpISGh1andESkN5bTlSeXluaHg4ZmFkaTJhS3FsRjk1MDFqRGF2aHdPUFFfOE1rTlpRMXRoVkliNjR4blVja3pQV3p5VWtXNDk0eU01TWJtOE1KMkpQTkZYc2hvWDV3SXhOaVp5YTBoYzJvYzFoeDUxM09wZmxhOEc2RXltdHpRc0pVM01VV2o3aVctWHh5cUk2bXpYSWNYZTdRWDNvVWE0OVYwTFNkdTdDTWNwZE1BNA?oc=5"
   },
   {
-   "title": "截至下午4時 逾60萬人次出境",
-   "source": "香港電台新聞網",
-   "date": "12-25 11:46",
-   "iso": "2026-12-25T11:46:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnbEduOVUyQkQ3UVpHQ25VOEY2LXlWc2pxaFRTLUdhSWNWaXRvcjIyMG5sc2lST2JzcDkzeGcwdHJFRGlQWTgyNGhDYlBva1hManZheGpCcTF1NU44OFpDUHRycWwwZVpLWllLZ3duaw?oc=5"
+   "title": "聖誕口岸消息最新｜深圳灣口岸續須等50分鐘 內地已實施人流管制",
+   "source": "香港01",
+   "date": "12-25 10:39",
+   "iso": "2026-12-25T10:39:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxObTBHSG9nbTRJUTQ5b2lUUXhVVUNjZ3hvbmlZZGowQ2Z6MUF5SE1yaFFLTl9sWnZfTy1EVXRnS3Bsc0tUOU5YSTljNXZWbXhMRTlwVXJCWkkyZzljZUNwY2lQTFdoTVI3Vlc4NnBKc25RM0NERFFIVlBIbmNqdU9vOEFUTlI0QnFVLUtRSVVxYVZsZ3JFQVAtbFVtanpJX2hfNVlFS1hZS3MwRXo2RmxGOGtMMWg1ZGs0SjJwT204SDhQc196c0psQUZsV21SbUdVQWs3Y2xnNFc4eGtyb3pkOEluWFJnWmw4SGttMlRVZGQ1alF6N1BTbW5mUnotQ3N5RFJyNklYS2pKVmI0MThzaWFzelgxSHhLT3A4Rm9LeVgwdVdNUlBXRV9UVWFZRktnY2xkNDR0LXpzUktDUGR0TTRjcEhJUEIwa2pOLXVnRkVWb01uU1dMc3NoRWdBX3RTSzdFdGtndVNFWlJvZmFhVVpqLTFWcVlqbDhJT1g1YmI2X0U4ZE9CYi1NLTctOVhPa0duNl8zbXNVRXNsb0R1M0NjcnQ5ellu?oc=5"
   },
   {
    "title": "聖誕節 | 連假新皇崗口岸現北上潮 大家族包團遊潮汕、內地客寧住深圳即日來回",
@@ -130,6 +123,13 @@ window.HGP_DATA = {
    "date": "12-25 06:00",
    "iso": "2026-12-25T06:00:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFNZOWgxNjkwSkNmSThDV3Y3Z0M5VG55dFJSQkVLODdsSVRkODctZDc0V1BmN09VZ05Sc3VQdVRzNXU3d3d5Sjc4YWlkRzVWdk9MT1lQTHdWTnhFWXFMMVdtcC1PSFRxYW9zN0o3dDlnQW4tR0k3RWNKQk1sU3JPMG5DcmFMdm1GOVNEYklKcmJqZVFWNTc3amIxNHpnNmpIenVxY1hvRnBfbEk1NHY1ZTVjeERtLXIyM2I0cmZpT2ZZT2ZxRHZHT013Umw3enNyS1hLNDd2S1U5NjQ3Qml2WXVXSkszNXZzMHIwZXFIQW1iUnNqYzhkc2tJaktxcTBWQWN2SnA4QlRCWHoxekZQdjBSY2gxTHFhUzhud19vNVFUSF9lVjlETVU4ZURiOWdUaTRmbjAxVW5DY1ppbVpDM09NUzFZY1BPdW42X2hiZHNyZzVDV3ZsVHBKeTUzbVM4Z1dDdVg1YTJzVDd1OFhmUGVsb2owNS1JUXVQcXZlODVNN3BTam53MW4zYk5Pa1VKVk1lUnJocFNKSTIxWUZRQXQwWUEtZEEx?oc=5"
+  },
+  {
+   "title": "聖誕節北上｜深圳灣口岸早上逼爆 實測新皇崗口岸5分鐘暢通過關",
+   "source": "香港01",
+   "date": "12-25 03:16",
+   "iso": "2026-12-25T03:16:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPc05oclo5ZncwdEFyeC0wVlphdHFXQmxxM2FqcjFmSE1GNWhDdngyVnN5cEFoTndaT056dWY0X0FXSzAyNFdld2VId2o1dWNvQzFxa3JtWmdYZHZFaHdETTlNLVFsUU9GVUhYNHFtSTNBRlFWNTRiV29GaXhOM1FySGh4U3hwbG1kTUprVzFkMlFhTzlnZDhscjNUdjhXZmxKZ0FtTHBmcXliZWJFN25FMGVuT09ZcDNVb3E4djZpUjhlTEpxXzB2UXdBdjhzT1VNeDN5UFloQjRqd0x1Mlh3U0phdXB0NW9sRi1fQXF0YUpySkJBUWpDcUs0ZDJEWk1DTkVIcEttNEoxb1Rlb05GYWdVbnFpT3lRUmVIZTYzMzBERmNZWWg3b2tkYTV1clI3UFNRQUNQYXRZdGgtdS0yZTRpUkMyeThib3RRc3B0Nm5JLXdISkZyWXVNM05uMWlGaE83SVo0TEh0cDJoV1k1Yk83dWNQMUFlbEpoczJrTUc3TTZWUlVZWUdOUEFXeFZ2amtnWkU4MXdkZnlneHBGU29rZXlWekYzc25LM25Gdk51MjBjaUFKczAxYnRvUQ?oc=5"
   }
  ],
  "ok": true,
