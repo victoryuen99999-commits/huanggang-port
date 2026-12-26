@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-27T04:06:44+08:00",
+ "generated_at": "2026-12-27T04:14:33+08:00",
  "date": "2026-12-27",
  "weekday": "星期日",
- "clock": "04:06",
+ "clock": "04:14",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -78,13 +78,6 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeEJOOVFMM0NWNV9CemJzblVHbndaLUNqQ0RqQ0NBdDJENTFHVl9Vd1NXM0FpMk9vRFFFRnRBWG5KZFpWLVZVb0tDMGd1QnZMQXFpYVY1cHRwNkZBYkhRSUdZYlhfc1VKd19nQjMwWGROSmNzM1RZNUxyRzZaRmVZWjNnQkV6Sk1Gbl9mdDU0dFQ4ZWQ5X0ZUZ0tnSGlpSGQ4aVhNeG14aTNtY25obVdPQ01VRE9TdmRGZ0NQcU1taWlWVGhfQ1RPMS1ZdTI5V2JySGNhUE5mOXdVdjlDODZSNEdpZGhwVlUxcjFHeHFRdzNRRmx5dUZzdnpUVG53YThRYm84YlhsdWs3NzBEZ29xT05zU1ZHMUk?oc=5"
   },
   {
-   "title": "聖誕假首日62萬港人出境 深圳灣口岸實施人潮管制 西九高鐵站「逼爆」",
-   "source": "大公文匯網",
-   "date": "12-26 00:37",
-   "iso": "2026-12-26T00:37:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XWENXSDlFZVlnMlZjeDhuRmhSNGIxblBzMnpZUEsyZkV0THF4bk9pbmdiOXB3dkNzQmVyWGc5WGZ2T2UxRktybGFLMkprci1aa3E1UkJ4UWkxM1NjOHVtU3p3bjYwdk0ydkExWnRwZDI?oc=5"
-  },
-  {
    "title": "港人買家佔比約3% 多揀口岸及地鐵沿線- 財經",
    "source": "香港文匯報",
    "date": "12-25 23:06",
@@ -125,6 +118,13 @@ window.HGP_DATA = {
    "date": "12-25 06:00",
    "iso": "2026-12-25T06:00:59+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFNZOWgxNjkwSkNmSThDV3Y3Z0M5VG55dFJSQkVLODdsSVRkODctZDc0V1BmN09VZ05Sc3VQdVRzNXU3d3d5Sjc4YWlkRzVWdk9MT1lQTHdWTnhFWXFMMVdtcC1PSFRxYW9zN0o3dDlnQW4tR0k3RWNKQk1sU3JPMG5DcmFMdm1GOVNEYklKcmJqZVFWNTc3amIxNHpnNmpIenVxY1hvRnBfbEk1NHY1ZTVjeERtLXIyM2I0cmZpT2ZZT2ZxRHZHT013Umw3enNyS1hLNDd2S1U5NjQ3Qml2WXVXSkszNXZzMHIwZXFIQW1iUnNqYzhkc2tJaktxcTBWQWN2SnA4QlRCWHoxekZQdjBSY2gxTHFhUzhud19vNVFUSF9lVjlETVU4ZURiOWdUaTRmbjAxVW5DY1ppbVpDM09NUzFZY1BPdW42X2hiZHNyZzVDV3ZsVHBKeTUzbVM4Z1dDdVg1YTJzVDd1OFhmUGVsb2owNS1JUXVQcXZlODVNN3BTam53MW4zYk5Pa1VKVk1lUnJocFNKSTIxWUZRQXQwWUEtZEEx?oc=5"
+  },
+  {
+   "title": "聖誕節陸路出境高峰期各口岸人流繁忙- 香港",
+   "source": "香港文匯報",
+   "date": "12-25 04:12",
+   "iso": "2026-12-25T04:12:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13OEdZWUJ1azBJQXY2bDc5Q2d3alVhSGFEcFlyNmVyTG9GRTRCUlVEejZYeU1ma3ZtOVRiZy1OWVBjckhzaG80Skxsbi0tcE1QV1lwdmc0Unp5Zl9TS0F0U0RCN2pzQXdLakxadFJUSW1DcDcwWUpJ?oc=5"
   }
  ],
  "ok": true,
