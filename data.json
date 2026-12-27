@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T11:16:39+08:00",
+ "generated_at": "2026-12-27T17:20:00+08:00",
  "date": "2026-12-27",
  "weekday": "星期日",
- "clock": "11:16",
+ "clock": "17:20",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,9 +42,9 @@
   }
  },
  "weather": {
-  "temp": 11,
-  "humidity": 36,
-  "wind": 12.9,
+  "temp": 12,
+  "humidity": 41,
+  "wind": 7.5,
   "code": 0,
   "desc": "天晴",
   "tmax": 14,
@@ -53,9 +53,9 @@
  },
  "warnings": [
   {
-   "title": "強烈季候風信號",
-   "desc": "強烈季候風信號在07時15分發出( 2026年12月27日 )。",
-   "updated": "Sun, 27 Dec 2026 07:15:00 +0800"
+   "title": "霜凍警告",
+   "desc": "霜凍警告在16時30分發出( 2026年12月27日 )。",
+   "updated": "Sun, 27 Dec 2026 16:30:00 +0800"
   },
   {
    "title": "紅色火災危險警告",
@@ -69,6 +69,41 @@
   }
  ],
  "news": [
+  {
+   "title": "聖誕假尾日｜至早上10時8.2萬人次入境 最多港人經新皇崗回港",
+   "source": "香港01",
+   "date": "12-27 07:48",
+   "iso": "2026-12-27T07:48:34+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPYjZZTnBnU043aFZhMnY2Z2NfZEdQM1J2cFRwVkJIbm5MYkd4YXR4bzdYUjZDVWFVcWx4NGRMTW45ZFlRVXNVTF9wVk5tbnJGSmFicDgwdW8zNnl5ZjFONkpMV3psQlR5d0ZkTVBmUkVSV3lqeV9Wb1dnTUc4T29hbHlIanNqX2pyUVNhR2kxWmJrbHd6YXRPb0tNOW03cXl1akJFNmlZZlpQTm5BdmdaWmxnNHdkS2tfWlc0b3h3WU9XQklqOWl1VUNSdE5zUXB3UHRTVF9sdGZQM1dIdkE0TUNQSjd2bV9RaTNWeVcxSm55eUVsek1vUTVUakwxblRHRkxjSTBGblA5UmIxNnc5eXBiMVktX25jUkpnU3JkN2RMNXoyYlN3T3R4MHE5QTRLNXZOcjhLRFdpNXZHbF9hMFFzOFlFelJvS1ByTTRTLU9leEt5UzJLM0t4NjlIZWNSUm43TlpaVWZXVG5kd0tuM2FQYThTNDVaZUJmOE1XUk5pSUZhQ1hLN3RxUzZnUXdLb1BnbUFuaUl0TmVIUGU0?oc=5"
+  },
+  {
+   "title": "聖誕假期出入境數據更新 周日迎返港高峰 機場皇崗港珠澳大橋最繁忙",
+   "source": "Singtaousa",
+   "date": "12-27 07:22",
+   "iso": "2026-12-27T07:22:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS29jbXptakcxTXdYVUo0ekZFVnluT0k5WWwta2hiTFFxWFhYM3l4aVlYWDA1eG9xSTFybHVrbnJLOXh4Wm13NjdOMnBqWGtrM3o1aENaS0VTSzdydjRfVXJoV1BpWkQxdDl1WGZLUzJFNlJtb3ZhQ29wV2ZocmtRSHZWSXJpVnZ1Y19mUDB3?oc=5"
+  },
+  {
+   "title": "聖誕返港高峰・持續更新｜18萬人次早上過關 港珠澳橋輪候40分鐘",
+   "source": "香港01",
+   "date": "12-27 06:46",
+   "iso": "2026-12-27T06:46:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQQmJNcTFHSE54SldwaVB4cFgtLXJHME1JUl9mT3BIdGp5SFlNUUx4VnM5bFRCcG14Zk8wZ1JsaHRPOTJSVkxYbmZ4N04wVU9RYkxEcklGaXdvT0FDZ01YYVhGWWtoV1hLR24yOFpyeXlLQllPa2F4eHlIUjY3WlJPdVFRVURqOS1DYnFvMGpUVmtmdjdYZkc1RlRneTNzd1pselF0VEVyUEYzX0d1dWE2V2VjX19RaURoQ0lqY1BDanlaMHVGNEJWbXIyb1RObUk4R2tieUtreFlOZThUeVNkSDI2NUNzWnZSM0l6QVRGcTlTOS1yQzBpTlhlNW95QTRJUUhZVmNreHdNaGtjbHdzMmxXaUxPYkREZnBKaExERlNVajdsT2lVem1OMS1Yc3BZV2ZrQjVHTVlNZ0tiYVF5MnhMMjdyUmNaS2ZxUE5lV3JVMEYwLURYYW1DWDZMdVFvWE5BUFpJMkJscU96VUdVMlRzcmtJa1cxYzlLM09oaEJ6YjdtTWlqR2gwd0dtMHZHZ3RyV2pjdWtIc3Y4YTNPSlNZSmVEb1NNVXA4?oc=5"
+  },
+  {
+   "title": "聖誕長假｜截至早上十時18萬人次過關 機場、皇崗、港珠澳最繁忙",
+   "source": "香港01",
+   "date": "12-27 05:38",
+   "iso": "2026-12-27T05:38:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNS2J0QjMxWUp2aVM4X2VKdFR0VWZjTDNkdDRtaVpmTUdPRnBqLUEtZmxOY1RlUFJqamgxTENxZzRIbW1XSkdzUkNoMFRoVUN5M3hmekUxZUtpcExVMzFaaTg2S3oyWEtsWU41YjVEVU5BRkJhQTBaWW1KMTRjSHZIakpKM1MtU09QdUxxcTVxX0NkSWFLZVc0WDAzUlR5cEwwSVRvcDE2cmdlX0ZEcFlsZU9JanV1OTFkd0VGalA1ZE8tZEh6M2dhNm13MC16QXQxbjB4RDlaQnp6Q1lRYjVTcjB5ZDM1b0hiYkJKdHJPdHE1ZzM2UjdVUV9ZMVdEazVFR1o4RGhyNFJERzV6VFBpdjJVaGxVZnY0Vi1uLXEtQzVTUUNOd0pqUFlVMU4xazRHNDAzMWNhaDNBTExsTGtGUzRFUGlrSUZsWC1oYlQ4RWFfVVA4b0ZGcUUwbkh1NjZiTXpBLS1tTGk5LTFNMDdiaGdwc2dTMVhsVUMtbWx3VjFZbFdMMUpDNEJEajB1YUd3WXd6N3F1SWN6NmtkaG1mUXlrd3IycjBseGc?oc=5"
+  },
+  {
+   "title": "聖誕12.27出入境人數‧持續更新｜周日迎返港高峰截至上午10時各口岸錄得逾18萬人次出入境機場、皇崗、港珠澳最繁忙",
+   "source": "星島頭條",
+   "date": "12-27 03:38",
+   "iso": "2026-12-27T03:38:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQT2RLLTcxNXlOVU5TNEdFWFRBdFB6S3pwaUswUXNKb0FjQlRHckptb1A1dUlZNHJLYmFvb0JGVy1scXhIUU1mOWpGMjZLU2FZUE4yUjZycl9iMTYyaC0wWnlDWFcwdDZuelFGa1RodnJsc01rTmJUUmluekFFaV96Q1k2RzQ4TXN6YU9JUEJTYzhvLTBvMnpTWFZEdWVETm5BcEpRcnJzUi1xTkNJNExRZVdleW1OUklnSEpzM3lMRU1QbTB0Z1FCLXdacE9xcjNKSm9vdnlMdFgtb3RDQlp4VS1ZNlZHTUt0WjRScDJTVTJjSnNGaE9UemVQYmt5dFlpUzBLSm84a1NXcjdxNEloVWx6a3g5eW5Odk8tTXNrcE9fVXJPYzJMalE0WVNpYWZzTUJORm9EdjM0M1RGUmpqTlYyOTg4eGtHV2hocXJrRkRUdFYyakJ3d3lJRl9DMjRxQ3lLUl93cUVtdFBwOXEtMUVmRmtqMHQ4STJuM2xFd3hTYU5DcnB6ODVBWEU5V0J0am9oQThNVTYtdmR5LUNETVRqQ1JucXR6ak9uT0U0aHp6Wk5fX2hvWkJvZEJ1SFZXMmtCNVRPbENGNG5lUE5CUmZzMGc5TkVubklYRExwVnFNUU9GQy1LMllQd3p0eC1xV3QyMWxFRXV1YzhibFNRbW5kY1NIb1ZfWDEycEtrWGV2bzZLM0tnV1N6bmZ1N1loZXFoLUxlQkMyMG1Tb3NkXzI5SkpyUC12OHh4T3RJSkNZVktRWGdaN19fS2pUXzVKVFZYSl9DTWtucXV4UGlYUzZVcFNxdm0yenIzRFlIQWo3OWNMX3E0MHhueHozcE9T?oc=5"
+  },
   {
    "title": "港人買家佔比約3% 多揀口岸及地鐵沿線- 財經",
    "source": "香港文匯報",
@@ -89,41 +124,6 @@
    "date": "12-25 08:03",
    "iso": "2026-12-25T08:03:45+00:00",
    "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxPX1FOcEZNcXVFS0FJZC1Fa0tYTHpMbFFadjFRMDdkWmJnalU2VS0xZEJpUm1JU3FCZUsyeVNHWDlsU3BnU2MtTE1CbGhfRlUxekR6SHFMQjdOcUl4S2x3ZzlablU1MmxINWJlUWRNS2pUdmJMclRLVkZkY0RWUkdBQ1U4TGZpRjV0d3dkVmhsQ2VETEZCSGZlb2s3N0J3bDhJaERDVVpZTUpqODk5a1k3NlFsTlREQjJkNU5MQW5jZnV2XzFDTF9KVUEyQTg1by1kQ3hwTkpoa1lVbXZWUEF1M2dUUURTdWp4RWg5QzBMU2I3a3FGbkF3enBiTXptZUJGS3dXVWowa1JmYXl4aklDYmUzRXZEVG44MU1zbFN4aXZLNE95anc2NWNUR0JUelQ4VnpsZmFCMmFqMUE1TDVGY3VMOTZENVJVZHdtekRONVA1T3paSVh5VXFBYTRfTUtoNDVHa1Y2YlRWNDlmRXNaS1pyZUlPQlZGdHpJVW5VbGhqYWNfSlVzNG1saC1vQlhRV2ptZFZhYTVuRkdkbks5bV8wenc3T3ZhUUdQenQ1T0JLSkpCZzVlR0lvWk92OW9acG5tYXQ1bjVtWVhnNmxhOEh1LWNaS2pwTEFqay1qNDIxbmRiVXBueFN6SnpWbXVSaENtQnJmRHNNZDJ00gGMAUFVX3lxTE9JVlVEV2QwdHI0ZUdVWHI2ZkRWZDZIUGxQSWxIZG5GdUNVeVF1Zllua2dEMVIyOGhMTHNSUGVXdVVOVHNjdnE2NmFYc2pBNTI2WVRKZlpkakpIQkRhTjQzeFVJTFBuZ1VMVXFHMlRvMkNXX2NqVWNld1ZPLW9Oc0JkSXlLVW0xZUJrUkR2?oc=5"
-  },
-  {
-   "title": "新皇崗口岸首聖誕 深方口岸逾百人等網約車 港爸媽帶子探索自然",
-   "source": "香港01",
-   "date": "12-25 06:16",
-   "iso": "2026-12-25T06:16:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOX3pxeUZQQXBrWFJCUm1TcllhNHZIalozNXhINFpQUWU1LWFEYVR2bkJoeTk5aHQxRVlYdkFUUjU3MTJLYVFUUFNhMU9jeEEwaHV6NldMc0RWSWQyNWYxOXhiYndFbzR5dFladERxaGZWZ3RoMWlIMm81ZktSSlBnRjliMVAwQVVDQ1FKTGFGVTlDVnp5TW9fbkIyNF93QzlYY09DdkpkeEF0V2h3cVlyWm1FaTNSNDR4eWVHamR5b0NMUGl3RVA3X3RyenBoZ21nZktwb2o5Qk9aNGYtUldTMF9DWVZ2WGF3OVU0YjhyRGQ5a1RFTEdlMFI1V2FnVTFpRTkzX20xbEZRYno1VFU4MkMtTjJoVTd4OUdQSXhjdGd4R29VWXVSdElXWEw1ZE1ULTViMkVZY1lUYVlIQld5bzVxdkNZWG5YNWw3RmZmQmpDQkQ3d2diVzZZSDdsT2YtMGMtVS1EWTF4bXJjdzlRZ1U1QVNFX2VCUHl1c0paeWd0Qy01SzFYNjhNOXh0b2JpLXJpLW5lTUFrTkFCRUt4MnNIenhQVzdYU0IxREVXc3RTUlZuVlJQenBWUmtuYkhBYktXdUR2dmU?oc=5"
-  },
-  {
-   "title": "新皇崗口岸免費好去處6大｜科技博物館/水圍/太空遊樂場/蘇州園林",
-   "source": "香港01",
-   "date": "12-25 06:00",
-   "iso": "2026-12-25T06:00:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFNZOWgxNjkwSkNmSThDV3Y3Z0M5VG55dFJSQkVLODdsSVRkODctZDc0V1BmN09VZ05Sc3VQdVRzNXU3d3d5Sjc4YWlkRzVWdk9MT1lQTHdWTnhFWXFMMVdtcC1PSFRxYW9zN0o3dDlnQW4tR0k3RWNKQk1sU3JPMG5DcmFMdm1GOVNEYklKcmJqZVFWNTc3amIxNHpnNmpIenVxY1hvRnBfbEk1NHY1ZTVjeERtLXIyM2I0cmZpT2ZZT2ZxRHZHT013Umw3enNyS1hLNDd2S1U5NjQ3Qml2WXVXSkszNXZzMHIwZXFIQW1iUnNqYzhkc2tJaktxcTBWQWN2SnA4QlRCWHoxekZQdjBSY2gxTHFhUzhud19vNVFUSF9lVjlETVU4ZURiOWdUaTRmbjAxVW5DY1ppbVpDM09NUzFZY1BPdW42X2hiZHNyZzVDV3ZsVHBKeTUzbVM4Z1dDdVg1YTJzVDd1OFhmUGVsb2owNS1JUXVQcXZlODVNN3BTam53MW4zYk5Pa1VKVk1lUnJocFNKSTIxWUZRQXQwWUEtZEEx?oc=5"
-  },
-  {
-   "title": "聖誕節陸路出境高峰期各口岸人流繁忙- 香港",
-   "source": "香港文匯報",
-   "date": "12-25 04:12",
-   "iso": "2026-12-25T04:12:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13OEdZWUJ1azBJQXY2bDc5Q2d3alVhSGFEcFlyNmVyTG9GRTRCUlVEejZYeU1ma3ZtOVRiZy1OWVBjckhzaG80Skxsbi0tcE1QV1lwdmc0Unp5Zl9TS0F0U0RCN2pzQXdLakxadFJUSW1DcDcwWUpJ?oc=5"
-  },
-  {
-   "title": "聖誕節北上｜深圳灣口岸早上逼爆 實測新皇崗口岸5分鐘暢通過關",
-   "source": "香港01",
-   "date": "12-25 03:16",
-   "iso": "2026-12-25T03:16:51+00:00",
-   "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPc05oclo5ZncwdEFyeC0wVlphdHFXQmxxM2FqcjFmSE1GNWhDdngyVnN5cEFoTndaT056dWY0X0FXSzAyNFdld2VId2o1dWNvQzFxa3JtWmdYZHZFaHdETTlNLVFsUU9GVUhYNHFtSTNBRlFWNTRiV29GaXhOM1FySGh4U3hwbG1kTUprVzFkMlFhTzlnZDhscjNUdjhXZmxKZ0FtTHBmcXliZWJFN25FMGVuT09ZcDNVb3E4djZpUjhlTEpxXzB2UXdBdjhzT1VNeDN5UFloQjRqd0x1Mlh3U0phdXB0NW9sRi1fQXF0YUpySkJBUWpDcUs0ZDJEWk1DTkVIcEttNEoxb1Rlb05GYWdVbnFpT3lRUmVIZTYzMzBERmNZWWg3b2tkYTV1clI3UFNRQUNQYXRZdGgtdS0yZTRpUkMyeThib3RRc3B0Nm5JLXdISkZyWXVNM05uMWlGaE83SVo0TEh0cDJoV1k1Yk83dWNQMUFlbEpoczJrTUc3TTZWUlVZWUdOUEFXeFZ2amtnWkU4MXdkZnlneHBGU29rZXlWekYzc25LM25Gdk51MjBjaUFKczAxYnRvUQ?oc=5"
-  },
-  {
-   "title": "聖誕日料為陸路口岸出境高峰 27號為回程尖峰",
-   "source": "巴士的報",
-   "date": "12-24 14:43",
-   "iso": "2026-12-24T14:43:55+00:00",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNdlNKU2RZVmhESmFZRUpPeXcyR1BRWEVaSXJNXzM5TzNoQkI2VXVfWmppWThNYXNXS3hSNkgzYk9sTjlaaGVfYS02TThIMHFnalVhVHhjWkIzOE1mNFVNdkcwQ1BncS14eVotaDR1YjFIUkdhbWpPVm1aQXFRdnVBT2JfdXVfaUdWOXJPWjYtTENJQmpVRklNUFlTekk4emJqcTFQNFBrdmVacUdvbE9zME1sVUNxbndqQ1NSUmFLaTNLZ1FsSDY3OE1wWlFPaWxoaTBZa3VfdkZkWkVHOXZlX2RMRUZjdVZYZll2WlYzdjMzaktPemROVmwxTFc1RWR0WTVxeWQ5dXRCSEdxeTZCcG9FNmlfaDFzMVJUVjR1MkswZlc2REZiWkpYRU5mblU1aV8wU0pYQUdpdW1hSXZMQWtTWUE1UVlTamxZRlN3?oc=5"
   }
  ],
  "ok": true,
@@ -131,13 +131,18 @@
  "tips": [
   {
    "tag": "警告",
-   "text": "天文台現正生效：強烈季候風信號、紅色火災危險警告、寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "text": "天文台現正生效：霜凍警告、紅色火災危險警告、寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
    "level": "warn"
   },
   {
    "tag": "防火",
    "text": "火災危險警告生效：吸煙、明火、戶外焊接及燃燒作業須停止或按程序審批；留意雜草及垃圾堆積起火風險。",
    "level": "warn"
+  },
+  {
+   "tag": "傍晚",
+   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
+   "level": "info"
   },
   {
    "tag": "週日",
@@ -148,6 +153,11 @@
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 3 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
