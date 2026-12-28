@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-29T03:29:02+08:00",
+ "generated_at": "2026-12-29T03:36:24+08:00",
  "date": "2026-12-29",
  "weekday": "星期二",
- "clock": "03:29",
+ "clock": "03:36",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,7 +45,7 @@ window.HGP_DATA = {
  "weather": {
   "temp": 11,
   "humidity": 64,
-  "wind": 6.5,
+  "wind": 6.4,
   "code": 3,
   "desc": "多雲",
   "tmax": 21,
