@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-28T17:04:50+08:00",
+ "generated_at": "2026-12-28T17:11:03+08:00",
  "date": "2026-12-28",
  "weekday": "星期一",
- "clock": "17:04",
+ "clock": "17:11",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -61,6 +61,13 @@ window.HGP_DATA = {
  ],
  "news": [
   {
+   "title": "除夕看煙花攻略 一文看清各口岸安排 羅湖延至元旦凌晨3時",
+   "source": "堅料網",
+   "date": "12-28 09:01",
+   "iso": "2026-12-28T09:01:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPd3pjZExGUGdOLTdSdGt6dFotV2VZUGV0OXdpMkVpZnV0QmgtNVM0UVFKWUttU0dDX2VVUnBXM3Vvekx0S21pbmRCejhtQTlMNUJUWDh5d0JVNllkS0dQQVpScTAtS0V1bF9EN1R4R1ZTV2FheTNfcEdEQTZNVzJFTEVoUkJ5STRRSWhSMEVEMjgwQ2g5SVllWU14S2RWbEtpYjFUNFFwSzE4QmlCQ3FxeUdWMFBLUXNQc3g0dWc1OHFFeUt4NWxGYjk2MjdIR0pSSG55ZW50SjJYa2dCRjRuWlg5WXoxWk9LRjRxZ0F1WE9hTmtaNkFKTW1hZzdqWTJfLU0wZ1MzNWVQd3o0TEZVTzZfS0lxNW5PUllCQ1ROVmJaSDE2V0M3NGhsVk9XVmc1Rm9aeU5Jb1paUjZaZm5WYjZyMGlrLUpnWmxVZDQ1RXZtT3YwVmVtbEEtWGZZR1JqczMtNEF6NzA3OWYwSWdsMmxDaXlsUUFGdWhTX1ZybjYwVW4wSXV0T1lTTEZRLW9VZE1ZdmVKNHJRVE9NOXZudFRGa0xRalBHU2xFeFhGRTVWTy1FbmZMTzJmLXJFTVJjUC0xV1ptRnVaLTlib05sbHJ5ZjNzYndpTDB6S2d2YXdMYXBET2xlMWdWSkdNZFR2alMw?oc=5"
+  },
+  {
    "title": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 香港",
    "source": "大公文匯網",
    "date": "12-28 04:48",
@@ -108,13 +115,6 @@ window.HGP_DATA = {
    "date": "12-27 20:13",
    "iso": "2026-12-27T20:13:03+00:00",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITVV1cmg0eVRfWFRVZmxtNE03NXFMYkNCOUdrYjRYSldMSlU5UHhLdXRmYmZUVWpOTTNHVm1LMW4ySHdEc0phVnlIV2FOZUhTUEN3NXNrd1BGZUNSelVXQlY2TWtkek9PM1VsNUhhY1k5YXRv?oc=5"
-  },
-  {
-   "title": "深圳口岸2026年出入境人次首破3億 港人日均48萬",
-   "source": "巴士的報",
-   "date": "12-27 13:17",
-   "iso": "2026-12-27T13:17:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxObDZsTE15UTFvYjRYS0NIUGxHTDNZaHNrdUwzZFhuX2doWmlSeV9KSlRhak1qb1NYdW53LVNGTkJ4Q0tySlhKRlVaaUZhNmJtMUp2LU0xMHdhSmpRSlNMbmpjWUJUT1Z4aHdNSWR2V0lNdG92RFZ0X1QtX0ZUYkl2SVJwZ01Xd3lzUjdRVnBhMVFtUU5tVkxMRGpQZ2F0Mmh4bnlyMU1oemUzR2EwTEptNEdLRzRwejZPa0JxMl83bTJaVzMyeU4zeE51MmF1eVh0eDJqblNxazl4Tk80aWl1eU9Cd0JQSHFjYkF4UzFYR0Q0Y3YtX1JaaDdOOHZUS09PN3dDZ3RPRHNMblFXTW85eUxNb1dTLVRvb0dYTllHRW5keEFYaC1BTVBmYmhrc2dBOUZLVjhGcUhPaVZ4QzRUZ2xrejRvTXFv?oc=5"
   }
  ],
  "ok": true,
