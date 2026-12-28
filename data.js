@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-28T06:00:18+08:00",
+ "generated_at": "2026-12-28T09:14:20+08:00",
  "date": "2026-12-28",
  "weekday": "星期一",
- "clock": "06:00",
+ "clock": "09:14",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,21 +43,16 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 7,
+  "temp": 10,
   "humidity": 52,
-  "wind": 9.2,
-  "code": 2,
-  "desc": "局部多雲",
+  "wind": 6.9,
+  "code": 3,
+  "desc": "多雲",
   "tmax": 17,
   "tmin": 7,
   "pop": 0
  },
  "warnings": [
-  {
-   "title": "霜凍警告",
-   "desc": "霜凍警告在16時30分發出( 2026年12月27日 )。",
-   "updated": "Sun, 27 Dec 2026 16:30:00 +0800"
-  },
   {
    "title": "紅色火災危險警告",
    "desc": "紅色火災危險警告在06時00分發出( 2026年12月26日 )。",
@@ -78,11 +73,25 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITVV1cmg0eVRfWFRVZmxtNE03NXFMYkNCOUdrYjRYSldMSlU5UHhLdXRmYmZUVWpOTTNHVm1LMW4ySHdEc0phVnlIV2FOZUhTUEN3NXNrd1BGZUNSelVXQlY2TWtkek9PM1VsNUhhY1k5YXRv?oc=5"
   },
   {
+   "title": "聖誕三日連假結束 深圳灣口岸晚上現回港人潮 等車情況混亂",
+   "source": "香港01",
+   "date": "12-27 14:03",
+   "iso": "2026-12-27T14:03:55+00:00",
+   "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNTTk4b3JhZHBpNEtyV05wSHNpTk9LXzNnN2VSbVJrWVVsS3hHT3hwR0JydTlVOVZvN3F3dVN1Z282bTIzLVpTV2s5aU9oZ2thWFgyVjQ1WmY4M2hjYzVuM21yR3NON2xLR3hHVUlNeE9Cd1VFTm5nSkVxNGh0ajZHRllGNElmVnJFU2lnV2lvclVaRnZ1RnVmeXo2THcxZ2pHMmJtUHoxel9WMi1wM1I2MGZyZFA4MDBqOU42b3QyVDYxaDU5ZHdlTUxqTWJRb0hxdkpISFpQUDhUT29mZlRYalJMcFJad0NfSEtQTG5Ga2ZBdmZXQndsci0tOVFBd2NwdmUxR3BUbHhBOF9DVHk0MXo2c0hyQVpxV1VZWUpCRjVrZ28xQUpGaDFHTnBnMmdMS3BIMGRTQ2dxZ0MtSFhla1g0VF9oaXNDaHJXTFlpRWhRM2plVWRyaEdnd2hZTzd6T3hLVGs0NHlFNnVSV0c5bG5tdGgxNHdKcmdmY09VLVoyelE0LVd6TlVEZ1k3Z2hyMGFobTh0aTkta3ZFamE5SmNxYUI3blhsaHBuUTNMTng?oc=5"
+  },
+  {
    "title": "深圳口岸2026年出入境人次首破3億 港人日均48萬",
    "source": "巴士的報",
    "date": "12-27 13:17",
    "iso": "2026-12-27T13:17:48+00:00",
    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxObDZsTE15UTFvYjRYS0NIUGxHTDNZaHNrdUwzZFhuX2doWmlSeV9KSlRhak1qb1NYdW53LVNGTkJ4Q0tySlhKRlVaaUZhNmJtMUp2LU0xMHdhSmpRSlNMbmpjWUJUT1Z4aHdNSWR2V0lNdG92RFZ0X1QtX0ZUYkl2SVJwZ01Xd3lzUjdRVnBhMVFtUU5tVkxMRGpQZ2F0Mmh4bnlyMU1oemUzR2EwTEptNEdLRzRwejZPa0JxMl83bTJaVzMyeU4zeE51MmF1eVh0eDJqblNxazl4Tk80aWl1eU9Cd0JQSHFjYkF4UzFYR0Q0Y3YtX1JaaDdOOHZUS09PN3dDZ3RPRHNMblFXTW85eUxNb1dTLVRvb0dYTllHRW5keEFYaC1BTVBmYmhrc2dBOUZLVjhGcUhPaVZ4QzRUZ2xrejRvTXFv?oc=5"
+  },
+  {
+   "title": "深圳口岸年內出入境人員首次突破3億人次- 神州",
+   "source": "香港文匯報",
+   "date": "12-27 10:58",
+   "iso": "2026-12-27T10:58:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tWDFDYU1lQnFiMnVsX2FSVjV6Ykc0WGxIcHhEU3p1VTFEeG93N2NYSmFaTFpjMkxxQlR2TUxZNlpTampXcG92TDJoYXVIMThqWlozLVp6THdFam1OLUpfNl80el94UlVrN3NfY1RWWVV4c2w1YVRr?oc=5"
   },
   {
    "title": "聖誕假尾日｜至下午4時31.8萬人次入境 最多港人經羅湖口岸回港",
@@ -111,20 +120,6 @@ window.HGP_DATA = {
    "date": "12-27 03:38",
    "iso": "2026-12-27T03:38:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMigAVBVV95cUxQT2RLLTcxNXlOVU5TNEdFWFRBdFB6S3pwaUswUXNKb0FjQlRHckptb1A1dUlZNHJLYmFvb0JGVy1scXhIUU1mOWpGMjZLU2FZUE4yUjZycl9iMTYyaC0wWnlDWFcwdDZuelFGa1RodnJsc01rTmJUUmluekFFaV96Q1k2RzQ4TXN6YU9JUEJTYzhvLTBvMnpTWFZEdWVETm5BcEpRcnJzUi1xTkNJNExRZVdleW1OUklnSEpzM3lMRU1QbTB0Z1FCLXdacE9xcjNKSm9vdnlMdFgtb3RDQlp4VS1ZNlZHTUt0WjRScDJTVTJjSnNGaE9UemVQYmt5dFlpUzBLSm84a1NXcjdxNEloVWx6a3g5eW5Odk8tTXNrcE9fVXJPYzJMalE0WVNpYWZzTUJORm9EdjM0M1RGUmpqTlYyOTg4eGtHV2hocXJrRkRUdFYyakJ3d3lJRl9DMjRxQ3lLUl93cUVtdFBwOXEtMUVmRmtqMHQ4STJuM2xFd3hTYU5DcnB6ODVBWEU5V0J0am9oQThNVTYtdmR5LUNETVRqQ1JucXR6ak9uT0U0aHp6Wk5fX2hvWkJvZEJ1SFZXMmtCNVRPbENGNG5lUE5CUmZzMGc5TkVubklYRExwVnFNUU9GQy1LMllQd3p0eC1xV3QyMWxFRXV1YzhibFNRbW5kY1NIb1ZfWDEycEtrWGV2bzZLM0tnV1N6bmZ1N1loZXFoLUxlQkMyMG1Tb3NkXzI5SkpyUC12OHh4T3RJSkNZVktRWGdaN19fS2pUXzVKVFZYSl9DTWtucXV4UGlYUzZVcFNxdm0yenIzRFlIQWo3OWNMX3E0MHhueHozcE9T?oc=5"
-  },
-  {
-   "title": "聖誕假首日62萬港人出境 深圳灣口岸實施人潮管制 西九高鐵站「逼爆」",
-   "source": "大公文匯網",
-   "date": "12-26 00:37",
-   "iso": "2026-12-26T00:37:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XWENXSDlFZVlnMlZjeDhuRmhSNGIxblBzMnpZUEsyZkV0THF4bk9pbmdiOXB3dkNzQmVyWGc5WGZ2T2UxRktybGFLMkprci1aa3E1UkJ4UWkxM1NjOHVtU3p3bjYwdk0ydkExWnRwZDI?oc=5"
-  },
-  {
-   "title": "家庭客北上新皇崗口岸成首選- 內地",
-   "source": "香港文匯報",
-   "date": "12-25 22:28",
-   "iso": "2026-12-25T22:28:47+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpNGR0eFZxZWZNSHQ2aXBmRS1CSEo0ck9LQzJfODVpelAyeGNMUnNpU3BLa2U5U3lNeUhUT004T1pOTmhCMlRxZFFGZ1hLOHBhZXlkM0R3eXp0cGpYclIyb1c2dVFvbzRsTFRkTGJWMUtVNERlOWd3?oc=5"
   }
  ],
  "ok": true,
@@ -132,7 +127,7 @@ window.HGP_DATA = {
  "tips": [
   {
    "tag": "警告",
-   "text": "天文台現正生效：霜凍警告、紅色火災危險警告、寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
+   "text": "天文台現正生效：紅色火災危險警告、寒冷天氣警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
    "level": "warn"
   },
   {
