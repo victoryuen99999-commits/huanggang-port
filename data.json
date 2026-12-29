@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T11:18:48+08:00",
+ "generated_at": "2026-12-29T11:25:01+08:00",
  "date": "2026-12-29",
  "weekday": "星期二",
- "clock": "11:18",
+ "clock": "11:25",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -61,13 +61,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxNR0ZQd2NIMjk4ZDRhaVhxNHRVQkpWUGtsbmtpdmhSMEQ4dkdHeTNETU5Ja25PTnFjTXNaWHF4QVlqMXV3bGsxb05uNkFBeDZrdnlHcUlTN3F3QngwOEVWZExTQTE2SHhWSHExM19lYndyd3N3UG41eXVodGlHbXJ2U0ZrbTV5azVWZ3RHVHZ1YXRKdjZOTFAwY0xIMTVFV2E5YklLbU9jTXBrUlBsR05DcS1EM2wwVXVyU1FhVGV6VE8tQkJVSmxGYUhiZzd3M0hFbFQ4Z2VUdEJheHF4N25IVV9BVzhjeXlsSDA5c2ppbFV2WkNLQ1V4NXZmdFdpYUFSTWs1b2Q3aGdSSTNjWXhiamJVSmVkVXNsc3pWM2gxT3hvY1JiVF9pRjJJMFc5NTNnN3hub0NFQW8zTjE5LS1VeHMtQnZwMWYxRGxCbU9sTmJuSlQ0S21FVUhXQ3FRTFhvbG9oeG5QMDhWdkN0eGJUUGtFeTNfSkdwM1RJeXRuRTU4LW1UY2oyWS1JQWJXcGc2ck9ZUlFsRkRTOVBTN2tXa25CU3l6alhiVHZtNUFWaVFvVEwyd2R3T09UZzlzR1doRlBDUjhvY2ZTZmpKTThUMmt0RDEyV3FHdGVpY3dNOEZDZEVIR2o5Ul9ZYTkwbFVyeHdlN19kQlo2eEdmMFREblFJYkw5RU9YY0VtZkNBMktnalZCQUZaM2szRFJ3ajY2M0piZ2ZaY3c5cXViZTY2OXJ1UQ?oc=5"
   },
   {
-   "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕夜特別通關安排下交通及公共運輸服務",
-   "source": "風火輪傳媒有限公司",
-   "date": "12-29 00:51",
-   "iso": "2026-12-29T00:51:59+00:00",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhVlpnam42aFRlcG1vMkxDQklYbzRnbTNKUkZqd21GeEFjZWtJVUxhWnl5bFh0WE9VV3QwYV84b1pMZFU2cG9PLVpjM3BobmpYaXZ0NHN2endfWm1LbnlwU1JXeTZTakdKZ1ZmQnRjT29qbjhn?oc=5"
-  },
-  {
    "title": "除夕特別交通及運輸安排：道路封閉！港鐵、巴士、渡輪、皇崗口岸短途跨境巴士服務調整需知",
    "source": "香港財經時報HKBT",
    "date": "12-28 22:57",
@@ -103,6 +96,13 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUGtrNnI1Q2JBNHRRQzFoTVBRM3NyT2hqM2VHaklBTDQ4SWhNQ0NfemM0NHVzY2J5cm1JZWUtd1dkbWtZREVHSmJPbE9BbFBSemZ3d2VFU2hfeUtSdzZSazQzSGh4R3NFcHl1MEMwbk8?oc=5"
   },
   {
+   "title": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 港聞",
+   "source": "dotdotnews",
+   "date": "12-28 04:10",
+   "iso": "2026-12-28T04:10:24+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUR0pCX0pKcEZ0cU9tWHdMSGNFcnkzYVFjTFNWSG1oWGZ6NlBQWlp2UXFqRkdHblNSdUtrNC1mTUtHaUpNSnlqTVRCQmdhR0FWMUVISDNLMkRGc29CakZVNmpQcEI3bzZfSGhXMXZPTl9RS2JSV2JDYUNB?oc=5"
+  },
+  {
    "title": "除夕煙花去年逾40萬人次觀賞警料今年相若 籲勿集中皇崗過關",
    "source": "香港電台新聞網",
    "date": "12-28 03:42",
@@ -126,6 +126,11 @@
    "t": 1798433280000,
    "s": "大公文匯網",
    "ti": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 香港"
+  },
+  {
+   "t": 1798431024000,
+   "s": "dotdotnews",
+   "ti": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 港聞"
   }
  ],
  "tips": [
