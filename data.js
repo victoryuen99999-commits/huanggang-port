@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-29T18:54:58+08:00",
- "date": "2026-12-29",
- "weekday": "星期二",
- "clock": "18:54",
+ "generated_at": "2026-12-30T02:06:33+08:00",
+ "date": "2026-12-30",
+ "weekday": "星期三",
+ "clock": "02:06",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,52 +14,44 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
    "dep": 99
   }
  },
- "weather": {
-  "temp": 17,
-  "humidity": 78,
-  "wind": 2.2,
-  "code": 1,
-  "desc": "大致晴朗",
-  "tmax": 21,
-  "tmin": 11,
-  "pop": 0
- },
- "warnings": [
-  {
-   "title": "紅色火災危險警告",
-   "desc": "紅色火災危險警告在12時00分發出( 2026年12月29日 )。",
-   "updated": "Tue, 29 Dec 2026 12:00:00 +0800"
-  }
- ],
+ "weather": null,
+ "warnings": [],
  "news": [
+  {
+   "title": "深圳邊檢預測元旦假期口岸客流 羅湖日均25 萬人次最忙",
+   "source": "巴士的報",
+   "date": "12-29 14:44",
+   "iso": "2026-12-29T14:44:02+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNVThvVFVEYnRFRTNOaWZheTEzZHQ3OTNzYmVQa2I1SS0wT1l5YlBHMEJZd1NJaVBZNDQ1TU9tQ2dBQWtQUVhwNG90d0ptRGxHRmZ2aUZPQTJYU1djVW56cHFEd1pRdHZCTHpmOG5GclliTFlEdlprS21KWnZ6Wm13VU90WlcycWozTjRSYzJ3TW5ZcFE3bUFFUFZaYjMxYTZhN1dCdnhjSUxtaXlfeXJKaWhlN0J0OHVlLVZqSlgtZDlwRzNWQjJjRmQ0WGhMR013WWJpVER1Y0pjUWpEaFdWZmt0Rm5WTXpkZXFUaGRUR1NTTmxqLVhRMXowTEFBY0JTQzdKNTBIN0FQNFJQSGtROWJpYTkydlVRb0cxSFhjQ1RQWWV5bmZRTUQxVjVjMFY3dGl0TVNlRUljbkFVVUhxMU1iTmc0TE1lejl5cWY1RFFDR1NhU1Z2SVFzYmVPZ1lNUEZnWnhB?oc=5"
+  },
   {
    "title": "懶人包｜睇完除夕煙花點返深圳？各口岸高峰時段一覽皇崗/羅湖/深圳灣最忙- 點生活",
    "source": "dotdotnews",
@@ -68,18 +60,18 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qT1ptRTBvdExvajViMGE0Zzh3bklHVHRTTU9xUTQ5dTRfTHdyRFlscUV6V09IdnRsTU9mNkl3cGlnX2RvVVBJdThyQVpJNHFyaWdHQnFMbkY0MXVRcGY4SFZKS3drTnVzaFEybFdUT1kwNE9fa0dyUkJB?oc=5"
   },
   {
-   "title": "「口岸通」2.0增實時影像 AI 評估過關輪候時間",
-   "source": "巴士的報",
-   "date": "12-29 09:29",
-   "iso": "2026-12-29T09:29:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQc2RCSHUzbVZkNldibFhqYUxGQUJhZkVXZjhJTGJYUVBQNm5CX3FHeXRPeG1VZXZodFV2UGhQemktS3JMdFJrcTZDSGJsR1RDaEpUNmJFdkt0SHgzWURpUDhaNHVacklVUV81Y0p0UkVfR3ZkYVpCN3Naak43SUlNSjNydHZ6VnAtSjdubzJFQzlKd0V4ZkhvYmFDa29XUy1sVkJGUEFxZnlKeExQbENKSXEtQloyQ0RCamQzcW5GUW9KMnNSaXFjN2JhaE1kSHh0LUt6YVNRVHdueFFWcnd4dnN4eTJVOFRicjZwLW1UU2pKc2pFZmgxLUx5dDlDVUJzZldXejduRTlSWlBDWlBiUTVvYWtPLUNtNVptNHJrenUxaDAwUE1WQ1A4UEw2NTcyaXNHMG9lSHRQdkZmZGRvV1QzQ1QzUQ?oc=5"
-  },
-  {
    "title": "國家移民局料深港口岸元旦客流逾百萬 新皇崗或日均15萬",
    "source": "dotdotnews",
    "date": "12-29 08:41",
    "iso": "2026-12-29T08:41:10+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSWtYaFZwMzhjbTdqYjVueEtIR3NKRTJrVzJielR5eFhjRXBYOFVkMklPOEd6c3BRTmxuYVJ1NzJoZVZHa19tMDdoMkFJalFiZ3JjYUE2Y3V1QThSOWFyUThFSTlBYWFBRlNHN2RYMlBLWHI0Z3lSZ0Rn?oc=5"
+  },
+  {
+   "title": "「口岸通」2.0增實時影像 AI 評估過關輪候時間",
+   "source": "巴士的報",
+   "date": "12-29 08:22",
+   "iso": "2026-12-29T08:22:56+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQc2RCSHUzbVZkNldibFhqYUxGQUJhZkVXZjhJTGJYUVBQNm5CX3FHeXRPeG1VZXZodFV2UGhQemktS3JMdFJrcTZDSGJsR1RDaEpUNmJFdkt0SHgzWURpUDhaNHVacklVUV81Y0p0UkVfR3ZkYVpCN3Naak43SUlNSjNydHZ6VnAtSjdubzJFQzlKd0V4ZkhvYmFDa29XUy1sVkJGUEFxZnlKeExQbENKSXEtQloyQ0RCamQzcW5GUW9KMnNSaXFjN2JhaE1kSHh0LUt6YVNRVHdueFFWcnd4dnN4eTJVOFRicjZwLW1UU2pKc2pFZmgxLUx5dDlDVUJzZldXejduRTlSWlBDWlBiUTVvYWtPLUNtNVptNHJrenUxaDAwUE1WQ1A4UEw2NTcyaXNHMG9lSHRQdkZmZGRvV1QzQ1QzUQ?oc=5"
   },
   {
    "title": "城巴將於跨年夜加強路線服務 皇崗專線無縫連接晝夜",
@@ -108,32 +100,20 @@ window.HGP_DATA = {
    "date": "12-29 05:08",
    "iso": "2026-12-29T05:08:49+00:00",
    "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOMktlM3VaWUdkcVRBT2gzQXhfSTdiV1hTM25aYno2VjlMTWEtZTRYUmt1YUlTaFlWUUd3OTAzZnJSa3BYdHk4b1hNdFBmdWNPMS1FRWEzWjNlRWI0MDhSRjhaUnFjOG1Lc1ZLVHVONThENDlxYUswN01pdGRyMjl6U21XUnZaTzBlMVNhRWtQc25BZ0M0ZmI3ck9WTUd0R2xfN1RvVnFtMnFWOFN5LUNLZ3E4RHNXQ0YwNFVIX1d0dzVLQmpsOWNjeDIzckk0Vy1laGVMMzV3QkxjWWxLeU9aMzM2UVhBdnF5UE9HVVFFZWVseGEtWlR0VG1HWENRVll3ckZJX3prbVpXOUt3VnAzYlhNZGs5ZVdlWXdRLWotQlJ3TzdqWmZMY3p6dkFQQ2lIak4yR0pURlpERmRwZmhKUGVZVFpiRVNfUUJNTndFS0gzUFEyaXdnVE13RU5IU29LQUFKSlBUNEliaXFqaEN4OGhoYWRQZkYyT3NLYndPTENsaG80YlI4eUxLdWg5UndwRjVFVDZjX1hHMlh6UjdCX2ZXTmhxaHRqUEF4Wg?oc=5"
-  },
-  {
-   "title": "新皇崗口岸買餸攻略｜6大街市直駁地鐵 燒肉$23斤/水果/辦年貨",
-   "source": "香港01",
-   "date": "12-29 03:21",
-   "iso": "2026-12-29T03:21:32+00:00",
-   "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxONDkxbXdMcEFKS2V1cEtFelBZVHoxcU82VXFHQXBkWUkzVDUxU3Bmd0VQeFBpNmpYVjRLRkh1Tm40V0VJWmpfSFlqXzBRb1F1VFQ4NS1MMVh3MlAyS2UtRWxrZzFUSXlpUzVNY0ZQajgxR3VPSzU2c3dXWDNlcnB6MjI1WEllLVB0bDJvNGNhUmFlQnBsNDBmdFBFRUswSlcwYzNwMTRnc2JObzUwVWVjQnpvaVZOYVlzTVNNVjZsTW1zeDdIMmlDdG03WDRwOUNaUzVMSlBSMVJwNHB6Z2M1eFNCa1lFVGJVWnBNUXNfMHNEc2Rubi1xMktZUGtJdTBKQllBUUI4dTRxLUVNMEpCamxFVlZybzhGMFZCY0Z5Mmx1RkFnVi1DUlNlbnB6MXNTdVhyeWx4T21DSEpGbW1BQWhHdjVxNDJ4WGtBTmRCbkl3QTZSN0xpdDJZbFp5ZDc1c01BS1lSTHpIMUczR2pQWTFzSjVoZmFvZUI2VVVkREhzOVNNQ3hIT0N1Qm96ZFBIT25nWA?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [],
  "tips": [
   {
-   "tag": "警告",
-   "text": "天文台現正生效：紅色火災危險警告。戶外崗位（上落客區、落馬洲大橋、交匯處）注意強風、雷擊及地滑。",
-   "level": "warn"
+   "tag": "天氣",
+   "text": "天文台現時無天氣警告生效。",
+   "level": "ok"
   },
   {
-   "tag": "防火",
-   "text": "火災危險警告生效：吸煙、明火、戶外焊接及燃燒作業須停止或按程序審批；留意雜草及垃圾堆積起火風險。",
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
    "level": "warn"
-  },
-  {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
   },
   {
    "tag": "通告",
