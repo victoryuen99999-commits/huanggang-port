@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-29T04:16:44+08:00",
+ "generated_at": "2026-12-29T10:34:58+08:00",
  "date": "2026-12-29",
  "weekday": "星期二",
- "clock": "04:16",
+ "clock": "10:34",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,17 +43,38 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 11,
-  "humidity": 63,
-  "wind": 5.7,
-  "code": 3,
-  "desc": "多雲",
-  "tmax": 21,
+  "temp": 17,
+  "humidity": 50,
+  "wind": 6.3,
+  "code": 0,
+  "desc": "天晴",
+  "tmax": 22,
   "tmin": 11,
   "pop": 0
  },
  "warnings": [],
  "news": [
+  {
+   "title": "香港跨年煙花匯演延長至15分鐘 羅湖口岸通宵延長服務 深圳灣口岸24小時通關",
+   "source": "堅料網",
+   "date": "12-29 02:08",
+   "iso": "2026-12-29T02:08:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxNR0ZQd2NIMjk4ZDRhaVhxNHRVQkpWUGtsbmtpdmhSMEQ4dkdHeTNETU5Ja25PTnFjTXNaWHF4QVlqMXV3bGsxb05uNkFBeDZrdnlHcUlTN3F3QngwOEVWZExTQTE2SHhWSHExM19lYndyd3N3UG41eXVodGlHbXJ2U0ZrbTV5azVWZ3RHVHZ1YXRKdjZOTFAwY0xIMTVFV2E5YklLbU9jTXBrUlBsR05DcS1EM2wwVXVyU1FhVGV6VE8tQkJVSmxGYUhiZzd3M0hFbFQ4Z2VUdEJheHF4N25IVV9BVzhjeXlsSDA5c2ppbFV2WkNLQ1V4NXZmdFdpYUFSTWs1b2Q3aGdSSTNjWXhiamJVSmVkVXNsc3pWM2gxT3hvY1JiVF9pRjJJMFc5NTNnN3hub0NFQW8zTjE5LS1VeHMtQnZwMWYxRGxCbU9sTmJuSlQ0S21FVUhXQ3FRTFhvbG9oeG5QMDhWdkN0eGJUUGtFeTNfSkdwM1RJeXRuRTU4LW1UY2oyWS1JQWJXcGc2ck9ZUlFsRkRTOVBTN2tXa25CU3l6alhiVHZtNUFWaVFvVEwyd2R3T09UZzlzR1doRlBDUjhvY2ZTZmpKTThUMmt0RDEyV3FHdGVpY3dNOEZDZEVIR2o5Ul9ZYTkwbFVyeHdlN19kQlo2eEdmMFREblFJYkw5RU9YY0VtZkNBMktnalZCQUZaM2szRFJ3ajY2M0piZ2ZaY3c5cXViZTY2OXJ1UQ?oc=5"
+  },
+  {
+   "title": "特區政府節慶安排跨部門工作小組發放最新資訊：除夕夜特別通關安排下交通及公共運輸服務",
+   "source": "風火輪傳媒有限公司",
+   "date": "12-29 00:51",
+   "iso": "2026-12-29T00:51:59+00:00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhVlpnam42aFRlcG1vMkxDQklYbzRnbTNKUkZqd21GeEFjZWtJVUxhWnl5bFh0WE9VV3QwYV84b1pMZFU2cG9PLVpjM3BobmpYaXZ0NHN2endfWm1LbnlwU1JXeTZTakdKZ1ZmQnRjT29qbjhn?oc=5"
+  },
+  {
+   "title": "除夕特別交通及運輸安排：道路封閉！港鐵、巴士、渡輪、皇崗口岸短途跨境巴士服務調整需知",
+   "source": "香港財經時報HKBT",
+   "date": "12-28 22:57",
+   "iso": "2026-12-28T22:57:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPWFN0emtmQ09ucWNwVmNvbldZN19vcXdrUHVIMlI1dWpUbmtqUkR2bUhTeXdGSUJCSkZqMDVqYjNvTlc5M0RiMmNSeTd3b3RRWF9tc3loTk5sZnh2Sy1xRlRXYm12TGhTaDVsNGFwTlJLWWh4MDhuWjEtVkJudW1GUWFMal84dDVTM0RmSVZDVDA3TXZYbXZkcEpJMWNIMEh1eDFaZThoM2FRS2lSZWlHdDd5MFhtS3IwYjFyMWRZM296SkJzdjVpejRDRWVyd04zbG1oclNGODBJTmhncy1Bb3lLLVRXZ1pBYUprMU5LQmpIT2Rtd2tXM0gydU16cTJPbm8tTjRRZmdVT1dvbVVjUWFRUWxGZTllcFFBdkczQ2pmRTlHOVFIWGFsYS10WktHOG1feHhUd2VlNXREWE9JSGpKbXI2eUk?oc=5"
+  },
   {
    "title": "除夕倒數交通安排｜東鐵綫往羅湖尾班車延至凌晨 演唱會散場巴士路線一覽",
    "source": "Singtaousa",
@@ -62,11 +83,11 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlZRV25sa0c5YmtaclBhMHQ5LW1Fc0pHMHg4N3pmdl9tN3FsaWRib3lYakhMRW5fdU9YMy1ISmR0bExhd0JqMkdLUkxwXzBPTXhSc253YzJFUG5MeHdmMkpjZ3N6US1RVjc0UGRhNFRnWXRJQXVrVzc2WGlOVUtvME9LZF9QYXlLcFAtRDlGMU1sVVRCSGc?oc=5"
   },
   {
-   "title": "除夕看煙花攻略 一文看清各口岸安排 羅湖延至元旦凌晨3時",
-   "source": "堅料網",
-   "date": "12-28 09:01",
-   "iso": "2026-12-28T09:01:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMingRBVV95cUxPbnVyQ21uXzE3Z1h3SFZZMTBBbXB1ZVZsbWdOMDVKb1ZSVU13ZzhYTG0wS0FsUVRBWmpCX093SWFmOWNvRWh5MzZjWmYtcmJrVVQ5QmdNaXlZam5lMkZ2RmdOSEVORWM2M2pDVVBrVmtrazJKRW83SVIwNzM2MWhnejhUWl9vaDIxZk0wdDJHTTdwNkZNYnlpQWpvWWUxSF9PMS1SaTdQVTg1NEFJSVJ1WUx6TGNlRjd5RkJvZVZOWDktZS1rOThXSU5rTFgxQnJIWlZVUVVyWHE0dFlNNVNlVVNYZHpDYng1RGl0RktvdzQ4TnZJc05wYnpYdTIzSlBZZ1UxYm1ubDRuMkY4amdIRkdCRW9QRXRDTi1tajduLUFGVTd0TWZodmF1TUVyY1llTmlmbUZSWXNsbXRMRGVwclR1NVJkMUMzYzRSa25WZWpnSlc5ank0TDF0NGEybFMwWTU0SG1VUlB5dHduWWZoQXZwZzhBWFZLVU5zaXZmc3pZQ2RHc1k4WTA3Zm9CaVgyMnZmM0FkTWY3dlNSX21hTHYzRnpLTENkN3dwMmt3ZTNITU8ybWlJa3hSZGlfVVpsUFFUVjZfYmp4R25SaHpxMk9xSTVFTkZJeGw4RXJhSzBpeWdlT2hEQllOVUozanZ0OTNfdi1qOVhFUS1ya0t0em9oT3BzaGJlUHdQVmhLV0JZR3ljYm5RempiNWVvZw?oc=5"
+   "title": "跨年夜深港羅湖、深圳灣口岸延長通關時間",
+   "source": "www.hkcna.hk",
+   "date": "12-28 08:00",
+   "iso": "2026-12-28T08:00:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sUmp4Zk51X21TLUtRcmlmT2VjM0kzSGVjbTlQemctRC1Mb1N1SlE5TkFvTFlWbjFya1V4SlpGMFRQeDZIcDhWWFgySEVqbmdDOWlYaUlMMTM3SlZnN181TnhibGE4bFkwMHBXd3hBMA?oc=5"
   },
   {
    "title": "除夕倒數煙花│一文看清各口岸安排 羅湖延至元旦凌晨3時",
@@ -83,36 +104,20 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUGtrNnI1Q2JBNHRRQzFoTVBRM3NyT2hqM2VHaklBTDQ4SWhNQ0NfemM0NHVzY2J5cm1JZWUtd1dkbWtZREVHSmJPbE9BbFBSemZ3d2VFU2hfeUtSdzZSazQzSGh4R3NFcHl1MEMwbk8?oc=5"
   },
   {
-   "title": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 港聞",
-   "source": "dotdotnews",
-   "date": "12-28 04:10",
-   "iso": "2026-12-28T04:10:24+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUR0pCX0pKcEZ0cU9tWHdMSGNFcnkzYVFjTFNWSG1oWGZ6NlBQWlp2UXFqRkdHblNSdUtrNC1mTUtHaUpNSnlqTVRCQmdhR0FWMUVISDNLMkRGc29CakZVNmpQcEI3bzZfSGhXMXZPTl9RS2JSV2JDYUNB?oc=5"
-  },
-  {
-   "title": "除夕煙花．跨年倒數2027｜除夕夜元旦香港往深圳跨境公交一圖速查",
-   "source": "香港01",
-   "date": "12-28 04:06",
-   "iso": "2026-12-28T04:06:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzclhwQ2dTUjZXTV9ScW9xZk5TMkxGQVk2SmV3em1VTDFfQVFJMEZPWU5tTU9zTTZYb2dpQUtTQWZ4eURpSXdzS21HMm83Zw?oc=5"
-  },
-  {
    "title": "除夕煙花去年逾40萬人次觀賞警料今年相若 籲勿集中皇崗過關",
    "source": "香港電台新聞網",
    "date": "12-28 03:42",
    "iso": "2026-12-28T03:42:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzUnlsMkhnMlgyUElSTWlJR294SDRvSWF2R2JVbTlTM09xN2FFaF94WE1lUm1LU1RZT0xnQ1p5R0dPb0tUX0RJc1hwa0dIOFVZN1FmS3NCQk1mWFZaWlNBengzLTI3MjFsRWNEOElLWQ?oc=5"
-  },
-  {
-   "title": "除夕丨羅湖關延至凌晨3時 東鐵線尾班車1:56金鐘開出",
-   "source": "信報網站",
-   "date": "12-28 03:32",
-   "iso": "2026-12-28T03:32:48+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOa2NrT3lZalhuRkhtMzFMNHVHcndTWXhyQVR6d2hSdWJYdFY3Q1hZWHV5S21EOFpPc1BxbDJUV3FRMGpOOUUybmpTLUN4MVNvZGZPT2dvakVFUXRlYWRBRldRTGJielFPd2hFWC1FazFNVVlSbWtQdlREejRjWmpCU2dhRF93WHk4TFRXYjZyZzdDNzhBbkZHSnB3cDdBemtybGE0d3JERVdUcG9meU9GWVhUWGNtZDlUa0Fibl96am5wTmstVUdtMVZjUWlUMTlKeUNrNkZHanpiclV1RFg5MGZac3F3dzhZbXFZaFdmeVZOeDF6Ym1YVkZqVUxNZkFhWTF6LVlsTEpHUC10M2EwOEdtRVpSUTFJeTUyNWNueVMxeHRMNUxSWmJsRTRMMHNyRGpsNUhQZnYtODVMQUQxTlZ5UjVEN28tTm5WdUJLeVViTU5ERWdiZXQ3dEt5ZklUeDE4YVpoUllYRkRtVTA4?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [
+  {
+   "t": 1798498620000,
+   "s": "香港財經時報HKBT",
+   "ti": "除夕特別交通及運輸安排：道路封閉！港鐵、巴士、渡輪、皇崗口岸短途跨境巴士服務調整"
+  },
   {
    "t": 1798453354000,
    "s": "Singtaousa",
@@ -122,11 +127,6 @@ window.HGP_DATA = {
    "t": 1798433280000,
    "s": "大公文匯網",
    "ti": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 香港"
-  },
-  {
-   "t": 1798431024000,
-   "s": "dotdotnews",
-   "ti": "除夕煙花倒數｜一文睇清除夕跨境公共交通安排加開4巴士線深宵去口岸- 港聞"
   }
  ],
  "tips": [
@@ -134,11 +134,6 @@ window.HGP_DATA = {
    "tag": "天氣",
    "text": "天文台現時無天氣警告生效。",
    "level": "ok"
-  },
-  {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
   },
   {
    "tag": "通告",
