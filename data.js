@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-30T03:01:12+08:00",
+ "generated_at": "2026-12-30T07:43:31+08:00",
  "date": "2026-12-30",
  "weekday": "星期三",
- "clock": "03:01",
+ "clock": "07:43",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,37 +14,53 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
    "dep": 99
   }
  },
- "weather": null,
+ "weather": {
+  "temp": 15,
+  "humidity": 94,
+  "wind": 7.6,
+  "code": 2,
+  "desc": "局部多雲",
+  "tmax": 22,
+  "tmin": 15,
+  "pop": 0
+ },
  "warnings": [],
  "news": [
+  {
+   "title": "的士司機在乘客面前粗魯連丟7件行李 網民熱議：的士車隊態度咁樣？｜網絡熱話",
+   "source": "TVB",
+   "date": "12-29 23:15",
+   "iso": "2026-12-29T23:15:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNUGExYzl0RjhRVXNpSGxGUkhaRkJSS19zdDVtQWlRdjczUElnaEZjZVA3MUNEd001NUIzRHRUU1VSb05SaDZwZFpwdk0yX1E5ZEFvYUV2aHZkdXdoTG1kN0ozbVBaMUYxemdJaHJuQ0MwU2tZOVZuZnYzUy1Dbnk5U3lwbVdKNjU3NjJqU25KeXdXaWZxZzZPcnFoN2dHZGlMc2NwY01oUElrcm5QSHRNR0RMa0RMb0VPS1dUWnVsb2M4Vk9EOUxnd2NaQlNJTjJqeGZGb2pJbXF1X3p4RnNMMWRUTXlKR2Q5Q0VNZWdSVHRpSEp3dEYxZXAxLUlSSThYMk1UYVZfeGpkVl9hN2s4ZmpuQUpWRnl5bnpqVUtTRnNVM1VYcDA1YURNUXRTSGNTT2VvMGN0YkhGcnNIbWVicE1oaXd6X25idmhYMlY2V01HLVBUMTRTZWlGZFVrYmtlNXJzcC02LVpUWF9pa09jU0J0bXJTSTVRYkhkYkY3enJEZDUzU0x4RzJ0M0FodV9oOXozTlhRRUNVVU1EcUZZVWZfa0J4QngwZUF2U04tN2pzOVdpTGZLUzBLbjlBdldwaVJJRlMxX0o?oc=5"
+  },
   {
    "title": "深圳邊檢預測元旦假期口岸客流 羅湖日均25 萬人次最忙",
    "source": "巴士的報",
@@ -65,13 +81,6 @@ window.HGP_DATA = {
    "date": "12-29 08:41",
    "iso": "2026-12-29T08:41:10+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lSWtYaFZwMzhjbTdqYjVueEtIR3NKRTJrVzJielR5eFhjRXBYOFVkMklPOEd6c3BRTmxuYVJ1NzJoZVZHa19tMDdoMkFJalFiZ3JjYUE2Y3V1QThSOWFyUThFSTlBYWFBRlNHN2RYMlBLWHI0Z3lSZ0Rn?oc=5"
-  },
-  {
-   "title": "「口岸通」2.0增實時影像 AI 評估過關輪候時間",
-   "source": "巴士的報",
-   "date": "12-29 08:22",
-   "iso": "2026-12-29T08:22:56+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQc2RCSHUzbVZkNldibFhqYUxGQUJhZkVXZjhJTGJYUVBQNm5CX3FHeXRPeG1VZXZodFV2UGhQemktS3JMdFJrcTZDSGJsR1RDaEpUNmJFdkt0SHgzWURpUDhaNHVacklVUV81Y0p0UkVfR3ZkYVpCN3Naak43SUlNSjNydHZ6VnAtSjdubzJFQzlKd0V4ZkhvYmFDa29XUy1sVkJGUEFxZnlKeExQbENKSXEtQloyQ0RCamQzcW5GUW9KMnNSaXFjN2JhaE1kSHh0LUt6YVNRVHdueFFWcnd4dnN4eTJVOFRicjZwLW1UU2pKc2pFZmgxLUx5dDlDVUJzZldXejduRTlSWlBDWlBiUTVvYWtPLUNtNVptNHJrenUxaDAwUE1WQ1A4UEw2NTcyaXNHMG9lSHRQdkZmZGRvV1QzQ1QzUQ?oc=5"
   },
   {
    "title": "城巴將於跨年夜加強路線服務 皇崗專線無縫連接晝夜",
@@ -111,9 +120,9 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
+   "tag": "早更",
+   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "level": "info"
   },
   {
    "tag": "通告",
