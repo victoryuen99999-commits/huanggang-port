@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-30T11:48:07+08:00",
+ "generated_at": "2026-12-30T11:54:36+08:00",
  "date": "2026-12-30",
  "weekday": "星期三",
- "clock": "11:48",
+ "clock": "11:54",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -55,6 +55,13 @@ window.HGP_DATA = {
  "warnings": [],
  "news": [
   {
+   "title": "元旦跨境交通安排出爐：羅湖口岸延至凌晨3時深圳灣口岸通宵通關- 灣區生活",
+   "source": "香港文匯報",
+   "date": "12-30 02:34",
+   "iso": "2026-12-30T02:34:09+00:00",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90cVdCcmlxQVhCX3AyNHR4LXYyRFhaWHVmU3ZZZ2JhbkFTeWlqQTBPVWY4cF9NUWJLV3VLMkFacW9uVThhU01LbERJWDVFZENfYUttaE0zSUdGTHhKeERtSVhHUDdkNkVpNmpxaEUzTDNOaUNIaUxF?oc=5"
+  },
+  {
    "title": "政府料周日下午至傍晚為回港人流高峰 籲避免繁忙時間出行｜附假期公共運輸服務安排",
    "source": "TVB",
    "date": "12-30 02:26",
@@ -76,6 +83,13 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNVThvVFVEYnRFRTNOaWZheTEzZHQ3OTNzYmVQa2I1SS0wT1l5YlBHMEJZd1NJaVBZNDQ1TU9tQ2dBQWtQUVhwNG90d0ptRGxHRmZ2aUZPQTJYU1djVW56cHFEd1pRdHZCTHpmOG5GclliTFlEdlprS21KWnZ6Wm13VU90WlcycWozTjRSYzJ3TW5ZcFE3bUFFUFZaYjMxYTZhN1dCdnhjSUxtaXlfeXJKaWhlN0J0OHVlLVZqSlgtZDlwRzNWQjJjRmQ0WGhMR013WWJpVER1Y0pjUWpEaFdWZmt0Rm5WTXpkZXFUaGRUR1NTTmxqLVhRMXowTEFBY0JTQzdKNTBIN0FQNFJQSGtROWJpYTkydlVRb0cxSFhjQ1RQWWV5bmZRTUQxVjVjMFY3dGl0TVNlRUljbkFVVUhxMU1iTmc0TE1lejl5cWY1RFFDR1NhU1Z2SVFzYmVPZ1lNUEZnWnhB?oc=5"
   },
   {
+   "title": "除夕煙花．跨年倒數2027｜除夕夜元旦香港往深圳跨境公交一圖速查",
+   "source": "香港01",
+   "date": "12-29 10:37",
+   "iso": "2026-12-29T10:37:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPTDJLbHZlejRSbUlGLWcwakRVTmY4YjVtY21IUHdlLWdjUjhuX3lXVGkwOW5GMGZlTm00UDJfeFlneUpSQlpjbzFiQy1nSHQ0WUdnck42dU5zV2MxSXVQTnR0T1VvTU81bVdkU2luRjV5ZFFrSHlwU3FqYTNwaGJWODFxa0ZjMDBndDN6RDcyOElfOGlNUE5fWUd2b2lGSkxRT3p6blBtaE43X1h3MUNNenhxeFhtZWExRG1EOXFNcEl2WFpSdnRGZEhNODZSdDc2ZXpaNFlVMWFJVTFySzZaeThhV3lON3Q1NXlDanBVX0tpZ2xQRDlXRE1NdVMyY2wyWllSSF9vNmdzRjNvNHJKLVJSN2dnYU1KcmEyOVNabHFreVhuNUJTNDhxOUp2MUNGMldIVVlHS3JQdGU4U1pmeGpQa2JfZS1kWktaQjd5aTZjUE5LRUEzaUNmSUVFUWpxZzRBUDBKYUpFOXlCR2t4RENKR2xqSlNabWl3eVRaU0Z5U3pPczREczVoZVA1NjlXcm9KVFdHTjN1OVlSeVowYWtMS2NpcFJBUGt0cmk0VENKSUtQSHc?oc=5"
+  },
+  {
    "title": "懶人包｜睇完除夕煙花點返深圳？各口岸高峰時段一覽皇崗/羅湖/深圳灣最忙- 點生活",
    "source": "dotdotnews",
    "date": "12-29 09:35",
@@ -95,20 +109,6 @@ window.HGP_DATA = {
    "date": "12-29 07:50",
    "iso": "2026-12-29T07:50:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9leU9nRUppc1h0czExYkw5WlZ4czR0elRBRkc4cWM5eExSNkFJQXdlTExFM0gwc0tBVTA1cG8tdW9oSUFOdnRWa0Q4OUM4LVdEZnM4TlpXOEZ5M29tZ3VKNXFEZU9VVzQ4NEhiZ2VvQQ?oc=5"
-  },
-  {
-   "title": "覆蓋12個口岸 深圳邊檢總站發布元旦通關指南→",
-   "source": "香港文匯報",
-   "date": "12-29 07:06",
-   "iso": "2026-12-29T07:06:25+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5NXVTWUVmOEZrMngzVUpjTXdoOHdhaWE2enlUZEFrWWtUSzhSTmd2dWxYOTRSeUktUEZ4dDh4bjgzQkhTeW1NSnNpenFDajRWbmVGYk41OGxDZDAzcVFXemdwUFpETlFwRmoxa0FPaTYtZWRiUkpj?oc=5"
-  },
-  {
-   "title": "時事全方位｜港珠澳大橋「智通行」計劃(一)",
-   "source": "Now 新聞",
-   "date": "12-29 06:35",
-   "iso": "2026-12-29T06:35:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RZnhVaDlQcU13a1hDNHpxWDJPS3pGZEZnRHgtbEZWdWY5XzZ5VWMzbEdtYTVjaFdBRUlMaXJkd3U5LTVDQ2V2aVAyLTJ2YWIxLUYtVHN2TGxqei1WcTBTYUFR?oc=5"
   }
  ],
  "ok": true,
