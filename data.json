@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-30T08:33:40+08:00",
+ "generated_at": "2026-12-30T11:48:07+08:00",
  "date": "2026-12-30",
  "weekday": "星期三",
- "clock": "08:33",
+ "clock": "11:48",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,9 +42,9 @@
   }
  },
  "weather": {
-  "temp": 17,
-  "humidity": 88,
-  "wind": 9.0,
+  "temp": 21,
+  "humidity": 76,
+  "wind": 10.2,
   "code": 3,
   "desc": "多雲",
   "tmax": 22,
@@ -53,6 +53,13 @@
  },
  "warnings": [],
  "news": [
+  {
+   "title": "政府料周日下午至傍晚為回港人流高峰 籲避免繁忙時間出行｜附假期公共運輸服務安排",
+   "source": "TVB",
+   "date": "12-30 02:26",
+   "iso": "2026-12-30T02:26:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxOX0QtMEZMemZlT081c25CQ09EWGx0UGEzVVI1bUswcndnWjFXaEVWVGYyOV81Zm5PcWNhcTgwVzE2V2E0aWd4QXhzTWl5SGZKbGhCdmhTdXVQSDVuS2tjcGpXVTJqalJic1pkVWpSTHFVZzVGMWFOYVZ5TVVjbmFWeE9ZLUpZRDg4UW9pMWE0dnIzeDRzRzN0WFlIa2E4NEtWd3JUdkU3ZU9oNE1ha05NSUJuUm9JS3pmQzd4dVc3d2d1aEZ1c0xtRXVIMF9hSFVxeFMwa2JRYmxsWDJ6VEIwZm5LRnZWMnVmazB3M1lINWpLMHNfTW9Wb3plOUhja0hwUFd2SlludmpHWnhDeE9WTW1pZlo4cWs5by1Gb2NyS0RnUmJvX3Y4eW5rSkJVWGV5OVlYQjZ2emNSbkpxYWJYQ04wcy1QWkNEMF9RbmhLOG15aDdLTmctaDlRUTBkdC1FcmRQdzE5VjlVNGJ5WHUyazdoZHNic1FVczhoWFJvWjJxc3NsbWNzeDdOXzRtY1pUeHB4ZEdKcVJyeThBalFzVVJiR2JEZEN1NTVMUTg1dmV5TjFURm1kWXNCa2otVnFlUWE5VTh5ZHR3WU5WbmpVbUJzUmxjb29wNFo2Sm9FcG54anAzQ2Ziam9YeEFLRnZ5bmtrZTZXb2NiSzh0a1hJd0YtMA?oc=5"
+  },
   {
    "title": "的士司機在乘客面前粗魯連丟7件行李 網民熱議：的士車隊態度咁樣？｜網絡熱話",
    "source": "TVB",
@@ -101,13 +108,6 @@
    "date": "12-29 06:35",
    "iso": "2026-12-29T06:35:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RZnhVaDlQcU13a1hDNHpxWDJPS3pGZEZnRHgtbEZWdWY5XzZ5VWMzbEdtYTVjaFdBRUlMaXJkd3U5LTVDQ2V2aVAyLTJ2YWIxLUYtVHN2TGxqei1WcTBTYUFR?oc=5"
-  },
-  {
-   "title": "跨年城巴安排懶人包 B13S通宵往皇崗口岸 開篷巴延至凌晨12時半",
-   "source": "香港01",
-   "date": "12-29 05:08",
-   "iso": "2026-12-29T05:08:49+00:00",
-   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOMktlM3VaWUdkcVRBT2gzQXhfSTdiV1hTM25aYno2VjlMTWEtZTRYUmt1YUlTaFlWUUd3OTAzZnJSa3BYdHk4b1hNdFBmdWNPMS1FRWEzWjNlRWI0MDhSRjhaUnFjOG1Lc1ZLVHVONThENDlxYUswN01pdGRyMjl6U21XUnZaTzBlMVNhRWtQc25BZ0M0ZmI3ck9WTUd0R2xfN1RvVnFtMnFWOFN5LUNLZ3E4RHNXQ0YwNFVIX1d0dzVLQmpsOWNjeDIzckk0Vy1laGVMMzV3QkxjWWxLeU9aMzM2UVhBdnF5UE9HVVFFZWVseGEtWlR0VG1HWENRVll3ckZJX3prbVpXOUt3VnAzYlhNZGs5ZVdlWXdRLWotQlJ3TzdqWmZMY3p6dkFQQ2lIak4yR0pURlpERmRwZmhKUGVZVFpiRVNfUUJNTndFS0gzUFEyaXdnVE13RU5IU29LQUFKSlBUNEliaXFqaEN4OGhoYWRQZkYyT3NLYndPTENsaG80YlI4eUxLdWg5UndwRjVFVDZjX1hHMlh6UjdCX2ZXTmhxaHRqUEF4Wg?oc=5"
   }
  ],
  "ok": true,
@@ -119,14 +119,14 @@
    "level": "ok"
   },
   {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
-   "level": "info"
-  },
-  {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
