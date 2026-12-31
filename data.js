@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-31T09:01:39+08:00",
+ "generated_at": "2026-12-31T14:38:55+08:00",
  "date": "2026-12-31",
  "weekday": "星期四",
- "clock": "09:01",
+ "clock": "14:38",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,78 +43,78 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 21,
-  "humidity": 92,
-  "wind": 6.3,
-  "code": 51,
-  "desc": "毛毛雨",
-  "tmax": 23,
+  "temp": 24,
+  "humidity": 78,
+  "wind": 9.2,
+  "code": 2,
+  "desc": "局部多雲",
+  "tmax": 24,
   "tmin": 17,
-  "pop": 75
+  "pop": 88
  },
  "warnings": [],
  "news": [
   {
-   "title": "深圳地鐵元旦延時最遲凌晨2點 兩口岸延長通關時間",
-   "source": "堅料網",
-   "date": "12-30 14:46",
-   "iso": "2026-12-30T14:46:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQSTZJSEw4OVkwY3g0ZkduNXgyLTlmZ2FXMERBTzktQ0hHX2VxTXVaSjFlTUt0N3hmblp4MFdoX3VIeUZlbzhBVFV6a1BXdVdyUVdzQ1lONHY0dW9DaHNvRXBvNnBaZ0hURk8wNEM2RUN2dUJHSUFDblBETno2QTl5WVRxR3VqTEVBbm1ocmZUUkRfWndqZkJ3NHo4bWNIN3FzblhFLXN4Q04wbzhxVTNJY3c1MEhrNUQ1ZDFYaEJyTkFZUXlvMEVNYXdSNDNzN0JBLTVGc0hOcXJEMWJ5NllvMEZFdk1HSHVPRkpjU19iQVZHV092cU5hNUEtOWZXV0J4WlJqcWNYMndrUFp4RjRLcGRWZFAtYmhEUzFMV19sWmlzRXVuZ3I5UkxZMUhXLXRURkRHTEcxVlVmN3E2elJtdThiMVEtLTVRZGN6Ujk4N2F2NzJmOWhYYTJxcFVXN2hPVVJycC1qV2M5MkQ3ZVU4OTZQd3pCN2FCRU11MDdSZHJkb1Q1MGhGYXZjWFVVaUc0N2ktUHI1WjBISDFzRlVxaGpWd2FFLXcwQUp3TkVHUmVqR19kdmRQdTlFV1NPSWlTRmxpcFNLNk9YS2lOQk5WMl9GaVdTcGZqUUhSQ05EVzE?oc=5"
+   "title": "除夕倒數 政府提醒預早計劃跨境行程 切勿乘搭非法白牌車",
+   "source": "on.cc東網",
+   "date": "12-31 05:56",
+   "iso": "2026-12-31T05:56:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXFLeFQ0dm9BdTdjZE0xVmw5azFBTzdVRVNDSTRZNm9zRHI5VTVJbV9laDlEb0FEN3p3eVJQUjQ4Q1VLRnp6TlloNmdhdmptUV9OVnRPcHd1elZQX25zVkxKSXlINHQ4Z2lVVFpZYUx5c001Vmx4a0s1QXQwRWdqUEV6RzNCM1VJSXJJ?oc=5"
   },
   {
-   "title": "八分鐘本地新聞重點｜啟德郵輪碼頭換營運商／社區藥物名冊／男童染甲流危殆",
-   "source": "TVB",
-   "date": "12-30 13:04",
-   "iso": "2026-12-30T13:04:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPdENjbWN5R3pKVkswVHNDckY3ZTg1dHBLS2R0T25wS0Z0aWkxT19VOW1BVWFTUTM5WmhLYmkta0ZwOHRZTDE0VUpkbGpPNVFVb0RCczdHaWl1ODlHRnBOX2MycmRNYTZqT0FVRTZsd0o4bDJkRHVFOWZzRFpDd01WY1dRTVV5Nkx4TVByLS1rWmNua2hfLVR1c1VfTFRTUHV0WnRoc2ZHTDA4TEl4TDZneGFpVTdzQTkwRlNFWlZWcVU5b0Nvcl85WUtQa0FtSUtKZW5WTE5FU3FqWkxraDY1NGRXQ3dnSG5QY2pyY3hiUjBCT1dmYmZLUlhwc2JMb19BLTdGLVVkc29YZF9ycE1XTWt3QXNXZkU4LW9ValJsaXI0Qlo1aUo4UldQMDNWZ3hxUUhreUlBWGxYcVVKTkNXSUVYTWJlNUswRzZwUEhBc3pkMnc4YmtCa2YzMUNzeWcxWDVBWjBITDVQeXpoU3JWN21YYjdER1BRdVEyb1plTFZxUVlxUjhVS2dEUno1VWxIejgzenRKaU1qYWdNWVRUWHpRUC1xb0o5M2w5ZEpyUzhMV1NaMXVLSmxzSDF1MEZwUXVHVTNsRQ?oc=5"
+   "title": "香港跨年夜羅湖口岸延至凌晨3時 深圳灣口岸24小時通關",
+   "source": "AASTOCKS.com",
+   "date": "12-31 05:56",
+   "iso": "2026-12-31T05:56:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjcjFQSkdxbkhBR3NMeFFTSFdvajFSNDBzMDcxdGUxMjJPbTZ2eU5ySl9uSGhOcEplSlNiXzZRSDA3dENRTUR6VnQtcmNtTmxrdTEzRDNOejlMaGg3VGo1dVM1QXBscjk2ZmtLY2VPbWwyQQ?oc=5"
   },
   {
-   "title": "元旦北上必睇！保安局「口岸通」2.0登場 新增8大口岸實時畫面AI估算過關輪候時間 羅湖/深圳灣/皇崗",
-   "source": "星島頭條",
-   "date": "12-30 10:04",
-   "iso": "2026-12-30T10:04:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxObkdGZkFmVDdKdGtoV3d1WWF3VkFYR2Zwdi1CUEZfQkVDY1c5TkREc3h4RlVDVGN1MUVyNHdSMk1aMnByanZVMkR3eGVpR2VXVi1kcTY0V294TE5fLTJJeUZrRTlXb0hCZDIyTnpWVWFQV2szQm9iZ3lxbU9pOE9YLXo2RTlHWlo2YzhsYnZpeWd1SkJHZjlpekcxVHoybG9ybGVIWGpKUjYxVFM3bVNHWE9IeUR2ODV3N2xwSVZuVDlnWUZxeDB1bm9pdVdHRGFKTXFFVTFHNjhrdGszNV9neVVlQWpONWhVbzhYOS1UWGc4QjNWSmxqUnlqRVh0M2dNRmtUaEZHblJjSHZFNXFMZnBUVDBKQXdMZDlHZ0F4V3RjMVVHVTA2Q0Rmb0pla2xobFN4NVFKQkVZb2RGQUV2SkZ1VVhHTlVDVE1wWFRTREtNeFJRUlM0a3Y0NC1SZkU1cnpnRmZvS1hmdEItVnc4QVh5WWEyZVhtaFFWRnpaS2poSGp3TmE1UGd0UTlaQml6ZjFvRURobkNsNll1RlpiOUtGQzlrY0JIYUpGYkNxakdDZEhCR1gxZWtOd0xvV0puYzBGbjd5dnV2QlB6Z2FSOVlRbGxpSUpSNkxPam0tTFUtSWhGSE1XVzgwNWJENHhqX3RQSXhzeVRHR25qMFpxNWRkaEpTdnp2ck9kTnNHdzdvU2hneUNPd3pBX1dqQldRb3I0SA?oc=5"
+   "title": "（有片）新皇崗口岸、無感通關、AI城市大腦 鄧炳強一個字總結2026年",
+   "source": "大公文匯網",
+   "date": "12-31 05:32",
+   "iso": "2026-12-31T05:32:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9remRoTEdybVVtS01WQVM1MzQwajBrbVY1OWxjcllQQ0FSRU52VlZpbGxoUHNxeUhqX2dFNklMYXR1RnZJdFE4YTF3Y0c5X3pvS1hxQXM5WGdqZ3NXWVRlQVNfZjJiajFFQUZfR1BFc1o?oc=5"
   },
   {
    "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
    "source": "香港01",
-   "date": "12-30 04:40",
-   "iso": "2026-12-30T04:40:41+00:00",
+   "date": "12-31 05:05",
+   "iso": "2026-12-31T05:05:46+00:00",
    "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5"
   },
   {
-   "title": "除夕、元旦交通懶人包｜羅湖口岸開放至凌晨三時 跨境交通加強服務｜一文看清",
-   "source": "TVB",
-   "date": "12-30 03:49",
-   "iso": "2026-12-30T03:49:57+00:00",
-   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPSl9Udl8xNFpjODZpT015TmxRN0hmR3hSNjVRSEtIeWtLOTktWXRNQTJpZURSZEpFYmp1Sk00cE0yaXVSbFpFUDVBNVNuSVZMTUdocVBHRE1SQk9QNERoWmVRRTNLZXBlbHlCVmVHbW15QmhOOU80VWJfaGV1T09zXzJZRUpWX3B2U2FSYXUta1ZIWEs1TEdkNWdJcURKR2xSdzFfOWpEQ3IwRF9kMmFvTE1IS3ZQZ2RVajRmU0RtQWE2UEZCc1d4NGRveDVSNFJVdzd0QmtuTzlfN3QwNnNON3VaRE9Ba0hteUhOdi1XeDh2RHEzcEJzWWt2b0tMRlZCRFFxVHB2U3ZHSE9lVnFLcjRXR1gyNEhSaXp2aE1QUlBXQ3c4ZkFaM1RIMEVyZWZJUExOa29zdWJzbHJ1RkplRV9acjFnSDJad2hYVEJSNDJwQ0NGUzBvd1NRSnpWSUlRenRxTk9vWDNLeWdaUDFrRlpwaWFxeDBxbTQ1RElBNGpQM1RqWnh3Ri0yazdFZDk0dlhCb1JrZHRWNU95eVRMWFJoMVRIeDdfZjM4cENNNVZFcDc4QjA0U1AwMFBkZDN5MmNGNnNMYw?oc=5"
+   "title": "除夕倒數2027︱皇崗口岸周邊加派三倍人手 業界料凌晨1時散場高峰",
+   "source": "am730",
+   "date": "12-31 04:33",
+   "iso": "2026-12-31T04:33:26+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPd09xbHk2ZzBmY2x3WXdDaUt1Qk02U09JdzdmOG95MEhUREVqMFBfaVVyZldpSktkYmtWYzR5cXd5Zl91Zi1zWEVuckthd0kxdEFhaHE3Mk9VaGExMTA3TXVGcVJRYkF2QmU3bExjMmNaS1dyMzE1Y3dNRm1Bc2VTamZybHNnMU11ZGdhRnprWm5qNTJhZ2RZcnRGWGNqbTF3akpvMGZKbTczeFJOS18tckdKemt2R1BGSEtoaUNnRTVjTEFXUFF0V3RQRFBaZVpsTHBmNHBvR2doZkRtelRZVWJNcnE2b2VpZ1dNWFRfVVpBYnhSSzQ3b0NXLVpaWkNONGV5eDZCMFY5bXRPSEtCSGlmdHVaVjZ5WDF0XzlmNHU2cEU3MmxXcG81bjFQNHNpQnh5Rk5LSWxPZjZLVWp1T044eGdUUS1uZTJVMk9haUtaajJBZk5YdTZsNkQtUm1uaWxXQUVmQ2txaC15R3duNEhudUdDemIzUGI4LXRHVk41R281SXV4Wl8xbEFNMEF4aHp4b1UyZ2FWQW83YzltVy1Mbw?oc=5"
   },
   {
-   "title": "元旦跨境交通安排出爐：羅湖口岸延至凌晨3時深圳灣口岸通宵通關- 灣區生活",
-   "source": "香港文匯報",
-   "date": "12-30 02:34",
-   "iso": "2026-12-30T02:34:09+00:00",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90cVdCcmlxQVhCX3AyNHR4LXYyRFhaWHVmU3ZZZ2JhbkFTeWlqQTBPVWY4cF9NUWJLV3VLMkFacW9uVThhU01LbERJWDVFZENfYUttaE0zSUdGTHhKeERtSVhHUDdkNkVpNmpxaEUzTDNOaUNIaUxF?oc=5"
+   "title": "除夕元旦｜運輸署料凌晨1時跨境高峰 深圳灣、羅湖延長通關可分流皇崗壓力 - i-CABLE",
+   "source": "i-CABLE",
+   "date": "12-31 04:31",
+   "iso": "2026-12-31T04:31:18+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNRDVwLXBSYzZyQmpIY3NXYTE3bHFQaENpQ1hlNkg4U2Q0cHJ5SktVYWIzbEIweFIyVjF5Vl9FS21URnFUcnlZMUg4ek0wOGF0Y0pqTk0ycy1vaFB3MmNneFJLNGthdnU0VVctaWZvektKSkpfd3E4VFdXaDY5R25UYndiUXJpaC1yRmk3ME8wM2dFY0ZNdi1vOEVUNzVwY0twTzNMQUZFRWU0YjIxZ0JpVGpORlFTVjRJNmJENWJ5Njl1aDZ5Vnk0MFpKSlVPVEg3bGFaT2hPOHFlX0lSR1UzZkNwcXRKdTZJbGtNWWp2V0p3eHphalpJRXZHUnA3ZVFtbWRvLUlDZXV2eHg5MzloNWZWVlJuZUZCUWMyeGk0TVgzaUVQYmdKQVdUQ3k0MVF4bmlTbDRsTkdrZzVtbjBtTUU5MW93VmFnYzV5NFVKWGs2N0tKYXJsam1ZcHRzbTRE?oc=5"
   },
   {
-   "title": "政府料周日下午至傍晚為回港人流高峰 籲避免繁忙時間出行｜附公共運輸服務安排",
-   "source": "TVB",
-   "date": "12-30 02:26",
-   "iso": "2026-12-30T02:26:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPV3YzWGRSTjI0dHRUcjlUREZDekJMVFROcmp0NnF4eDlWakJUdUtNVThpT2ZvODRpdnRUMmVmR2xGYnpGNVh6OUVKYWNTY2Jna29nMnlGTks2NkY0ODVUUjBBNmJqZ2pHOUZOa2ZFbWtReGhrSmpvZ2NoSG1PQ0xCdi0yeDJvcVJTaUsxTjRMM0JGUXRLaGJpMmY0ZzJrQUhaLUp6TGVDN1RfeXJ2Rjdjd2VBcnR0LVhiMkJzbzNRTXpDeFdvWG5uOEFWSUFBUjNLWkI5TzZHdkYyWERhM3NBVHZUVHBhcDF3ZEZRS3NTMXpMTEFyUHFSWmppWjF3TkU4WHJhdEQ3NS01WFJ5OFRFWmFQRVpIaVdqX01oU2JyNWlUdHRmcmYtaTUxUmF3cktvdnlJdXMxNVh1V2QweTRYcnoydkMzcmpPZGtpS2tuY0VYZ3BqUE9WYk9jb2hEWGp2RnIxRmsydlhhX0tNVEpIWmNmMmEzNTJmY1pDQ0tSSGtRWjc3U0ZkQVdXY0NMREI1QmpvSUVadnlkWWJ0VlkxMlNOS293NjJlekJya2RFZFpQMk54QkthLTJjMU4yM1htUFIyR0hBT0VHclhodXpjS0J1U29rNlcxQllnd0ducmUwZ1pheDBsNUo1OA?oc=5"
+   "title": "運輸署於內地社交平台提醒跨年倒數留意尾班車 不要坐非法黑車",
+   "source": "香港電台新聞網",
+   "date": "12-31 04:07",
+   "iso": "2026-12-31T04:07:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NY0RHZVA2Y2RnVmVRdkNOV0pGbVVjVDJoRGtKOW5MTDlpQ21GOUtNenJlbk5jZlBiM1RqelRjWEdSS2d4ZmNvR2QzT0ptdWNaWDNiQWlpTVR2SEx3Z0VsZjVKYXE0N2lhQ1FzT2dmZw?oc=5"
   },
   {
-   "title": "城巴將於跨年夜加強路線服務 皇崗專線無縫連接晝夜",
-   "source": "www.hkcna.hk",
-   "date": "12-29 07:50",
-   "iso": "2026-12-29T07:50:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9leU9nRUppc1h0czExYkw5WlZ4czR0elRBRkc4cWM5eExSNkFJQXdlTExFM0gwc0tBVTA1cG8tdW9oSUFOdnRWa0Q4OUM4LVdEZnM4TlpXOEZ5M29tZ3VKNXFEZU9VVzQ4NEhiZ2VvQQ?oc=5"
+   "title": "除夕元旦跨境交通｜料凌晨1時迎散場人潮 皇崗加派三倍人手疏導",
+   "source": "東周刊",
+   "date": "12-31 03:41",
+   "iso": "2026-12-31T03:41:52+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNdFVscTV6TzNaekZOLTFGYXJmRWFJTDd0OFhTTldfeTJHQlhLZFBfdFN5Q0dPZ3A0VTFlRmhmQTJLRmJIbUI4QkhPU1dTZjJOU1Q2cldfZ2NrWUdrRXJ5djN2SUtsbjhvM0IxUzRabWJvRkZNMWIzcHNQUFEwNTl3d0VNNHRTc0lOajdvU0I3ZEVFamtuTDRJd25hOFA0NzRKa3hYY3RVdE9nN0pyNlRudTRSS0VvOHpvSlhvaE00T3pDLUh6N29XU21kVmxlajhMQml5T0toc1o5b1UzVVd6Y1J6eDRpajlKVnRjSzBlcnZZaXpGNG05Ny1lclZXUDdRRHFJMTFiTThOODlSNWdISFJIR1c5a0FVbmhCeUNKd1lxWXZsd1pILUs5UVVjbEVoMzJVeDBGbl9fckg4d05Zck4tRzhNQ3pDdllzZHQxWkloY2syWlBBLXFZT0dUaDNneEgtZklvTzJXcEdMZ3dnTWhOTFBUN0hVeWRmQkdJUGtwUFk1RlVPMXJFbE02Z3pGaU9keWpzUWw2Q3FXWkFPenFR?oc=5"
   }
  ],
  "ok": true,
  "vehicle_events": [
   {
-   "t": 1798605641000,
+   "t": 1798693546000,
    "s": "香港01",
    "ti": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間"
   }
@@ -127,13 +127,18 @@ window.HGP_DATA = {
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 75%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 88%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
