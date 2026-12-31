@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-31T15:22:59+08:00",
+ "generated_at": "2026-12-31T15:29:10+08:00",
  "date": "2026-12-31",
  "weekday": "星期四",
- "clock": "15:22",
+ "clock": "15:29",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -54,6 +54,13 @@
  "warnings": [],
  "news": [
   {
+   "title": "北上注意｜元旦羅湖深圳灣口岸延長通關 一文看清各口岸客流高峰",
+   "source": "香港01",
+   "date": "12-31 07:21",
+   "iso": "2026-12-31T07:21:44+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOMkdRUVphYWFzR3BDN1lMZGswUjJQUGZLdUJMVEV1UUwxTnZoV04yb1B1OWJLTFV4NEFqM2duem9TMEJQT3JoQ09Vck83MVlNUUVBTm5pRG1oN3FCdHZsTDZvbEtBV3hLTnJJWnZYOUUydzdFREp5bWdrMlVjcTl3SmZSdFZEeEtjeU9qcUpraGtiRWF4b3FzOWRmTl9OX0lYdjFjUHlUWlRIZzJyLTBtNTVMMnhhb1p5WW1YUmhIUVpOSVJBTDFZZ0g0bVNNRVl5Q3c4N1ctXzJWU29yNHZmdE1oeWY5Z3pvWUQ1eVB5UFRnVWo5ci1hTzZiRmV1cEhwUE5qaXN6ZlBZTDFwRk96RC11WmZRWkRJUG1zdGJmUEk1OHlGUVZlQ3UzQzJGRW1sRjF5OHlMaXFRaVdNZHdQU2FmejRacUVGLUF3YkxnczVHb1RSLVRBdHkyUTFCYkRpU1R0VlVtVlJsbkYwQUw0aGt6Z0JtSzFXRUNwRVViUTZEQVpzRnVsRWstc2ExY0plWVY5RTJBa0pFUkxXNGczWExUNzBjd1d0ZGMxUWdVa196a2t4cHl4Z0MzR2ZmT2d2WFJmckFMWmI?oc=5"
+  },
+  {
    "title": "除夕倒數 政府提醒預早計劃跨境行程 切勿乘搭非法白牌車",
    "source": "on.cc東網",
    "date": "12-31 05:56",
@@ -101,13 +108,6 @@
    "date": "12-31 04:07",
    "iso": "2026-12-31T04:07:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NY0RHZVA2Y2RnVmVRdkNOV0pGbVVjVDJoRGtKOW5MTDlpQ21GOUtNenJlbk5jZlBiM1RqelRjWEdSS2d4ZmNvR2QzT0ptdWNaWDNiQWlpTVR2SEx3Z0VsZjVKYXE0N2lhQ1FzT2dmZw?oc=5"
-  },
-  {
-   "title": "除夕元旦跨境交通｜料凌晨1時迎散場人潮 皇崗加派三倍人手疏導",
-   "source": "東周刊",
-   "date": "12-31 03:41",
-   "iso": "2026-12-31T03:41:52+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNdFVscTV6TzNaekZOLTFGYXJmRWFJTDd0OFhTTldfeTJHQlhLZFBfdFN5Q0dPZ3A0VTFlRmhmQTJLRmJIbUI4QkhPU1dTZjJOU1Q2cldfZ2NrWUdrRXJ5djN2SUtsbjhvM0IxUzRabWJvRkZNMWIzcHNQUFEwNTl3d0VNNHRTc0lOajdvU0I3ZEVFamtuTDRJd25hOFA0NzRKa3hYY3RVdE9nN0pyNlRudTRSS0VvOHpvSlhvaE00T3pDLUh6N29XU21kVmxlajhMQml5T0toc1o5b1UzVVd6Y1J6eDRpajlKVnRjSzBlcnZZaXpGNG05Ny1lclZXUDdRRHFJMTFiTThOODlSNWdISFJIR1c5a0FVbmhCeUNKd1lxWXZsd1pILUs5UVVjbEVoMzJVeDBGbl9fckg4d05Zck4tRzhNQ3pDdllzZHQxWkloY2syWlBBLXFZT0dUaDNneEgtZklvTzJXcEdMZ3dnTWhOTFBUN0hVeWRmQkdJUGtwUFk1RlVPMXJFbE02Z3pGaU9keWpzUWw2Q3FXWkFPenFR?oc=5"
   }
  ],
  "ok": true,
@@ -136,7 +136,7 @@
   },
   {
    "tag": "車流",
-   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "text": "近 36 小時有 3 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
    "level": "warn"
   },
   {
