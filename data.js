@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2026-12-31T03:38:32+08:00",
+ "generated_at": "2026-12-31T08:11:33+08:00",
  "date": "2026-12-31",
  "weekday": "星期四",
- "clock": "03:38",
+ "clock": "08:11",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 19,
-  "humidity": 97,
-  "wind": 8.4,
-  "code": 2,
-  "desc": "局部多雲",
+  "temp": 20,
+  "humidity": 96,
+  "wind": 7.6,
+  "code": 3,
+  "desc": "多雲",
   "tmax": 23,
   "tmin": 17,
-  "pop": 65
+  "pop": 75
  },
  "warnings": [],
  "news": [
@@ -92,16 +92,9 @@ window.HGP_DATA = {
   {
    "title": "除夕、元旦交通懶人包｜羅湖口岸開放至凌晨三時 跨境交通加強服務｜一文看清",
    "source": "TVB",
-   "date": "12-30 03:30",
-   "iso": "2026-12-30T03:30:00+00:00",
+   "date": "12-30 03:49",
+   "iso": "2026-12-30T03:49:57+00:00",
    "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPSl9Udl8xNFpjODZpT015TmxRN0hmR3hSNjVRSEtIeWtLOTktWXRNQTJpZURSZEpFYmp1Sk00cE0yaXVSbFpFUDVBNVNuSVZMTUdocVBHRE1SQk9QNERoWmVRRTNLZXBlbHlCVmVHbW15QmhOOU80VWJfaGV1T09zXzJZRUpWX3B2U2FSYXUta1ZIWEs1TEdkNWdJcURKR2xSdzFfOWpEQ3IwRF9kMmFvTE1IS3ZQZ2RVajRmU0RtQWE2UEZCc1d4NGRveDVSNFJVdzd0QmtuTzlfN3QwNnNON3VaRE9Ba0hteUhOdi1XeDh2RHEzcEJzWWt2b0tMRlZCRFFxVHB2U3ZHSE9lVnFLcjRXR1gyNEhSaXp2aE1QUlBXQ3c4ZkFaM1RIMEVyZWZJUExOa29zdWJzbHJ1RkplRV9acjFnSDJad2hYVEJSNDJwQ0NGUzBvd1NRSnpWSUlRenRxTk9vWDNLeWdaUDFrRlpwaWFxeDBxbTQ1RElBNGpQM1RqWnh3Ri0yazdFZDk0dlhCb1JrZHRWNU95eVRMWFJoMVRIeDdfZjM4cENNNVZFcDc4QjA0U1AwMFBkZDN5MmNGNnNMYw?oc=5"
-  },
-  {
-   "title": "除夕夜羅湖口岸延至凌晨3時深圳灣通宵運作1·3下午料迎回港高峰- 要聞",
-   "source": "大公文匯網",
-   "date": "12-30 03:18",
-   "iso": "2026-12-30T03:18:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IaHRST2dSUWVmbXJsNm1uY2xic05CUnpYUUszMnBYR21FRnhfZFdMdTc4RXprdzlCMVJ2Y2NIQWtZTVVQT2oyYmVMODNGb0NLNmY0THRaazk2Z3d4V1JMb29EdXdQcUVLV29NUU9uTnQ?oc=5"
   },
   {
    "title": "元旦跨境交通安排出爐：羅湖口岸延至凌晨3時深圳灣口岸通宵通關- 灣區生活",
@@ -109,6 +102,13 @@ window.HGP_DATA = {
    "date": "12-30 02:34",
    "iso": "2026-12-30T02:34:09+00:00",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90cVdCcmlxQVhCX3AyNHR4LXYyRFhaWHVmU3ZZZ2JhbkFTeWlqQTBPVWY4cF9NUWJLV3VLMkFacW9uVThhU01LbERJWDVFZENfYUttaE0zSUdGTHhKeERtSVhHUDdkNkVpNmpxaEUzTDNOaUNIaUxF?oc=5"
+  },
+  {
+   "title": "政府料周日下午至傍晚為回港人流高峰 籲避免繁忙時間出行｜附公共運輸服務安排",
+   "source": "TVB",
+   "date": "12-30 02:26",
+   "iso": "2026-12-30T02:26:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPV3YzWGRSTjI0dHRUcjlUREZDekJMVFROcmp0NnF4eDlWakJUdUtNVThpT2ZvODRpdnRUMmVmR2xGYnpGNVh6OUVKYWNTY2Jna29nMnlGTks2NkY0ODVUUjBBNmJqZ2pHOUZOa2ZFbWtReGhrSmpvZ2NoSG1PQ0xCdi0yeDJvcVJTaUsxTjRMM0JGUXRLaGJpMmY0ZzJrQUhaLUp6TGVDN1RfeXJ2Rjdjd2VBcnR0LVhiMkJzbzNRTXpDeFdvWG5uOEFWSUFBUjNLWkI5TzZHdkYyWERhM3NBVHZUVHBhcDF3ZEZRS3NTMXpMTEFyUHFSWmppWjF3TkU4WHJhdEQ3NS01WFJ5OFRFWmFQRVpIaVdqX01oU2JyNWlUdHRmcmYtaTUxUmF3cktvdnlJdXMxNVh1V2QweTRYcnoydkMzcmpPZGtpS2tuY0VYZ3BqUE9WYk9jb2hEWGp2RnIxRmsydlhhX0tNVEpIWmNmMmEzNTJmY1pDQ0tSSGtRWjc3U0ZkQVdXY0NMREI1QmpvSUVadnlkWWJ0VlkxMlNOS293NjJlekJya2RFZFpQMk54QkthLTJjMU4yM1htUFIyR0hBT0VHclhodXpjS0J1U29rNlcxQllnd0ducmUwZ1pheDBsNUo1OA?oc=5"
   }
  ],
  "ok": true,
@@ -126,13 +126,13 @@ window.HGP_DATA = {
    "level": "ok"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
+   "tag": "早更",
+   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "level": "info"
   },
   {
    "tag": "有雨",
-   "text": "預測降雨機率 65%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
+   "text": "預測降雨機率 75%，室外通道及上落客區會濕滑，提醒旅客及同事小心。",
    "level": "warn"
   },
   {
