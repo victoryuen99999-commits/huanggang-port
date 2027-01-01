@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2027-01-01T10:54:49+08:00",
+ "generated_at": "2027-01-01T17:51:35+08:00",
  "date": "2027-01-01",
  "weekday": "星期五",
- "clock": "10:54",
+ "clock": "17:51",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -44,8 +44,8 @@ window.HGP_DATA = {
  },
  "weather": {
   "temp": 14,
-  "humidity": 52,
-  "wind": 14.7,
+  "humidity": 59,
+  "wind": 9.4,
   "code": 3,
   "desc": "多雲",
   "tmax": 17,
@@ -60,6 +60,13 @@ window.HGP_DATA = {
   }
  ],
  "news": [
+  {
+   "title": "跨年煙花散場北上人流增多 皇崗口岸凌晨迎旅客潮 內地客讚交通暢順",
+   "source": "堅料網",
+   "date": "01-01 03:05",
+   "iso": "2027-01-01T03:05:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNTWVVVzhWMXZ4WjBmZVBCeDVxcWZaWlpFYUpjY252T0F4MWpwWWFORGlpZVVvQXNfRXBjRTFiZXF5dlJnWms2UlJGZlJRZzFnVmhVTXRqNGlaT0c1STFFZDVHeUczNUFxQjdXQTVkem9wT182Y1k1WXdMSTFJaWVZWnRpWjFzQnJKcGJoS2JhVU9QVFN4OEdnQlotM0NEWDNGTU9TNWJ5WlUzWHNORFNacEUtdU9qLTB0X2hQY291UUtJejJmMmxlbm1XNDlPYUdiSVhGX2JWRTFlcy1ibk1qTXpLMTV4QlIzUmpOUEJjQV9QMUhGRjlTT3FwenZMTXB5SkoyY3RhX1lmLWUxcG9kSjRRV2h6WENfVmg5Q0ZwTG1hdHZJem9oUDhVZXYtNGVhTktOaDJXRTV4V2VoM1JuNjJ5dVZGa19Xbm9Wd01rR0p4T2otWk50Ny1Oc2dZTWlWQzdtT1ZfcndtY01HYWN4QXp3T1ZWZm15cXhOMDY4endvZVVhWnJtSTg3eTVnSDA5Y3RmRFJzODNKdExZWUhsb0I2Z2ZoUXp1bldVOHhIOA?oc=5"
+  },
   {
    "title": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架車都係老友記惟平靚正有2大死穴…",
    "source": "星島頭條",
@@ -80,13 +87,6 @@ window.HGP_DATA = {
    "date": "12-31 17:22",
    "iso": "2026-12-31T17:22:11+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiRmVfeXpxOFMzandKYjlvT1RXeUhzTTVXcWE5elpFbkx2LUpNODZGaG1KbHFNNFgtbVNNZGJPZDFvVllPejlnNE5sMldlek5IRmRZSWZwNnpIUG53VFZLWU5FczdZalZBRUEtNFMtUkYyYVdJR2J6alRB?oc=5"
-  },
-  {
-   "title": "大家睇煙花要留意啦",
-   "source": "Facebook",
-   "date": "12-31 09:20",
-   "iso": "2026-12-31T09:20:41+00:00",
-   "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPSGtSNnZfM2RhSVE1cHc4cVo0RlFONnBaUC1BQVdmM2oybFVpQjRtX0Z4bXJ4akR0VmNxQWNtdnU4UV96ZG4wSF9GLTFOQl9qbkN5c0xnQUdJS2t4ZFB0dm5XVmY1aEprWUY5RFhyY211X3ZTY0x1d3E5RzVFUVcxcVRPSmRvRnZWRlRteEtIU1ZHR2RxQWpmZkV0Y1ZGYWRfVEN5NmhrLWRBQWQtNzdKQzlNNy1XUEVtRmMwSG9hbWppOUozdTVLeWJoTGI0WS1sOUE3dS03UWtUQm5HcW5sTGVwOVkwWFZLYk1jcmp6cjZ0VE51S2lBQnZOVmhDNjRYc2p3WnpiVld6OFhsR3g5Znh6eFFhWEI2ZVhZMlVkblQxd3E2YUxqdXVNZmhNY0NDNXZRMkc5NlplbzVCUzYtRVludFJsMTZUSXlBRk4zcjRNaTVuaEFNYWx2SWliZHNVYm9ra3k5OG1ZbVVwTlVyanBZdTJuSk5objJLQXk3V2hCNjFibmFuTUVXcnQ3VXdNTmlzS0c4c2JfOTViR01nbFpXcUkwckk?oc=5"
   },
   {
    "title": "北上注意｜元旦羅湖深圳灣口岸延長通關 一文看清各口岸客流高峰",
@@ -142,6 +142,11 @@ window.HGP_DATA = {
    "level": "warn"
   },
   {
+   "tag": "傍晚",
+   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
+   "level": "info"
+  },
+  {
    "tag": "週五",
    "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
    "level": "warn"
@@ -150,6 +155,11 @@ window.HGP_DATA = {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
+  },
+  {
+   "tag": "車流",
+   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
+   "level": "warn"
   },
   {
    "tag": "禁區",
