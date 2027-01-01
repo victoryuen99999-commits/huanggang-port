@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2027-01-01T18:41:40+08:00",
- "date": "2027-01-01",
- "weekday": "星期五",
- "clock": "18:41",
+ "generated_at": "2027-01-02T02:03:02+08:00",
+ "date": "2027-01-02",
+ "weekday": "星期六",
+ "clock": "02:03",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -14,28 +14,28 @@ window.HGP_DATA = {
  },
  "others": {
   "HYW": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "LWS": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "MKT": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "SBC": {
-   "arr": 0,
-   "dep": 0
+   "arr": 99,
+   "dep": 99
   },
   "STK": {
    "arr": 99,
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 14,
-  "humidity": 59,
-  "wind": 9.8,
+  "temp": 13,
+  "humidity": 56,
+  "wind": 12.1,
   "code": 3,
   "desc": "多雲",
   "tmax": 17,
-  "tmin": 13,
-  "pop": 3
+  "tmin": 11,
+  "pop": 0
  },
  "warnings": [
   {
@@ -60,6 +60,34 @@ window.HGP_DATA = {
   }
  ],
  "news": [
+  {
+   "title": "八分鐘本地新聞重點｜元旦出入境現人潮／慶回歸30周年活動／遊艇起火",
+   "source": "TVB",
+   "date": "01-01 13:46",
+   "iso": "2027-01-01T13:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPS1B6VGxzcXVKSEhFSEFnelFIOUJZZXNJMW9DVk95S0ozVmVBNWNjV3dzNWxzN1dRdlBscndha19RSml2dy1BRkMtTHJESExoYVJCbEJXOFdta2ZORFQ5eVA4bzBHcWdWblU3amFhVFg5RlBPVlN1MERMSWhZemRySTdaMnFCMWRuWmUxOVlpazVVNXdudDJRdU1CaDZUYXlDZ1lsVnlBZGtZTXk1RTFQV1lPV3F0VmJ2VXFzQUI2d2R0U25NbG1MUmNIVW5QX1VVbDdSbms5aHJqZGEwQVdEWEN1ck5rUlJETWJtWnVuaG5tMmFDVVBWQnd3UlNreFRGalgyZk1vU1lBUGJPQ1pza0E1VnV3T2l6bGs4TDRFaFZWMWZrQ1JZVHlzU2luU0lDN0JoS0JkRWx6RmIzbm5heC1lN1phaXFXSjZkdEpjYURqdVNkVTYxbmN3NTFMeU1jME82eWFtQ0x5eXFuV2loSFIxZ29oZmtGXy12M3RDYlVBQTg1ZDNtVExNaWYtWklQdG5yRjBwTUJUQQ?oc=5"
+  },
+  {
+   "title": "八分鐘本地新聞重點｜元旦出入境情況／慶回歸30周年活動／遊艇起火",
+   "source": "TVB",
+   "date": "01-01 13:46",
+   "iso": "2027-01-01T13:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQM1FoNTBaenIxMzJRbFdFSS1aU1hBOWNPdGRaa3VNWURIcmVidnVkT203bEhSemIyeDUyLVJ0S1pjUGtQcHZzVjYteUxoaDNtSXdoWnB3TlRRTlRhZ1Q0anFESDBfQ2RIZXpfRk4zTTFlUzJ3aEtvVnUyeE9aaWF2MVFybE54X2ZlalhqUmlNUHR0dlpncnJwamFuY2ktSTNMc19lMWVXUGZzeXFRdUNKZ0lvaHF3SHhBMXRnS3FmWGtwZ2xJN2lDM3dtdDVUMjhyVUJtbTJBSmljZ3NYcmVZVWVwMGJ4LWNrRVpNajdRMW9EQXlMR3pIblVrYWIwNTZLemFwbHpIWVY3OXVxYmpyRENPUUxSVjB2ZENpMlNJc3FpM2VNWjU4cEplNlhPYXdobVpVS0Jwc1RtTmhQMXBvTm1pbWQ2Nk9uTHFGckYtZmdlaFp3OXN4c3ZiNkxub24ybFpXd05FNzJkOWk4SEJtbWxuNGNVSnN6ekFMR0xKLVpuYWZmT0FFWVZjWHI1QQ?oc=5"
+  },
+  {
+   "title": "除夕、元旦交通懶人包｜羅湖口岸開放至凌晨三時 跨境交通加強服務｜一文看清",
+   "source": "TVB",
+   "date": "01-01 11:11",
+   "iso": "2027-01-01T11:11:36+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPSl9Udl8xNFpjODZpT015TmxRN0hmR3hSNjVRSEtIeWtLOTktWXRNQTJpZURSZEpFYmp1Sk00cE0yaXVSbFpFUDVBNVNuSVZMTUdocVBHRE1SQk9QNERoWmVRRTNLZXBlbHlCVmVHbW15QmhOOU80VWJfaGV1T09zXzJZRUpWX3B2U2FSYXUta1ZIWEs1TEdkNWdJcURKR2xSdzFfOWpEQ3IwRF9kMmFvTE1IS3ZQZ2RVajRmU0RtQWE2UEZCc1d4NGRveDVSNFJVdzd0QmtuTzlfN3QwNnNON3VaRE9Ba0hteUhOdi1XeDh2RHEzcEJzWWt2b0tMRlZCRFFxVHB2U3ZHSE9lVnFLcjRXR1gyNEhSaXp2aE1QUlBXQ3c4ZkFaM1RIMEVyZWZJUExOa29zdWJzbHJ1RkplRV9acjFnSDJad2hYVEJSNDJwQ0NGUzBvd1NRSnpWSUlRenRxTk9vWDNLeWdaUDFrRlpwaWFxeDBxbTQ1RElBNGpQM1RqWnh3Ri0yazdFZDk0dlhCb1JrZHRWNU95eVRMWFJoMVRIeDdfZjM4cENNNVZFcDc4QjA0U1AwMFBkZDN5MmNGNnNMYw?oc=5"
+  },
+  {
+   "title": "元旦假期首日截至今早10時 逾29萬人次出入境 抵港內地客逾5.4萬人次",
+   "source": "堅料網",
+   "date": "01-01 04:31",
+   "iso": "2027-01-01T04:31:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQZkwwWTI5OHdnNi0wOHF6REdBcFc3ZHVRMUhDMUczNVVlNXUySVZ0NXlCYjVEaEtwcEdKdXFJUmcyci1HQ1c3VTRxaEk2bmpCZW9VamxBQmJRY0xjWTV4THFuWVFEXzZIeks0MWVOZEM3eDVYRExSWldjQWQ4SXYtM1pTWVdJVFdtaEJyd0NQMHNsaksxQTZPUkJvT2dMVnhEa0tFTnN2VWUwZ1Z3YUZwenF3VEV0QnNVTTdWWTB0MEJsQTEwZHd6LVNQWTFoQmg4WVVjVllEalNxSlhLNGFra2dIVTR0UTRsdmVoYUFPNVZLR1hpZHFFLVFZa2xfNjhoMjg1SjFxcXZsNHpvUER4S2N6M3JUMUVQdnJBNkpvQXJRaW9iTWdhMVV4VVRvbEQ1ZXF6bDBpV19NVExxWk9hUVMyaGFYMnRub2N2UmkzN2FPTXFJWDU0UWdNd0dUQ2dmVExXMXBkOG9YU0dJNGRIY1BKX3h6RHBpQnlGeUpHRDNqbDRRcWNGM3g4SUxQOW02Rm00RnBBbUxSRW5sWUhVLUV1RVVRN2ZqeHplTUhRMFNScldPZzA2akVEUzA1eEFqRVVycHlDWG9SVnQ0eGQ0V25DZkl6SU4ybnBNNG5zNU4wb0NISV9GM0toU25qbTgtSnZtdFFmM0taRkE?oc=5"
+  },
   {
    "title": "跨年煙花散場北上人流增多 皇崗口岸凌晨迎旅客潮 內地客讚交通暢順",
    "source": "堅料網",
@@ -87,34 +115,6 @@ window.HGP_DATA = {
    "date": "12-31 17:22",
    "iso": "2026-12-31T17:22:11+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiRmVfeXpxOFMzandKYjlvT1RXeUhzTTVXcWE5elpFbkx2LUpNODZGaG1KbHFNNFgtbVNNZGJPZDFvVllPejlnNE5sMldlek5IRmRZSWZwNnpIUG53VFZLWU5FczdZalZBRUEtNFMtUkYyYVdJR2J6alRB?oc=5"
-  },
-  {
-   "title": "北上注意｜元旦羅湖深圳灣口岸延長通關 一文看清各口岸客流高峰",
-   "source": "香港01",
-   "date": "12-31 07:21",
-   "iso": "2026-12-31T07:21:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOMkdRUVphYWFzR3BDN1lMZGswUjJQUGZLdUJMVEV1UUwxTnZoV04yb1B1OWJLTFV4NEFqM2duem9TMEJQT3JoQ09Vck83MVlNUUVBTm5pRG1oN3FCdHZsTDZvbEtBV3hLTnJJWnZYOUUydzdFREp5bWdrMlVjcTl3SmZSdFZEeEtjeU9qcUpraGtiRWF4b3FzOWRmTl9OX0lYdjFjUHlUWlRIZzJyLTBtNTVMMnhhb1p5WW1YUmhIUVpOSVJBTDFZZ0g0bVNNRVl5Q3c4N1ctXzJWU29yNHZmdE1oeWY5Z3pvWUQ1eVB5UFRnVWo5ci1hTzZiRmV1cEhwUE5qaXN6ZlBZTDFwRk96RC11WmZRWkRJUG1zdGJmUEk1OHlGUVZlQ3UzQzJGRW1sRjF5OHlMaXFRaVdNZHdQU2FmejRacUVGLUF3YkxnczVHb1RSLVRBdHkyUTFCYkRpU1R0VlVtVlJsbkYwQUw0aGt6Z0JtSzFXRUNwRVViUTZEQVpzRnVsRWstc2ExY0plWVY5RTJBa0pFUkxXNGczWExUNzBjd1d0ZGMxUWdVa196a2t4cHl4Z0MzR2ZmT2d2WFJmckFMWmI?oc=5"
-  },
-  {
-   "title": "香港跨年夜羅湖口岸延至凌晨3時深圳灣口岸24小時通關財經新聞Financial News",
-   "source": "AASTOCKS.com",
-   "date": "12-31 05:56",
-   "iso": "2026-12-31T05:56:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2lLSnV3dmEweGlqY0VVODVhRC1XQWJhNFM5bDZhdmswU1c0emFpYnp2dFh4c3FKWDVYUThfMjZjRXVfVmFfTlo1ZHBlMFRpaUdrNWc1bXA4Q2FXQzAzTnNvTXBuWFpuM0lRdTFFbURaWTllYjJ5MDB1emlLTXhEeWZmRUY4QkE?oc=5"
-  },
-  {
-   "title": "（有片）新皇崗口岸、無感通關、AI城市大腦 鄧炳強一個字總結2026年",
-   "source": "大公文匯網",
-   "date": "12-31 05:32",
-   "iso": "2026-12-31T05:32:42+00:00",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9remRoTEdybVVtS01WQVM1MzQwajBrbVY1OWxjcllQQ0FSRU52VlZpbGxoUHNxeUhqX2dFNklMYXR1RnZJdFE4YTF3Y0c5X3pvS1hxQXM5WGdqZ3NXWVRlQVNfZjJiajFFQUZfR1BFc1o?oc=5"
-  },
-  {
-   "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
-   "source": "香港01",
-   "date": "12-31 05:05",
-   "iso": "2026-12-31T05:05:46+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5"
   }
  ],
  "ok": true,
@@ -123,11 +123,6 @@ window.HGP_DATA = {
    "t": 1798765254000,
    "s": "星島頭條",
    "ti": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架"
-  },
-  {
-   "t": 1798693546000,
-   "s": "香港01",
-   "ti": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間"
   }
  ],
  "tips": [
@@ -142,24 +137,19 @@ window.HGP_DATA = {
    "level": "warn"
   },
   {
-   "tag": "傍晚",
-   "text": "雙向高峰：出境（北上）與入境（返港）同時加壓，L2 候車區最擠。",
-   "level": "info"
+   "tag": "夜更",
+   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
+   "level": "warn"
   },
   {
-   "tag": "週五",
-   "text": "每週最擠時段之一（晚上北上），通宵巴士及跨境巴士都會排隊。",
-   "level": "warn"
+   "tag": "週六",
+   "text": "早上北上、晚上返港雙高峰；落客區與上客區容易同時塞。",
+   "level": "info"
   },
   {
    "tag": "通告",
    "text": "口岸相關新聞 8 條，見「口岸新聞」。",
    "level": "info"
-  },
-  {
-   "tag": "車流",
-   "text": "近 36 小時有 2 篇報道提及口岸擠塞／高峰：上落客區與 L2 交匯處屬樽頸位，建議按現場情況提早分流。",
-   "level": "warn"
   },
   {
    "tag": "禁區",
