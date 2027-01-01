@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2027-01-01T17:58:07+08:00",
+ "generated_at": "2027-01-01T18:04:22+08:00",
  "date": "2027-01-01",
  "weekday": "星期五",
- "clock": "17:58",
+ "clock": "18:04",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -45,7 +45,7 @@ window.HGP_DATA = {
  "weather": {
   "temp": 14,
   "humidity": 59,
-  "wind": 9.4,
+  "wind": 9.6,
   "code": 3,
   "desc": "多雲",
   "tmax": 17,
@@ -60,13 +60,6 @@ window.HGP_DATA = {
   }
  ],
  "news": [
-  {
-   "title": "元旦截至早上10時逾29萬人次出入境 內地訪客逾5.4 萬人次",
-   "source": "巴士的報",
-   "date": "01-01 04:01",
-   "iso": "2027-01-01T04:01:38+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQMEp1NDl1SzNjNl85UWFFQm1ieVpsemtYaXB1alhMaGZLbXl5c0ZTblRXcDAxZm1hRWhDUG5MZHQtR29vM0RRNVh1VDVPN21Bd1lfdC1XdjlFZ3Q1MDdSSkVKWnVOTldxYno1N21XdEpnNjdOZ3Zkb2hEQWdMTGlOZnRxZVg1Qjk0RUh4MUFKc2dtdDRjZWEtNHJYNTd5aXBuRlplTEdXWXJKamZIMTQxcGFGVzlVNUtOTTIxbnpXejlVcFlsVWhwb191RWRpUHk3N0N4ZVFOQk9pWnJJQXdXcGRZTjFIenN0dXdFYnBfS2txdjg5M29fYnkyVk9SZDh6M09FOGV3OUdfWVAtQUpVOHlvSV8xazVxWWNScmxVX1JmNngyNG0zU1lRXzdlbDVsS2RObGZiZ004bGs3VW5ZWEtNV3BoTkYyWEJmcUttdlR2T2NHak84WDB6ejBlc0xiLWNPQlRCRC1NcXZ5?oc=5"
-  },
   {
    "title": "跨年煙花散場北上人流增多 皇崗口岸凌晨迎旅客潮 內地客讚交通暢順",
    "source": "堅料網",
@@ -103,18 +96,25 @@ window.HGP_DATA = {
    "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOMkdRUVphYWFzR3BDN1lMZGswUjJQUGZLdUJMVEV1UUwxTnZoV04yb1B1OWJLTFV4NEFqM2duem9TMEJQT3JoQ09Vck83MVlNUUVBTm5pRG1oN3FCdHZsTDZvbEtBV3hLTnJJWnZYOUUydzdFREp5bWdrMlVjcTl3SmZSdFZEeEtjeU9qcUpraGtiRWF4b3FzOWRmTl9OX0lYdjFjUHlUWlRIZzJyLTBtNTVMMnhhb1p5WW1YUmhIUVpOSVJBTDFZZ0g0bVNNRVl5Q3c4N1ctXzJWU29yNHZmdE1oeWY5Z3pvWUQ1eVB5UFRnVWo5ci1hTzZiRmV1cEhwUE5qaXN6ZlBZTDFwRk96RC11WmZRWkRJUG1zdGJmUEk1OHlGUVZlQ3UzQzJGRW1sRjF5OHlMaXFRaVdNZHdQU2FmejRacUVGLUF3YkxnczVHb1RSLVRBdHkyUTFCYkRpU1R0VlVtVlJsbkYwQUw0aGt6Z0JtSzFXRUNwRVViUTZEQVpzRnVsRWstc2ExY0plWVY5RTJBa0pFUkxXNGczWExUNzBjd1d0ZGMxUWdVa196a2t4cHl4Z0MzR2ZmT2d2WFJmckFMWmI?oc=5"
   },
   {
-   "title": "除夕倒數 政府提醒預早計劃跨境行程 切勿乘搭非法白牌車",
-   "source": "on.cc東網",
-   "date": "12-31 05:56",
-   "iso": "2026-12-31T05:56:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXFLeFQ0dm9BdTdjZE0xVmw5azFBTzdVRVNDSTRZNm9zRHI5VTVJbV9laDlEb0FEN3p3eVJQUjQ4Q1VLRnp6TlloNmdhdmptUV9OVnRPcHd1elZQX25zVkxKSXlINHQ4Z2lVVFpZYUx5c001Vmx4a0s1QXQwRWdqUEV6RzNCM1VJSXJJ?oc=5"
-  },
-  {
    "title": "香港跨年夜羅湖口岸延至凌晨3時深圳灣口岸24小時通關財經新聞Financial News",
    "source": "AASTOCKS.com",
    "date": "12-31 05:56",
    "iso": "2026-12-31T05:56:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM2lLSnV3dmEweGlqY0VVODVhRC1XQWJhNFM5bDZhdmswU1c0emFpYnp2dFh4c3FKWDVYUThfMjZjRXVfVmFfTlo1ZHBlMFRpaUdrNWc1bXA4Q2FXQzAzTnNvTXBuWFpuM0lRdTFFbURaWTllYjJ5MDB1emlLTXhEeWZmRUY4QkE?oc=5"
+  },
+  {
+   "title": "（有片）新皇崗口岸、無感通關、AI城市大腦 鄧炳強一個字總結2026年",
+   "source": "大公文匯網",
+   "date": "12-31 05:32",
+   "iso": "2026-12-31T05:32:42+00:00",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9remRoTEdybVVtS01WQVM1MzQwajBrbVY1OWxjcllQQ0FSRU52VlZpbGxoUHNxeUhqX2dFNklMYXR1RnZJdFE4YTF3Y0c5X3pvS1hxQXM5WGdqZ3NXWVRlQVNfZjJiajFFQUZfR1BFc1o?oc=5"
+  },
+  {
+   "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
+   "source": "香港01",
+   "date": "12-31 05:05",
+   "iso": "2026-12-31T05:05:46+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5"
   }
  ],
  "ok": true,
@@ -123,6 +123,11 @@ window.HGP_DATA = {
    "t": 1798765254000,
    "s": "星島頭條",
    "ti": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架"
+  },
+  {
+   "t": 1798693546000,
+   "s": "香港01",
+   "ti": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間"
   }
  ],
  "tips": [
