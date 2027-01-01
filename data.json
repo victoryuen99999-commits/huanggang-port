@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T02:59:57+08:00",
+ "generated_at": "2027-01-02T07:46:04+08:00",
  "date": "2027-01-02",
  "weekday": "星期六",
- "clock": "02:59",
+ "clock": "07:46",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -13,28 +13,28 @@
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -43,13 +43,13 @@
  },
  "weather": {
   "temp": 12,
-  "humidity": 60,
-  "wind": 13.5,
+  "humidity": 57,
+  "wind": 10.8,
   "code": 3,
   "desc": "多雲",
   "tmax": 17,
   "tmin": 11,
-  "pop": 0
+  "pop": 2
  },
  "warnings": [
   {
@@ -81,13 +81,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPSl9Udl8xNFpjODZpT015TmxRN0hmR3hSNjVRSEtIeWtLOTktWXRNQTJpZURSZEpFYmp1Sk00cE0yaXVSbFpFUDVBNVNuSVZMTUdocVBHRE1SQk9QNERoWmVRRTNLZXBlbHlCVmVHbW15QmhOOU80VWJfaGV1T09zXzJZRUpWX3B2U2FSYXUta1ZIWEs1TEdkNWdJcURKR2xSdzFfOWpEQ3IwRF9kMmFvTE1IS3ZQZ2RVajRmU0RtQWE2UEZCc1d4NGRveDVSNFJVdzd0QmtuTzlfN3QwNnNON3VaRE9Ba0hteUhOdi1XeDh2RHEzcEJzWWt2b0tMRlZCRFFxVHB2U3ZHSE9lVnFLcjRXR1gyNEhSaXp2aE1QUlBXQ3c4ZkFaM1RIMEVyZWZJUExOa29zdWJzbHJ1RkplRV9acjFnSDJad2hYVEJSNDJwQ0NGUzBvd1NRSnpWSUlRenRxTk9vWDNLeWdaUDFrRlpwaWFxeDBxbTQ1RElBNGpQM1RqWnh3Ri0yazdFZDk0dlhCb1JrZHRWNU95eVRMWFJoMVRIeDdfZjM4cENNNVZFcDc4QjA0U1AwMFBkZDN5MmNGNnNMYw?oc=5"
   },
   {
-   "title": "元旦假期首日截至今早10時 逾29萬人次出入境 抵港內地客逾5.4萬人次",
-   "source": "堅料網",
-   "date": "01-01 04:31",
-   "iso": "2027-01-01T04:31:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQZkwwWTI5OHdnNi0wOHF6REdBcFc3ZHVRMUhDMUczNVVlNXUySVZ0NXlCYjVEaEtwcEdKdXFJUmcyci1HQ1c3VTRxaEk2bmpCZW9VamxBQmJRY0xjWTV4THFuWVFEXzZIeks0MWVOZEM3eDVYRExSWldjQWQ4SXYtM1pTWVdJVFdtaEJyd0NQMHNsaksxQTZPUkJvT2dMVnhEa0tFTnN2VWUwZ1Z3YUZwenF3VEV0QnNVTTdWWTB0MEJsQTEwZHd6LVNQWTFoQmg4WVVjVllEalNxSlhLNGFra2dIVTR0UTRsdmVoYUFPNVZLR1hpZHFFLVFZa2xfNjhoMjg1SjFxcXZsNHpvUER4S2N6M3JUMUVQdnJBNkpvQXJRaW9iTWdhMVV4VVRvbEQ1ZXF6bDBpV19NVExxWk9hUVMyaGFYMnRub2N2UmkzN2FPTXFJWDU0UWdNd0dUQ2dmVExXMXBkOG9YU0dJNGRIY1BKX3h6RHBpQnlGeUpHRDNqbDRRcWNGM3g4SUxQOW02Rm00RnBBbUxSRW5sWUhVLUV1RVVRN2ZqeHplTUhRMFNScldPZzA2akVEUzA1eEFqRVVycHlDWG9SVnQ0eGQ0V25DZkl6SU4ybnBNNG5zNU4wb0NISV9GM0toU25qbTgtSnZtdFFmM0taRkE?oc=5"
-  },
-  {
    "title": "跨年煙花散場北上人流增多 皇崗口岸凌晨迎旅客潮 內地客讚交通暢順",
    "source": "堅料網",
    "date": "01-01 03:05",
@@ -114,6 +107,13 @@
    "date": "12-31 17:22",
    "iso": "2026-12-31T17:22:11+00:00",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiRmVfeXpxOFMzandKYjlvT1RXeUhzTTVXcWE5elpFbkx2LUpNODZGaG1KbHFNNFgtbVNNZGJPZDFvVllPejlnNE5sMldlek5IRmRZSWZwNnpIUG53VFZLWU5FczdZalZBRUEtNFMtUkYyYVdJR2J6alRB?oc=5"
+  },
+  {
+   "title": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間",
+   "source": "香港01",
+   "date": "12-31 09:57",
+   "iso": "2026-12-31T09:57:22+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOQTFTSTUwTkRRRXRiazVqNVVnRXZ0RERqVUlIQS1ZYzJhbnJuMjJGYkl5ZGkzMjBFZTFrczM4SFg2SnMzQnJLQXFOZVNjUV9icWVNM3c5b1EzeG9ob1FLcVMzNUpVNkZad1BBY2RCTGhwRm9CUFJoVEtMT2p3VUlKQTJTSE52anBWdHE1ZUE5Zk9VY2QxQnVmbkloTU9xcElGOGZTRFRSUE1CcnlfQ2RLUENKM1hNek9XR2E0RHNMQkRmWVJwcTRrLWRjc2RvVlNlZ3pacVo4cDVnZHBKOHlkTFRoSTVESkYzaW5uRG9mazdQclpxZ3lHTGVwZjM2akxQUHVqc0tlZTNsb3czWkJvdUs0LTMtMS1seklNa0R3Wi1RYnlublQ1a0ZJbzlnYnJHZjZOb1RxRlRaSWZfVGkxb3BUQlh4LXMzVmpsUGtUck5YNUJsMWdtM19NWGFoWXk1aG5RcWpHZUhxOUFFYmViY29YOFN1ekc3Vm5pZlA1cjZoRy01d0xUbmYtNWFWdG8tdHRYcEJRWlhZd1BtVjNOWHdOODhzRmlQZ2I0?oc=5"
   }
  ],
  "ok": true,
@@ -122,6 +122,11 @@
    "t": 1798765254000,
    "s": "星島頭條",
    "ti": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架"
+  },
+  {
+   "t": 1798711042000,
+   "s": "香港01",
+   "ti": "除夕倒數交通封路安排2027｜港鐵通宵?巴士服務+深圳口岸開放時間"
   }
  ],
  "tips": [
@@ -136,9 +141,9 @@
    "level": "warn"
   },
   {
-   "tag": "夜更",
-   "text": "地鐵 7 號線已收車；港方只餘 NB73（沙田）、79S（天水圍）、N44B（屯門）、616S（旺角）及市區／新界的士，交更請預留候車時間。",
-   "level": "warn"
+   "tag": "早更",
+   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
+   "level": "info"
   },
   {
    "tag": "週六",
