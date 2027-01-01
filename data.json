@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-01T06:16:52+08:00",
+ "generated_at": "2027-01-01T10:04:49+08:00",
  "date": "2027-01-01",
  "weekday": "星期五",
- "clock": "06:16",
+ "clock": "10:04",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -13,28 +13,28 @@
  },
  "others": {
   "HYW": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "HZM": {
    "arr": 0,
    "dep": 0
   },
   "LSC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "LWS": {
-   "arr": 99,
-   "dep": 99
+   "arr": 4,
+   "dep": 4
   },
   "MKT": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "SBC": {
-   "arr": 99,
-   "dep": 99
+   "arr": 0,
+   "dep": 0
   },
   "STK": {
    "arr": 99,
@@ -42,14 +42,14 @@
   }
  },
  "weather": {
-  "temp": 13,
-  "humidity": 56,
-  "wind": 17.6,
+  "temp": 14,
+  "humidity": 52,
+  "wind": 16.3,
   "code": 3,
   "desc": "多雲",
   "tmax": 17,
   "tmin": 13,
-  "pop": 0
+  "pop": 3
  },
  "warnings": [
   {
@@ -64,6 +64,13 @@
   }
  ],
  "news": [
+  {
+   "title": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架車都係老友記惟平靚正有2大死穴…",
+   "source": "星島頭條",
+   "date": "01-01 01:00",
+   "iso": "2027-01-01T01:00:54+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxOdTdBbnlHUWUzdG1uMFpoUHBKeDY3Nlg0bl9UZ1JFRHNrN1p2d2NYZzVVTzJKbnBDbHlLclpYQjVXTWxxWEViM2dIRFByaEsyeWo2TXRZRE1uTkI1aHFLMlNsd0JQenZIZzc0REFKWVI1MWpib3pmMXJpdk1CRFE5aXhacV9uczNfZ1BSMXhzMERubTBMdHYwbWpsdkhodzY0VTcxeE0xeWlKdzBLU3JoYTRmX0VMYnYxOHAySFc5a1BvNkZCRVMtQzNVbWhPOTRibnFNWUp5dDBKWVdPWWx2ZUFPbFY0UUZyQXlpVElGNmM0Nlo3bkNfMXlVTWJvQUNRWWhLZ0hFRTRKV1BOaC1QdTNUdF9YazhKMWFxcHA4SG5iWlBweDU1b1B6SXNzdUJIYVpQTW1vc2twZ0I4UXdKT25iNjJzdUxWV2xub2wtcnlpQ2szV3ZISUV5NDJsUnQyLWp1eTc0Yzl1YnlnakE2cy1pX05jTE5nVkFtQVZNOGhnUGR0Ukk3LWJBdWV0a1hoZW4tSnZnT3R4dmVpWWtDU3drbHNZdkF6b2ZVVGlsRXNLRFVFOG9lQ3Y5MkRyaTZ0UE43dGhtOXo5MWVOVUlyRWtBSE1FVVZJSDlwSHo0dEkwSnpsLTFpem9aRFR3ZWRzd1kzcnFKWGpia3J3bHVVR19LeWJuY1FVZDlxNXZ0S2ZWU3Y0OG5saGxNUy0yUGt3Z3JfT0hsMktWdWRLMVFQV2ZyZzFJSG5KdTNMbjYxaW5OLWFXNWhlNnpKd183X240?oc=5"
+  },
   {
    "title": "不少內地旅客參與倒數跨年活動後返回內地 有旅客稱交通暢順",
    "source": "香港電台新聞網",
@@ -93,13 +100,6 @@
    "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOMkdRUVphYWFzR3BDN1lMZGswUjJQUGZLdUJMVEV1UUwxTnZoV04yb1B1OWJLTFV4NEFqM2duem9TMEJQT3JoQ09Vck83MVlNUUVBTm5pRG1oN3FCdHZsTDZvbEtBV3hLTnJJWnZYOUUydzdFREp5bWdrMlVjcTl3SmZSdFZEeEtjeU9qcUpraGtiRWF4b3FzOWRmTl9OX0lYdjFjUHlUWlRIZzJyLTBtNTVMMnhhb1p5WW1YUmhIUVpOSVJBTDFZZ0g0bVNNRVl5Q3c4N1ctXzJWU29yNHZmdE1oeWY5Z3pvWUQ1eVB5UFRnVWo5ci1hTzZiRmV1cEhwUE5qaXN6ZlBZTDFwRk96RC11WmZRWkRJUG1zdGJmUEk1OHlGUVZlQ3UzQzJGRW1sRjF5OHlMaXFRaVdNZHdQU2FmejRacUVGLUF3YkxnczVHb1RSLVRBdHkyUTFCYkRpU1R0VlVtVlJsbkYwQUw0aGt6Z0JtSzFXRUNwRVViUTZEQVpzRnVsRWstc2ExY0plWVY5RTJBa0pFUkxXNGczWExUNzBjd1d0ZGMxUWdVa196a2t4cHl4Z0MzR2ZmT2d2WFJmckFMWmI?oc=5"
   },
   {
-   "title": "除夕倒數 政府提醒預早計劃跨境行程 切勿乘搭非法白牌車",
-   "source": "on.cc東網",
-   "date": "12-31 05:56",
-   "iso": "2026-12-31T05:56:44+00:00",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbXFLeFQ0dm9BdTdjZE0xVmw5azFBTzdVRVNDSTRZNm9zRHI5VTVJbV9laDlEb0FEN3p3eVJQUjQ4Q1VLRnp6TlloNmdhdmptUV9OVnRPcHd1elZQX25zVkxKSXlINHQ4Z2lVVFpZYUx5c001Vmx4a0s1QXQwRWdqUEV6RzNCM1VJSXJJ?oc=5"
-  },
-  {
    "title": "香港跨年夜羅湖口岸延至凌晨3時深圳灣口岸24小時通關財經新聞Financial News",
    "source": "AASTOCKS.com",
    "date": "12-31 05:56",
@@ -123,6 +123,11 @@
  ],
  "ok": true,
  "vehicle_events": [
+  {
+   "t": 1798765254000,
+   "s": "星島頭條",
+   "ti": "網紅西Dorsi實測搭B13巴士經新皇崗口岸北上！1.5小時極速港島返深圳︰成架"
+  },
   {
    "t": 1798693546000,
    "s": "香港01",
