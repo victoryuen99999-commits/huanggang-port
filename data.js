@@ -1,9 +1,9 @@
 /* 自動生成，請勿手改 — python refresh.py */
 window.HGP_DATA = {
- "generated_at": "2027-01-02T08:36:19+08:00",
+ "generated_at": "2027-01-02T13:44:35+08:00",
  "date": "2027-01-02",
  "weekday": "星期六",
- "clock": "08:36",
+ "clock": "13:44",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -43,14 +43,14 @@ window.HGP_DATA = {
   }
  },
  "weather": {
-  "temp": 12,
-  "humidity": 60,
-  "wind": 11.5,
-  "code": 3,
-  "desc": "多雲",
+  "temp": 16,
+  "humidity": 49,
+  "wind": 10.1,
+  "code": 2,
+  "desc": "局部多雲",
   "tmax": 17,
   "tmin": 11,
-  "pop": 2
+  "pop": 0
  },
  "warnings": [
   {
@@ -61,18 +61,18 @@ window.HGP_DATA = {
  ],
  "news": [
   {
-   "title": "八分鐘本地新聞重點｜元旦出入境現人潮／慶回歸30周年活動／遊艇起火",
-   "source": "TVB",
-   "date": "01-01 13:46",
-   "iso": "2027-01-01T13:46:00+00:00",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPS1B6VGxzcXVKSEhFSEFnelFIOUJZZXNJMW9DVk95S0ozVmVBNWNjV3dzNWxzN1dRdlBscndha19RSml2dy1BRkMtTHJESExoYVJCbEJXOFdta2ZORFQ5eVA4bzBHcWdWblU3amFhVFg5RlBPVlN1MERMSWhZemRySTdaMnFCMWRuWmUxOVlpazVVNXdudDJRdU1CaDZUYXlDZ1lsVnlBZGtZTXk1RTFQV1lPV3F0VmJ2VXFzQUI2d2R0U25NbG1MUmNIVW5QX1VVbDdSbms5aHJqZGEwQVdEWEN1ck5rUlJETWJtWnVuaG5tMmFDVVBWQnd3UlNreFRGalgyZk1vU1lBUGJPQ1pza0E1VnV3T2l6bGs4TDRFaFZWMWZrQ1JZVHlzU2luU0lDN0JoS0JkRWx6RmIzbm5heC1lN1phaXFXSjZkdEpjYURqdVNkVTYxbmN3NTFMeU1jME82eWFtQ0x5eXFuV2loSFIxZ29oZmtGXy12M3RDYlVBQTg1ZDNtVExNaWYtWklQdG5yRjBwTUJUQQ?oc=5"
-  },
-  {
    "title": "八分鐘本地新聞重點｜元旦出入境情況／慶回歸30周年活動／遊艇起火",
    "source": "TVB",
    "date": "01-01 13:46",
    "iso": "2027-01-01T13:46:00+00:00",
    "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQM1FoNTBaenIxMzJRbFdFSS1aU1hBOWNPdGRaa3VNWURIcmVidnVkT203bEhSemIyeDUyLVJ0S1pjUGtQcHZzVjYteUxoaDNtSXdoWnB3TlRRTlRhZ1Q0anFESDBfQ2RIZXpfRk4zTTFlUzJ3aEtvVnUyeE9aaWF2MVFybE54X2ZlalhqUmlNUHR0dlpncnJwamFuY2ktSTNMc19lMWVXUGZzeXFRdUNKZ0lvaHF3SHhBMXRnS3FmWGtwZ2xJN2lDM3dtdDVUMjhyVUJtbTJBSmljZ3NYcmVZVWVwMGJ4LWNrRVpNajdRMW9EQXlMR3pIblVrYWIwNTZLemFwbHpIWVY3OXVxYmpyRENPUUxSVjB2ZENpMlNJc3FpM2VNWjU4cEplNlhPYXdobVpVS0Jwc1RtTmhQMXBvTm1pbWQ2Nk9uTHFGckYtZmdlaFp3OXN4c3ZiNkxub24ybFpXd05FNzJkOWk4SEJtbWxuNGNVSnN6ekFMR0xKLVpuYWZmT0FFWVZjWHI1QQ?oc=5"
+  },
+  {
+   "title": "八分鐘本地新聞重點｜元旦出入境現人潮／慶回歸30周年活動／遊艇起火",
+   "source": "TVB",
+   "date": "01-01 13:46",
+   "iso": "2027-01-01T13:46:00+00:00",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPS1B6VGxzcXVKSEhFSEFnelFIOUJZZXNJMW9DVk95S0ozVmVBNWNjV3dzNWxzN1dRdlBscndha19RSml2dy1BRkMtTHJESExoYVJCbEJXOFdta2ZORFQ5eVA4bzBHcWdWblU3amFhVFg5RlBPVlN1MERMSWhZemRySTdaMnFCMWRuWmUxOVlpazVVNXdudDJRdU1CaDZUYXlDZ1lsVnlBZGtZTXk1RTFQV1lPV3F0VmJ2VXFzQUI2d2R0U25NbG1MUmNIVW5QX1VVbDdSbms5aHJqZGEwQVdEWEN1ck5rUlJETWJtWnVuaG5tMmFDVVBWQnd3UlNreFRGalgyZk1vU1lBUGJPQ1pza0E1VnV3T2l6bGs4TDRFaFZWMWZrQ1JZVHlzU2luU0lDN0JoS0JkRWx6RmIzbm5heC1lN1phaXFXSjZkdEpjYURqdVNkVTYxbmN3NTFMeU1jME82eWFtQ0x5eXFuV2loSFIxZ29oZmtGXy12M3RDYlVBQTg1ZDNtVExNaWYtWklQdG5yRjBwTUJUQQ?oc=5"
   },
   {
    "title": "除夕、元旦交通懶人包｜羅湖口岸開放至凌晨三時 跨境交通加強服務｜一文看清",
@@ -140,11 +140,6 @@ window.HGP_DATA = {
    "tag": "防火",
    "text": "火災危險警告生效：吸煙、明火、戶外焊接及燃燒作業須停止或按程序審批；留意雜草及垃圾堆積起火風險。",
    "level": "warn"
-  },
-  {
-   "tag": "早更",
-   "text": "跨境上班上學人流集中，出境大堂及 L2 交匯處會出現短時人龍。",
-   "level": "info"
   },
   {
    "tag": "週六",
