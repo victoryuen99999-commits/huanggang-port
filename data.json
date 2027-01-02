@@ -1,8 +1,8 @@
 {
- "generated_at": "2027-01-02T21:12:17+08:00",
+ "generated_at": "2027-01-02T21:18:28+08:00",
  "date": "2027-01-02",
  "weekday": "星期六",
- "clock": "21:12",
+ "clock": "21:18",
  "queue": {
   "arr": 0,
   "dep": 0
@@ -42,11 +42,11 @@
   }
  },
  "weather": {
-  "temp": 14,
+  "temp": 13,
   "humidity": 59,
   "wind": 9.4,
-  "code": 2,
-  "desc": "局部多雲",
+  "code": 1,
+  "desc": "大致晴朗",
   "tmax": 16,
   "tmin": 11,
   "pop": 4
